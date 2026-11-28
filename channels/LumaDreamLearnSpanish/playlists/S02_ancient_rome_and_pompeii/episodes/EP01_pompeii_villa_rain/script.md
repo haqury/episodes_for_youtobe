@@ -31,7 +31,7 @@
 [PAUSE|1.5]
 [007|NARRATOR_NATIVE_en|0.85] At the corner stands a weathered stone street fountain catching a spout of rainwater and spilling the extra cleanly into the gutter. The water inside the square basin looks dark, deep, and calm despite the steady tapping above. Passing beside it, you smell wet limestone mixed faintly with cool iron. Soon only the warm rain remains around your steps.
 [PAUSE|1.5]
-[007|NARRATOR_TARGET_es|0.78] El agua es fría.
+[007|NARRATOR_TARGET_es|0.78] El agua está fría.
 [PAUSE|1.5]
 [007|NARRATOR_NATIVE_en_translate|0.85] The water is cold.
 [PAUSE|2.0]
@@ -65,7 +65,7 @@
 [PAUSE|1.5]
 [017|NARRATOR_NATIVE_en_translate|0.85] The air smells good.
 [PAUSE|2.0]
-[018|NARRATOR_NATIVE_en|0.85] You pause for one unhurried breath beneath the eaves while the garden sounds settle cleanly into place: water on leaves, a slow drip from a terracotta rim, and silence from your coat sleeve. Turning left, the covered walk traces the courtyard toward a warmer honey glow ahead. With rosemary lingering on your wrist, you follow the dry paving onward.
+[018|NARRATOR_NATIVE_en|0.85] You pause for one unhurried breath beneath the eaves while the garden sounds settle cleanly into place. You hear water on leaves, a slow drip from a terracotta rim, and silence from your coat sleeve. Turning left, the covered walk traces the courtyard toward a warmer honey glow ahead. With rosemary lingering on your wrist, you follow the dry paving onward.
 [PAUSE|1.5]
 
 ## BLOCK: ACT_2_INNER_GARDEN
@@ -241,7 +241,7 @@
 [PAUSE|1.5]
 [072|NARRATOR_TARGET_es|0.75] Esperas otra gota junto al borde seco. El centro tranquilo de la casa es esta agua quieta.
 [PAUSE|1.5]
-[072|NARRATOR_NATIVE_en_translate|0.82] You wait for another drop beside the dry rim. The calm center of the house is this still water.
+[072|NARRATOR_NATIVE_en_translate|0.82] You wait for another drop beside the dry rim. The quiet center of the house is this still water.
 [PAUSE|2.5]
 
 ## BLOCK: ACT_5_UNDERGROUND_WATER
@@ -291,9 +291,9 @@
 [PAUSE|1.5]
 [087|NARRATOR_NATIVE_en|0.82] You step easily through the shorter narrow stretch without needing to hurry your sandals at all. Now the low limestone arch feels completely familiar above your hair, keeping your stride calm and even. Ahead at the end of the passage, the doorway into the atrium glows like a soft rectangle. Silver rainlight glimmers quietly along its far threshold.
 [PAUSE|1.5]
-[087|NARRATOR_TARGET_es|0.75] Cruzas el pasillo estrecho sin prisa. La salida hacia la sala brilla con luz clara de lluvia.
+[087|NARRATOR_TARGET_es|0.75] Cruzas el pasillo estrecho sin prisa. La puerta hacia la sala brilla con luz de lluvia.
 [PAUSE|1.5]
-[087|NARRATOR_NATIVE_en_translate|0.82] You cross the narrow passage without hurry. The exit toward the room shines with clear rainlight.
+[087|NARRATOR_NATIVE_en_translate|0.82] You cross the narrow passage without hurrying. The doorway to the room shines with rainlight.
 [PAUSE|2.5]
 [088|NARRATOR_NATIVE_en|0.82] A last ribbon of cool corridor air follows your heels for two paces before settling back inside the passage shadow. Immediately, the gentle warmth of the atrium wraps warmly around your wrists and fingers. You step up the final shallow rise onto swept mosaic stone. Directly ahead under the square roof opening, gold rings widen across the quiet pool.
 [PAUSE|1.5]
@@ -314,9 +314,9 @@
 [PAUSE|1.5]
 [093|NARRATOR_NATIVE_en|0.82] Close beside the wooden bench stands a small bronze oil lamp resting upon a low pedestal beneath a curved clay lip. Its small golden flame burns completely clean without sending up a trace of smoke. Soft amber light spreads peacefully across your knees and highlights the near stone rim of the basin. Beyond that border, distant water rests in comfortable shadow.
 [PAUSE|1.5]
-[093|NARRATOR_TARGET_es|0.75] La lámpara de aceite arde cerca del banco. La luz suave de la noche calma el agua oscura.
+[093|NARRATOR_TARGET_es|0.75] La lámpara de aceite arde cerca del banco. La luz suave cae sobre tus rodillas, y el agua lejana queda en sombra.
 [PAUSE|1.5]
-[093|NARRATOR_NATIVE_en_translate|0.82] The oil lamp burns near the bench. The soft light of the night calms the dark water.
+[093|NARRATOR_NATIVE_en_translate|0.82] The oil lamp burns near the bench. The soft light falls on your knees, and the far water stays in shadow.
 [PAUSE|2.5]
 [094|NARRATOR_NATIVE_en|0.82] You let both hands rest open, palms upward or gently relaxed across your thighs with nothing left to carry or adjust. Only a faint memory of street dampness lingers along the bottom hem of your tunic, now dry and still. Underneath you, the heavy Roman bench carries your whole weight effortlessly. Not a single task remains anywhere inside this house.
 [PAUSE|1.5]
@@ -345,9 +345,9 @@
 [PAUSE|1.5]
 [102|NARRATOR_NATIVE_en|0.82] Out beyond the tall oak door, the dark basalt street has turned into nothing more than rain washing distant stones. Down beneath the paving, the deep cistern holds only one quiet drop echoing softly in the dark. Both truths stay calm and far removed from your seat. Right here, warm dry wood beneath your hands is all that exists nearby.
 [PAUSE|1.5]
-[102|NARRATOR_TARGET_es|0.75] La calle mojada está lejos ahora. La cisterna está en calma, y la madera seca está cerca.
+[102|NARRATOR_TARGET_es|0.75] La calle mojada está muy lejos ahora. La cisterna está en calma, y la madera seca está aquí.
 [PAUSE|1.5]
-[102|NARRATOR_NATIVE_en_translate|0.82] The wet street is far now. The cistern is calm, and the dry wood is near.
+[102|NARRATOR_NATIVE_en_translate|0.82] The wet street is far away now. The cistern is calm, and the dry wood is right here.
 [PAUSE|2.5]
 [103|NARRATOR_NATIVE_en|0.82] A faint draft from the courtyard garden drifts gently through the doorway, bending the small lamp flame for half a breath before it stands upright again. Along with that slow breeze comes one crisp ribbon of green rosemary and rain-washed air. Moments later, the tiny golden flame burns completely steady once more. Gradually, the entire atrium settles deeper around you.
 [PAUSE|1.5]
@@ -355,9 +355,9 @@
 [PAUSE|1.5]
 [105|NARRATOR_NATIVE_en|0.82] Time inside this sheltered atrium measures itself only by the next silver circle opening on the water and the quiet moment afterward. Slowly, you stop following the ripples one by one, trusting the quiet pool to keep its own count. Your gaze softens low toward the rim while fresh amber reflections drift easily across the dark basin.
 [PAUSE|1.5]
-[105|NARRATOR_TARGET_es|0.75] Dejas de seguir los círculos del agua. El atrio guarda la noche, y la luz dorada descansa en el borde.
+[105|NARRATOR_TARGET_es|0.75] Dejas de seguir los círculos del agua. El atrio lleva la cuenta, y la luz dorada llega al borde.
 [PAUSE|1.5]
-[105|NARRATOR_NATIVE_en_translate|0.82] You stop following the circles on the water. The atrium holds the night, and the gold light rests at the rim.
+[105|NARRATOR_NATIVE_en_translate|0.82] You stop following the circles on the water. The atrium keeps the count, and the gold light reaches the rim.
 [PAUSE|2.5]
 [106|NARRATOR_NATIVE_en|0.82] Nothing in this calm Roman hall treats sleep as a rule you are supposed to follow or earn. Rest is simply the natural heaviness already resting inside your shoulders, completely free to linger or deepen as it likes. Either way, the bronze lamp keeps burning gently beside you. Rain tends the quiet impluvium without asking anything at all of you.
 [PAUSE|1.5]
@@ -365,7 +365,7 @@
 [PAUSE|1.5]
 [108|NARRATOR_NATIVE_en|0.82] The long walk is completely finished now: dark basalt street, sheltered herb garden, open atrium pool, cool cistern vault, and finally this dry wooden bench. Inside the basin, gentle water answers the quiet night with the same soft fall. You are welcome to stay right here as long as you wish. Warm lamplight remains beside you in this silent house.
 [PAUSE|1.5]
-[108|NARRATOR_TARGET_es|0.75] Descansas en el banco seco de la casa. Hay silencio con la lluvia, y la noche queda tranquila.
+[108|NARRATOR_TARGET_es|0.75] Descansas en el banco seco de la casa. Hay silencio con la lluvia, y la noche queda quieta.
 [PAUSE|1.5]
 [108|NARRATOR_NATIVE_en_translate|0.82] You rest on the dry bench of the house. There is silence with the rain, and the night stays quiet.
 [PAUSE|2.5]
@@ -374,15 +374,15 @@
 [IMAGE|01] First-person night view of a wet basalt street in Pompeii, warm rain, a small oil lamp in a doorway ahead, no people
 [109|NARRATOR_NATIVE_en|0.80] You stand in warm rain on the dark basalt street in Pompeii. Water gathers by the curbs and runs along the middle. A small house lamp burns ahead.
 [PAUSE|2.0]
-[109|NARRATOR_TARGET_es|0.75] Estás bajo lluvia cálida en la calle oscura de piedra. El agua corre por el centro entre los bordes altos. Una lámpara pequeña arde en una puerta. La luz no parpadea.
+[109|NARRATOR_TARGET_es|0.75] Estás bajo lluvia cálida en la calle oscura de Pompeya. El agua se junta junto a los bordes y corre por el centro. Una lámpara pequeña arde adelante.
 [PAUSE|2.0]
-[109|NARRATOR_TARGET_es_repeat|0.70] Estás bajo lluvia cálida en la calle oscura de piedra. El agua corre por el centro entre los bordes altos. Una lámpara pequeña arde en una puerta. La luz no parpadea.
+[109|NARRATOR_TARGET_es_repeat|0.70] Estás bajo lluvia cálida en la calle oscura de Pompeya. El agua se junta junto a los bordes y corre por el centro. Una lámpara pequeña arde adelante.
 [PAUSE|4.0]
 [110|NARRATOR_NATIVE_en|0.80] The paving is a patchwork of wide grey stones. Rain fills the seams with thin silver lines. Your sandals keep to the high crown where the flow is thin.
 [PAUSE|2.0]
-[110|NARRATOR_TARGET_es|0.75] El pavimento tiene bloques anchos y grises. La lluvia llena las juntas con líneas finas de plata. Los pies buscan la parte alta de la piedra. Allí el agua es poca y suave.
+[110|NARRATOR_TARGET_es|0.75] El pavimento forma un dibujo de piedras anchas y grises. La lluvia llena las juntas con líneas finas de plata. Tus sandalias siguen la parte alta con poca agua.
 [PAUSE|2.0]
-[110|NARRATOR_TARGET_es_repeat|0.70] El pavimento tiene bloques anchos y grises. La lluvia llena las juntas con líneas finas de plata. Los pies buscan la parte alta de la piedra. Allí el agua es poca y suave.
+[110|NARRATOR_TARGET_es_repeat|0.70] El pavimento forma un dibujo de piedras anchas y grises. La lluvia llena las juntas con líneas finas de plata. Tus sandalias siguen la parte alta con poca agua.
 [PAUSE|4.0]
 [111|NARRATOR_NATIVE_en|0.80] Wheel ruts hold dark water like two quiet ribbons. You stay on the raised sidewalk above the stream. A single bay leaf turns slowly inside one rut as it passes.
 [PAUSE|2.0]
@@ -393,9 +393,9 @@
 [IMAGE|02] First-person view of raised stepping stones across a rainy street, water in the ruts, no people
 [112|NARRATOR_NATIVE_en|0.80] Flat stepping stones cross the rainy street from walk to walk. You step onto the first block above the stream. The next stone waits one easy stride toward the lamp.
 [PAUSE|2.0]
-[112|NARRATOR_TARGET_es|0.75] Piedras altas y planas cruzan la calle mojada de acera a acera. Subes al primer bloque sobre el agua. La lluvia salta junto a los dedos. La siguiente piedra espera a un paso corto.
+[112|NARRATOR_TARGET_es|0.75] Piedras planas cruzan la calle mojada de acera a acera. Subes al primer bloque sobre la corriente. La siguiente piedra espera a un paso fácil hacia la lámpara.
 [PAUSE|2.0]
-[112|NARRATOR_TARGET_es_repeat|0.70] Piedras altas y planas cruzan la calle mojada de acera a acera. Subes al primer bloque sobre el agua. La lluvia salta junto a los dedos. La siguiente piedra espera a un paso corto.
+[112|NARRATOR_TARGET_es_repeat|0.70] Piedras planas cruzan la calle mojada de acera a acera. Subes al primer bloque sobre la corriente. La siguiente piedra espera a un paso fácil hacia la lámpara.
 [PAUSE|4.0]
 [113|NARRATOR_NATIVE_en|0.80] The stucco wall across the street still holds daytime warmth beneath the rain. A faded red band runs at shoulder height. Your sleeve brushes the plaster as the lane narrows.
 [PAUSE|2.0]
@@ -405,15 +405,15 @@
 [PAUSE|4.0]
 [114|NARRATOR_NATIVE_en|0.80] A closed shop rests under deep roof tiles with dry clay jars inside. Rain falls from the eaves in a thin curtain. Behind you, drops murmur as the lamp grows brighter.
 [PAUSE|2.0]
-[114|NARRATOR_TARGET_es|0.75] Una tienda cerrada descansa bajo un alero profundo con jarras secas adentro. La lluvia cae desde las tejas en una cortina fina. Detrás suena el agua en la piedra y la luz crece.
+[114|NARRATOR_TARGET_es|0.75] Una tienda cerrada descansa bajo tejas hondas con jarras de barro secas adentro. La lluvia cae del alero en una cortina fina. Atrás las gotas murmuran mientras la luz crece.
 [PAUSE|2.0]
-[114|NARRATOR_TARGET_es_repeat|0.70] Una tienda cerrada descansa bajo un alero profundo con jarras secas adentro. La lluvia cae desde las tejas en una cortina fina. Detrás suena el agua en la piedra y la luz crece.
+[114|NARRATOR_TARGET_es_repeat|0.70] Una tienda cerrada descansa bajo tejas hondas con jarras de barro secas adentro. La lluvia cae del alero en una cortina fina. Atrás las gotas murmuran mientras la luz crece.
 [PAUSE|4.0]
 [115|NARRATOR_NATIVE_en|0.80] A stone street fountain at the corner holds dark moving water and spills the extra. You smell wet limestone and iron as you pass. The villa doorway draws closer.
 [PAUSE|2.0]
-[115|NARRATOR_TARGET_es|0.75] Una fuente de piedra en la esquina guarda agua oscura y tranquila. Al pasar se siente olor a piedra mojada y hierro. Dejas atrás la fuente y la casa queda más cerca.
+[115|NARRATOR_TARGET_es|0.75] Una fuente de piedra en la esquina guarda agua oscura en movimiento y vierte el resto. Sientes olor a piedra mojada y hierro al pasar. La puerta de la villa se acerca.
 [PAUSE|2.0]
-[115|NARRATOR_TARGET_es_repeat|0.70] Una fuente de piedra en la esquina guarda agua oscura y tranquila. Al pasar se siente olor a piedra mojada y hierro. Dejas atrás la fuente y la casa queda más cerca.
+[115|NARRATOR_TARGET_es_repeat|0.70] Una fuente de piedra en la esquina guarda agua oscura en movimiento y vierte el resto. Sientes olor a piedra mojada y hierro al pasar. La puerta de la villa se acerca.
 [PAUSE|4.0]
 [116|NARRATOR_NATIVE_en|0.80] Low cloud fills the sky with no moon in sight. Far thunder passes softly behind the hills. Your shoulders carry warm rain calmly as you walk toward the lamp.
 [PAUSE|2.0]
@@ -442,9 +442,9 @@
 [PAUSE|4.0]
 [120|NARRATOR_NATIVE_en|0.80] You step under the wide lintel and out of the rain. A dim corridor of pale stone chips leads straight ahead toward dark leaves. You leave the street behind.
 [PAUSE|2.0]
-[120|NARRATOR_TARGET_es|0.75] Pasas bajo el dintel ancho y sales de la lluvia. Un pasillo oscuro de piedras claras sigue recto hacia unas hojas húmedas al fondo. Dejas la calle atrás y cierras casi toda la puerta.
+[120|NARRATOR_TARGET_es|0.75] Pasas bajo el dintel ancho y sales de la lluvia. Un pasillo oscuro de piedras claras sigue recto hacia hojas oscuras al fondo. Dejas la calle atrás con calma.
 [PAUSE|2.0]
-[120|NARRATOR_TARGET_es_repeat|0.70] Pasas bajo el dintel ancho y sales de la lluvia. Un pasillo oscuro de piedras claras sigue recto hacia unas hojas húmedas al fondo. Dejas la calle atrás y cierras casi toda la puerta.
+[120|NARRATOR_TARGET_es_repeat|0.70] Pasas bajo el dintel ancho y sales de la lluvia. Un pasillo oscuro de piedras claras sigue recto hacia hojas oscuras al fondo. Dejas la calle atrás con calma.
 [PAUSE|4.0]
 [121|NARRATOR_NATIVE_en|0.80] The thick corridor hushes the street rain behind you. Your steps fall softly along pale mosaic stones bordered with painted vines. Ahead, the fresh scent of leaves grows stronger.
 [PAUSE|2.0]
@@ -467,9 +467,9 @@
 [PAUSE|4.0]
 [124|NARRATOR_NATIVE_en|0.80] The small garden reveals gravel paths, clay pots, and a dry paved walk under the eaves. Thick walls keep out the wind, leaving quiet rain and leaves under shelter.
 [PAUSE|2.0]
-[124|NARRATOR_TARGET_es|0.75] El jardín pequeño muestra caminos de grava, macetas de barro y un paseo seco bajo el techo. Los muros gruesos guardan el silencio. Solo quedan la lluvia y las hojas bajo el cielo nocturno.
+[124|NARRATOR_TARGET_es|0.75] El jardín pequeño muestra caminos de grava, macetas de barro y un paseo seco bajo el techo. Los muros gruesos detienen el viento. Solo quedan lluvia quieta y hojas bajo abrigo.
 [PAUSE|2.0]
-[124|NARRATOR_TARGET_es_repeat|0.70] El jardín pequeño muestra caminos de grava, macetas de barro y un paseo seco bajo el techo. Los muros gruesos guardan el silencio. Solo quedan la lluvia y las hojas bajo el cielo nocturno.
+[124|NARRATOR_TARGET_es_repeat|0.70] El jardín pequeño muestra caminos de grava, macetas de barro y un paseo seco bajo el techo. Los muros gruesos detienen el viento. Solo quedan lluvia quieta y hojas bajo abrigo.
 [PAUSE|4.0]
 [125|NARRATOR_NATIVE_en|0.80] The nearest column stands cool in distant lamplight while rain falls beside the dry walk. A rosemary sprig brushes your sleeve, leaving a crisp scent as the street fades away.
 [PAUSE|2.0]
@@ -479,9 +479,9 @@
 [PAUSE|4.0]
 [126|NARRATOR_NATIVE_en|0.80] You pause beneath the eaves while drops settle across leaves and clay pots. The covered walk turns left around the garden toward a warm honey glow, and you follow it.
 [PAUSE|2.0]
-[126|NARRATOR_TARGET_es|0.75] Descansas un momento bajo el alero mientras las gotas suenan en las hojas y las macetas. El paseo cubierto gira a la izquierda hacia una luz cálida. Sigues el camino seco sin prisa.
+[126|NARRATOR_TARGET_es|0.75] Paras un momento bajo el alero mientras las gotas tocan hojas y macetas de barro. El paseo cubierto gira a la izquierda por el jardín hacia una luz cálida color miel, y la sigues.
 [PAUSE|2.0]
-[126|NARRATOR_TARGET_es_repeat|0.70] Descansas un momento bajo el alero mientras las gotas suenan en las hojas y las macetas. El paseo cubierto gira a la izquierda hacia una luz cálida. Sigues el camino seco sin prisa.
+[126|NARRATOR_TARGET_es_repeat|0.70] Paras un momento bajo el alero mientras las gotas tocan hojas y macetas de barro. El paseo cubierto gira a la izquierda por el jardín hacia una luz cálida color miel, y la sigues.
 [PAUSE|4.0]
 [127|NARRATOR_NATIVE_en|0.80] The covered walk frames a small square garden open to the night rain. Bay and rosemary shine softly inside clay pots along the edge. You keep comfortably to the dry stone.
 [PAUSE|2.0]
@@ -522,9 +522,9 @@
 [PAUSE|4.0]
 [133|NARRATOR_NATIVE_en|0.80] A small gap between roof tiles lets one bright line of rain tap the stone walk. You shift half a step inward so the line misses your shoulder completely.
 [PAUSE|2.0]
-[133|NARRATOR_TARGET_es|0.75] Un espacio pequeño entre las tejas deja caer un hilo de agua sobre el paseo. Oyes el sonido claro en la piedra. Das medio paso adentro y la lluvia pasa lejos del hombro.
+[133|NARRATOR_TARGET_es|0.75] Un hueco pequeño entre las tejas deja pasar una línea clara de lluvia. El agua toca el paseo de piedra. Das medio paso adentro y la línea pasa lejos del hombro por completo.
 [PAUSE|2.0]
-[133|NARRATOR_TARGET_es_repeat|0.70] Un espacio pequeño entre las tejas deja caer un hilo de agua sobre el paseo. Oyes el sonido claro en la piedra. Das medio paso adentro y la lluvia pasa lejos del hombro.
+[133|NARRATOR_TARGET_es_repeat|0.70] Un hueco pequeño entre las tejas deja pasar una línea clara de lluvia. El agua toca el paseo de piedra. Das medio paso adentro y la línea pasa lejos del hombro por completo.
 [PAUSE|4.0]
 [134|NARRATOR_NATIVE_en|0.80] Around the next corner, thick walls release afternoon warmth into the covered walk. Your wrists feel the mild air while the open garden stays cool beside you.
 [PAUSE|2.0]
@@ -534,15 +534,15 @@
 [PAUSE|4.0]
 [135|NARRATOR_NATIVE_en|0.80] A small stone trough overflows gently into the herb soil through a carved groove. Beyond the far doorway ahead, a deeper, fuller sound of falling water begins to rise.
 [PAUSE|2.0]
-[135|NARRATOR_TARGET_es|0.75] Una pila pequeña de piedra se llena y manda un hilo de agua hacia las hierbas. Es poca agua para las plantas. Adelante, detrás de la puerta, empieza a oírse un sonido más hondo de agua.
+[135|NARRATOR_TARGET_es|0.75] Una pila pequeña de piedra vierte agua suave hacia las hierbas por un canal tallado. Más allá de la puerta lejana adelante, empieza a subir un sonido más hondo de agua.
 [PAUSE|2.0]
-[135|NARRATOR_TARGET_es_repeat|0.70] Una pila pequeña de piedra se llena y manda un hilo de agua hacia las hierbas. Es poca agua para las plantas. Adelante, detrás de la puerta, empieza a oírse un sonido más hondo de agua.
+[135|NARRATOR_TARGET_es_repeat|0.70] Una pila pequeña de piedra vierte agua suave hacia las hierbas por un canal tallado. Más allá de la puerta lejana adelante, empieza a subir un sonido más hondo de agua.
 [PAUSE|4.0]
 [136|NARRATOR_NATIVE_en|0.80] The deeper water sound rises evenly from the far doorway like rain filling a basin. Each slow step makes it clearer while rosemary scent still stays beside you.
 [PAUSE|2.0]
-[136|NARRATOR_TARGET_es|0.75] El sonido hondo viene de la puerta abierta como agua que cae en una pila ancha. Con cada paso lento suena más claro. Caminas sin prisa mientras el aroma del romero sigue cerca.
+[136|NARRATOR_TARGET_es|0.75] El sonido hondo sube parejo desde la puerta lejana como lluvia llenando una pileta. Cada paso lento lo vuelve más claro mientras el olor del romero sigue cerca.
 [PAUSE|2.0]
-[136|NARRATOR_TARGET_es_repeat|0.70] El sonido hondo viene de la puerta abierta como agua que cae en una pila ancha. Con cada paso lento suena más claro. Caminas sin prisa mientras el aroma del romero sigue cerca.
+[136|NARRATOR_TARGET_es_repeat|0.70] El sonido hondo sube parejo desde la puerta lejana como lluvia llenando una pileta. Cada paso lento lo vuelve más claro mientras el olor del romero sigue cerca.
 [PAUSE|4.0]
 [137|NARRATOR_NATIVE_en|0.80] A pale moth circles the far lamp once and drifts softly back toward the leaves. Your fingers touch another cool stone column while the steady rain continues undisturbed.
 [PAUSE|2.0]
@@ -564,9 +564,9 @@
 [PAUSE|4.0]
 [140|NARRATOR_NATIVE_en|0.80] At the last corner, the covered walk opens toward a wide doorway filled with amber light. Shimmering water reflections dance softly on smooth cut paving just inside the room.
 [PAUSE|2.0]
-[140|NARRATOR_TARGET_es|0.75] En el último giro el paseo se abre hacia una puerta ancha con luz cálida. Adentro se ve un suelo de piedra lisa con reflejos suaves de agua. El jardín va quedando atrás.
+[140|NARRATOR_TARGET_es|0.75] En la última esquina, el paseo cubierto abre hacia una puerta ancha llena de luz ámbar. Reflejos suaves de agua brillan sobre la piedra lisa justo adentro de la sala.
 [PAUSE|2.0]
-[140|NARRATOR_TARGET_es_repeat|0.70] En el último giro el paseo se abre hacia una puerta ancha con luz cálida. Adentro se ve un suelo de piedra lisa con reflejos suaves de agua. El jardín va quedando atrás.
+[140|NARRATOR_TARGET_es_repeat|0.70] En la última esquina, el paseo cubierto abre hacia una puerta ancha llena de luz ámbar. Reflejos suaves de agua brillan sobre la piedra lisa justo adentro de la sala.
 [PAUSE|4.0]
 [141|NARRATOR_NATIVE_en|0.80] Your fingers leave the last cool column as your heel clears the gravel border onto dry cut stone. Ahead, the steady fall of water grows clearer while leaf noise fades.
 [PAUSE|2.0]
@@ -589,17 +589,17 @@
 [PAUSE|4.0]
 [144|NARRATOR_NATIVE_en|0.80] Rain falls through one neat square opening in the roof while the walls stay sheltered and dry. You stop inside where both the open sky and the shallow pool meet your view.
 [PAUSE|2.0]
-[144|NARRATOR_TARGET_es|0.75] La lluvia entra por un solo cuadrado abierto en el techo de la sala. Todas las paredes quedan secas bajo la cubierta. Te detienes adentro para mirar juntos el cielo y la pileta.
+[144|NARRATOR_TARGET_es|0.75] La lluvia entra por un solo cuadrado abierto en el techo de la sala. Todas las paredes quedan secas bajo la cubierta. Te detienes adentro para mirar al mismo tiempo el cielo y la pileta.
 [PAUSE|2.0]
-[144|NARRATOR_TARGET_es_repeat|0.70] La lluvia entra por un solo cuadrado abierto en el techo de la sala. Todas las paredes quedan secas bajo la cubierta. Te detienes adentro para mirar juntos el cielo y la pileta.
+[144|NARRATOR_TARGET_es_repeat|0.70] La lluvia entra por un solo cuadrado abierto en el techo de la sala. Todas las paredes quedan secas bajo la cubierta. Te detienes adentro para mirar al mismo tiempo el cielo y la pileta.
 [PAUSE|4.0]
 
 ## BLOCK: RECALL_2
 [145|NARRATOR_NATIVE_en|0.80] The open square roof lets warm rain fall in a soft column into a shallow rectangular pool set in the floor. The walls around the impluvium stay sheltered and dry.
 [PAUSE|2.0]
-[145|NARRATOR_TARGET_es|0.75] El techo abierto deja caer la lluvia tibia en una columna suave. Debajo hay una pileta rectangular y baja en el suelo. El atrio recibe la noche mientras las paredes siguen secas.
+[145|NARRATOR_TARGET_es|0.75] El techo cuadrado abierto deja caer lluvia tibia en una columna suave dentro de una pileta rectangular. Las paredes alrededor del impluvio quedan cubiertas y secas en la sala.
 [PAUSE|2.0]
-[145|NARRATOR_TARGET_es_repeat|0.70] El techo abierto deja caer la lluvia tibia en una columna suave. Debajo hay una pileta rectangular y baja en el suelo. El atrio recibe la noche mientras las paredes siguen secas.
+[145|NARRATOR_TARGET_es_repeat|0.70] El techo cuadrado abierto deja caer lluvia tibia en una columna suave dentro de una pileta rectangular. Las paredes alrededor del impluvio quedan cubiertas y secas en la sala.
 [PAUSE|4.0]
 [IMAGE|07] Close first-person view of rain circles on the impluvium, gold lamp light on the near water, dry stone rim, no people
 [146|NARRATOR_NATIVE_en|0.80] Every drop opens a clear circle that widens and fades before reaching the dry stone rim. Near lamplight turns the water pale gold while the far side stays quiet and dark.
@@ -623,9 +623,9 @@
 [IMAGE|08] First-person view looking up at roof tiles sloping toward an open square of rainy sky, no people
 [149|NARRATOR_NATIVE_en|0.80] Looking up, all four slopes of terracotta tiles angle smoothly inward toward the rainy square of sky. Rain slides down the roof channels in a soft whisper before dropping to the pool.
 [PAUSE|2.0]
-[149|NARRATOR_TARGET_es|0.75] Arriba, todas las tejas del techo bajan inclinadas hacia el cuadrado de cielo. El agua corre por las tejas en un susurro suave y cae hacia el centro. Toda la casa trabaja en calma.
+[149|NARRATOR_TARGET_es|0.75] Al mirar arriba, las cuatro caídas de tejas bajan hacia el cuadrado de cielo con lluvia. El agua corre por el techo en un susurro suave antes de caer a la pileta.
 [PAUSE|2.0]
-[149|NARRATOR_TARGET_es_repeat|0.70] Arriba, todas las tejas del techo bajan inclinadas hacia el cuadrado de cielo. El agua corre por las tejas en un susurro suave y cae hacia el centro. Toda la casa trabaja en calma.
+[149|NARRATOR_TARGET_es_repeat|0.70] Al mirar arriba, las cuatro caídas de tejas bajan hacia el cuadrado de cielo con lluvia. El agua corre por el techo en un susurro suave antes de caer a la pileta.
 [PAUSE|4.0]
 [150|NARRATOR_NATIVE_en|0.80] You walk slowly along the long side back from the rim. Cool air meets room warmth at your collar while a second low lamp marks the far edge cleanly.
 [PAUSE|2.0]
@@ -635,9 +635,9 @@
 [PAUSE|4.0]
 [151|NARRATOR_NATIVE_en|0.80] Only low cloud and silver threads of rain fill the open square above without moonlight. You look up briefly at the enclosed night sky, then return your gaze to the pool.
 [PAUSE|2.0]
-[151|NARRATOR_TARGET_es|0.75] Solo hay nubes bajas y lluvia plateada en el cuadrado abierto, sin luna todavía. La abertura deja entrar la noche dentro de la sala cerrada. Luego bajas la vista otra vez hacia el agua.
+[151|NARRATOR_TARGET_es|0.75] Solo nubes bajas e hilos plateados de lluvia llenan el cuadrado abierto sin luz de luna. Miras un momento arriba el cielo cerrado y luego vuelves la vista a la pileta.
 [PAUSE|2.0]
-[151|NARRATOR_TARGET_es_repeat|0.70] Solo hay nubes bajas y lluvia plateada en el cuadrado abierto, sin luna todavía. La abertura deja entrar la noche dentro de la sala cerrada. Luego bajas la vista otra vez hacia el agua.
+[151|NARRATOR_TARGET_es_repeat|0.70] Solo nubes bajas e hilos plateados de lluvia llenan el cuadrado abierto sin luz de luna. Miras un momento arriba el cielo cerrado y luego vuelves la vista a la pileta.
 [PAUSE|4.0]
 [152|NARRATOR_NATIVE_en|0.80] Several drops send a wider ring toward the stone rim where it fades out cleanly. Even with steady rain from the roof, the shallow pool level never rises.
 [PAUSE|2.0]
@@ -666,9 +666,9 @@
 [PAUSE|4.0]
 [156|NARRATOR_NATIVE_en|0.80] A golden lamp reflection rests like a coin on the near water, scatters when struck by a drop, and softly gathers again. Watching it twice leaves the room deeply calm.
 [PAUSE|2.0]
-[156|NARRATOR_TARGET_es|0.75] El reflejo dorado de la lámpara parece una moneda sobre el agua cercana. Una gota rompe el brillo y luego la luz vuelve a juntarse entera. La sala pequeña transmite una calma honda.
+[156|NARRATOR_TARGET_es|0.75] Un reflejo dorado de lámpara descansa como una moneda en el agua cercana. Una gota lo rompe y vuelve a juntarse suave. Mirarlo dos veces deja la sala muy tranquila.
 [PAUSE|2.0]
-[156|NARRATOR_TARGET_es_repeat|0.70] El reflejo dorado de la lámpara parece una moneda sobre el agua cercana. Una gota rompe el brillo y luego la luz vuelve a juntarse entera. La sala pequeña transmite una calma honda.
+[156|NARRATOR_TARGET_es_repeat|0.70] Un reflejo dorado de lámpara descansa como una moneda en el agua cercana. Una gota lo rompe y vuelve a juntarse suave. Mirarlo dos veces deja la sala muy tranquila.
 [PAUSE|4.0]
 [157|NARRATOR_NATIVE_en|0.80] Your open palm rests on the cool limestone rim where one stray drop touches your knuckle while the rest stays dry. Sharing both weathers lets your shoulders loosen easily.
 [PAUSE|2.0]
@@ -678,9 +678,9 @@
 [PAUSE|4.0]
 [158|NARRATOR_NATIVE_en|0.80] Standing up again, you see rain still falling cleanly past the shiny roof tiles into the pool. Behind you the garden murmurs faintly, and the quiet order of the villa feels clear.
 [PAUSE|2.0]
-[158|NARRATOR_TARGET_es|0.75] Al ponerte de pie, el cuadrado de cielo sigue igual sobre la pileta. Las tejas brillan en el borde y sueltan el agua. Ya conoces la forma tranquila de toda la casa.
+[158|NARRATOR_TARGET_es|0.75] Al ponerte de pie, ves la lluvia caer limpia junto a las tejas brillantes hacia la pileta. Detrás el jardín murmura suave, y el orden tranquilo de la villa queda claro.
 [PAUSE|2.0]
-[158|NARRATOR_TARGET_es_repeat|0.70] Al ponerte de pie, el cuadrado de cielo sigue igual sobre la pileta. Las tejas brillan en el borde y sueltan el agua. Ya conoces la forma tranquila de toda la casa.
+[158|NARRATOR_TARGET_es_repeat|0.70] Al ponerte de pie, ves la lluvia caer limpia junto a las tejas brillantes hacia la pileta. Detrás el jardín murmura suave, y el orden tranquilo de la villa queda claro.
 [PAUSE|4.0]
 [159|NARRATOR_NATIVE_en|0.80] Though the cistern stays hidden beneath the paving, its lower quiet supports the room while the pool holds steady. For this calm breath, simply standing beside the water feels plenty.
 [PAUSE|2.0]
@@ -690,21 +690,21 @@
 [PAUSE|4.0]
 [160|NARRATOR_NATIVE_en|0.80] Your breath settles to the steady pulse of the atrium drops. Unlike the wet street outside, rain works here in calm order while clean oil lamps keep the floor bright.
 [PAUSE|2.0]
-[160|NARRATOR_TARGET_es|0.75] La respiración sigue el ritmo parejo de las gotas en la sala. Aquí la lluvia trabaja en orden y calma bajo el techo. Las lámparas arden limpias sin humo sobre el suelo seco.
+[160|NARRATOR_TARGET_es|0.75] Tu respiración sigue el pulso parejo de las gotas del atrio. A diferencia de la calle mojada, la lluvia trabaja aquí en calma mientras las lámparas limpias alumbran el suelo.
 [PAUSE|2.0]
-[160|NARRATOR_TARGET_es_repeat|0.70] La respiración sigue el ritmo parejo de las gotas en la sala. Aquí la lluvia trabaja en orden y calma bajo el techo. Las lámparas arden limpias sin humo sobre el suelo seco.
+[160|NARRATOR_TARGET_es_repeat|0.70] Tu respiración sigue el pulso parejo de las gotas del atrio. A diferencia de la calle mojada, la lluvia trabaja aquí en calma mientras las lámparas limpias alumbran el suelo.
 [PAUSE|4.0]
 [161|NARRATOR_NATIVE_en|0.80] Whether rain lasts until dawn or fades into stillness, the roof and cistern handle the night on their own. Nothing asks you to decide or adjust a single thing.
 [PAUSE|2.0]
-[161|NARRATOR_TARGET_es|0.75] Si la lluvia sigue mucho tiempo o si baja despacio, el techo y la cisterna trabajan solos. No hay nada que elegir ni cambiar aquí. La casa ya sabe cuidar la noche mojada.
+[161|NARRATOR_TARGET_es|0.75] La lluvia puede durar hasta el alba o bajar a la calma. El techo y la cisterna cuidan la noche solos. Nada pide decidir ni cambiar una sola cosa.
 [PAUSE|2.0]
-[161|NARRATOR_TARGET_es_repeat|0.70] Si la lluvia sigue mucho tiempo o si baja despacio, el techo y la cisterna trabajan solos. No hay nada que elegir ni cambiar aquí. La casa ya sabe cuidar la noche mojada.
+[161|NARRATOR_TARGET_es_repeat|0.70] La lluvia puede durar hasta el alba o bajar a la calma. El techo y la cisterna cuidan la noche solos. Nada pide decidir ni cambiar una sola cosa.
 [PAUSE|4.0]
 [162|NARRATOR_NATIVE_en|0.80] You linger beside the golden pool while the small drain sends water toward the vault below. With garden and street quiet behind you, the whole atrium rests in stillness.
 [PAUSE|2.0]
-[162|NARRATOR_TARGET_es|0.75] Quedas un instante junto al borde con luz dorada sobre el agua cercana. El desagüe oscuro lleva el resto hacia abajo. Con la calle lejos y el jardín atrás, la casa descansa en silencio.
+[162|NARRATOR_TARGET_es|0.75] Quedas un instante junto a la pileta dorada. El desagüe pequeño envía agua hacia la bóveda abajo. Con el jardín y la calle en calma atrás, todo el atrio descansa en silencio.
 [PAUSE|2.0]
-[162|NARRATOR_TARGET_es_repeat|0.70] Quedas un instante junto al borde con luz dorada sobre el agua cercana. El desagüe oscuro lleva el resto hacia abajo. Con la calle lejos y el jardín atrás, la casa descansa en silencio.
+[162|NARRATOR_TARGET_es_repeat|0.70] Quedas un instante junto a la pileta dorada. El desagüe pequeño envía agua hacia la bóveda abajo. Con el jardín y la calle en calma atrás, todo el atrio descansa en silencio.
 [PAUSE|4.0]
 [IMAGE|10] First-person view of a cool stone passage and a round cistern opening in the floor, water sounding below, no people
 [163|NARRATOR_NATIVE_en|0.80] You follow the dry wall to a low stone doorway in the corner. Cool air drifts out around your ankles while rain keeps brightening the pool behind you.
@@ -751,9 +751,9 @@
 [PAUSE|4.0]
 [170|NARRATOR_NATIVE_en|0.80] The passage curves gently left around an open stone corner. Past the turn, warm atrium air lingers behind while cool underground stillness rests gently across your face.
 [PAUSE|2.0]
-[170|NARRATOR_TARGET_es|0.75] El pasillo gira suave a la izquierda sin ninguna puerta cerrada. Después de la esquina, el aire tibio queda atrás. Un frescor tranquilo y profundo descansa sobre la cara.
+[170|NARRATOR_TARGET_es|0.75] El pasillo gira suave a la izquierda por una esquina abierta de piedra. Después del giro, el aire tibio queda atrás mientras un frescor tranquilo descansa en tu cara.
 [PAUSE|2.0]
-[170|NARRATOR_TARGET_es_repeat|0.70] El pasillo gira suave a la izquierda sin ninguna puerta cerrada. Después de la esquina, el aire tibio queda atrás. Un frescor tranquilo y profundo descansa sobre la cara.
+[170|NARRATOR_TARGET_es_repeat|0.70] El pasillo gira suave a la izquierda por una esquina abierta de piedra. Después del giro, el aire tibio queda atrás mientras un frescor tranquilo descansa en tu cara.
 [PAUSE|4.0]
 [171|NARRATOR_NATIVE_en|0.80] The leafy garden scent fades completely, replaced by clean mineral air like water stored in cool clay. Drawing a slow breath brings mild stillness deep into your chest.
 [PAUSE|2.0]
@@ -799,9 +799,9 @@
 [PAUSE|4.0]
 [178|NARRATOR_NATIVE_en|0.80] One clear drop rises from the deep vault, followed by wide stillness and a sense of depth. Beneath the atrium floor, this stone cistern quietly collects the night rain.
 [PAUSE|2.0]
-[178|NARRATOR_TARGET_es|0.75] Desde el fondo sube el sonido de una sola gota seguido de un silencio hondo. Aquí termina el largo camino de la lluvia del techo. Tu rodilla descansa firme del lado seco.
+[178|NARRATOR_TARGET_es|0.75] Una gota clara sube desde la bóveda honda, seguida de un silencio amplio y profundo. Debajo del suelo del atrio, esta cisterna de piedra recoge con calma la lluvia nocturna.
 [PAUSE|2.0]
-[178|NARRATOR_TARGET_es_repeat|0.70] Desde el fondo sube el sonido de una sola gota seguido de un silencio hondo. Aquí termina el largo camino de la lluvia del techo. Tu rodilla descansa firme del lado seco.
+[178|NARRATOR_TARGET_es_repeat|0.70] Una gota clara sube desde la bóveda honda, seguida de un silencio amplio y profundo. Debajo del suelo del atrio, esta cisterna de piedra recoge con calma la lluvia nocturna.
 [PAUSE|4.0]
 [179|NARRATOR_NATIVE_en|0.80] Both feet stay safely back while your hands rest loosely on your raised knee. Behind you waits the short corridor back to the atrium whenever you choose to rise.
 [PAUSE|2.0]
@@ -811,9 +811,9 @@
 [PAUSE|4.0]
 [180|NARRATOR_NATIVE_en|0.80] You wait beside the dry rim while cool air keeps your brow clear. For this quiet breath, the dark stored water below becomes the calm center of the whole villa.
 [PAUSE|2.0]
-[180|NARRATOR_TARGET_es|0.75] Esperas con calma junto al borde seco mientras el aire fresco despeja la frente. La sala tibia queda a un giro atrás. El agua oscura abajo es el centro quieto de la casa.
+[180|NARRATOR_TARGET_es|0.75] Esperas junto al borde seco mientras el aire fresco despeja tu frente. En esta respiración tranquila, el agua oscura guardada abajo es el centro calmo de toda la villa.
 [PAUSE|2.0]
-[180|NARRATOR_TARGET_es_repeat|0.70] Esperas con calma junto al borde seco mientras el aire fresco despeja la frente. La sala tibia queda a un giro atrás. El agua oscura abajo es el centro quieto de la casa.
+[180|NARRATOR_TARGET_es_repeat|0.70] Esperas junto al borde seco mientras el aire fresco despeja tu frente. En esta respiración tranquila, el agua oscura guardada abajo es el centro calmo de toda la villa.
 [PAUSE|4.0]
 
 ## BLOCK: RECALL_3
@@ -915,9 +915,9 @@
 [PAUSE|4.0]
 [197|NARRATOR_NATIVE_en|0.80] Back beside the dry wall, you watch amber rain rings move calmly across the shallow pool. Behind you, the covered vault holds its quiet rainwater cleanly under the paving.
 [PAUSE|2.0]
-[197|NARRATOR_TARGET_es|0.75] Sales junto a la pared seca bajo el cuadrado de cielo con lluvia. Círculos dorados corren suaves por el agua. Detrás de ti, la cisterna oculta guarda el agua en calma bajo el suelo.
+[197|NARRATOR_TARGET_es|0.75] De vuelta junto a la pared seca, miras anillos ámbar de lluvia moverse en la pileta baja. Detrás de ti, la bóveda cubierta guarda el agua tranquila bajo el suelo.
 [PAUSE|2.0]
-[197|NARRATOR_TARGET_es_repeat|0.70] Sales junto a la pared seca bajo el cuadrado de cielo con lluvia. Círculos dorados corren suaves por el agua. Detrás de ti, la cisterna oculta guarda el agua en calma bajo el suelo.
+[197|NARRATOR_TARGET_es_repeat|0.70] De vuelta junto a la pared seca, miras anillos ámbar de lluvia moverse en la pileta baja. Detrás de ti, la bóveda cubierta guarda el agua tranquila bajo el suelo.
 [PAUSE|4.0]
 [IMAGE|11] First-person view of a dry wooden bench beside the atrium pool, two small lamps, rain in the open roof, no people
 [198|NARRATOR_NATIVE_en|0.80] You pause between cool passage air and warm lamplight while the quiet atrium stays unchanged. Set cleanly against the plaster wall waits a pale wooden bench beside the pool.
@@ -964,28 +964,28 @@
 [PAUSE|4.0]
 [205|NARRATOR_NATIVE_en|0.80] Deep below the floor, the faint cistern tick sounds once during a brief hush before gentle roof rain covers it again. That nearer sound remains soft and steady to follow.
 [PAUSE|2.0]
-[205|NARRATOR_TARGET_es|0.75] Debajo del suelo el golpe lejano de la cisterna suena apenas una vez en una pausa breve. Luego la lluvia cercana del techo cubre el sonido otra vez como una manta muy suave.
+[205|NARRATOR_TARGET_es|0.75] Muy abajo del suelo, el toque leve de la cisterna suena una vez en una pausa breve. Luego la lluvia suave del techo lo cubre otra vez. Ese sonido cercano sigue suave y parejo.
 [PAUSE|2.0]
-[205|NARRATOR_TARGET_es_repeat|0.70] Debajo del suelo el golpe lejano de la cisterna suena apenas una vez en una pausa breve. Luego la lluvia cercana del techo cubre el sonido otra vez como una manta muy suave.
+[205|NARRATOR_TARGET_es_repeat|0.70] Muy abajo del suelo, el toque leve de la cisterna suena una vez en una pausa breve. Luego la lluvia suave del techo lo cubre otra vez. Ese sonido cercano sigue suave y parejo.
 [PAUSE|4.0]
 [206|NARRATOR_NATIVE_en|0.80] A gentle heaviness settles into your shoulders as the long walk finally sets itself down. The warm plaster wall supports your back while the sturdy bench holds the rest effortlessly.
 [PAUSE|2.0]
-[206|NARRATOR_TARGET_es|0.75] Un peso suave y agradable baja por los hombros después del largo camino. Nada en la sala pide atención ni esfuerzo. La pared tibia y el banco firme sostienen todo el cuerpo.
+[206|NARRATOR_TARGET_es|0.75] Un peso suave baja por los hombros mientras la larga caminata descansa por fin. La pared tibia de yeso sostiene tu espalda y el banco firme sostiene el resto sin esfuerzo.
 [PAUSE|2.0]
-[206|NARRATOR_TARGET_es_repeat|0.70] Un peso suave y agradable baja por los hombros después del largo camino. Nada en la sala pide atención ni esfuerzo. La pared tibia y el banco firme sostienen todo el cuerpo.
+[206|NARRATOR_TARGET_es_repeat|0.70] Un peso suave baja por los hombros mientras la larga caminata descansa por fin. La pared tibia de yeso sostiene tu espalda y el banco firme sostiene el resto sin esfuerzo.
 [PAUSE|4.0]
 [IMAGE|12] First-person view from the bench of the quiet pool and the dark square of sky, night rain, no people
 [207|NARRATOR_NATIVE_en|0.80] Your eyelids lower halfway while the oil flame blurs softly at the edge of view. Across the floor, the dark pool holds gentle gold ripples under the quiet night rain.
 [PAUSE|2.0]
-[207|NARRATOR_TARGET_es|0.75] Los párpados bajan despacio y la llama se vuelve una luz suave y borrosa. La pileta oscura guarda pequeños reflejos dorados bajo la lluvia. Mirar así resulta fácil y descansado.
+[207|NARRATOR_TARGET_es|0.75] Los párpados bajan a la mitad. La llama de aceite se vuelve suave y borrosa al borde de la vista. Sobre el suelo, la pileta oscura guarda suaves ondas doradas bajo la lluvia nocturna tranquila.
 [PAUSE|2.0]
-[207|NARRATOR_TARGET_es_repeat|0.70] Los párpados bajan despacio y la llama se vuelve una luz suave y borrosa. La pileta oscura guarda pequeños reflejos dorados bajo la lluvia. Mirar así resulta fácil y descansado.
+[207|NARRATOR_TARGET_es_repeat|0.70] Los párpados bajan a la mitad. La llama de aceite se vuelve suave y borrosa al borde de la vista. Sobre el suelo, la pileta oscura guarda suaves ondas doradas bajo la lluvia nocturna tranquila.
 [PAUSE|4.0]
 [208|NARRATOR_NATIVE_en|0.80] Your breath naturally follows the rain, rising easily across soft drops and resting out during each brief quiet. Your jaw softens cleanly while the bench holds your weight.
 [PAUSE|2.0]
-[208|NARRATOR_TARGET_es|0.75] La respiración sigue las gotas sin contar nada, entrando suave con la lluvia y saliendo en la calma breve. La boca queda cerrada y tranquila mientras descansas en el banco seco.
+[208|NARRATOR_TARGET_es|0.75] La respiración sigue la lluvia, entrando fácil entre gotas suaves y saliendo en cada calma breve. Tu mandíbula se afloja con suavidad mientras el banco firme sostiene todo tu peso.
 [PAUSE|2.0]
-[208|NARRATOR_TARGET_es_repeat|0.70] La respiración sigue las gotas sin contar nada, entrando suave con la lluvia y saliendo en la calma breve. La boca queda cerrada y tranquila mientras descansas en el banco seco.
+[208|NARRATOR_TARGET_es_repeat|0.70] La respiración sigue la lluvia, entrando fácil entre gotas suaves y saliendo en cada calma breve. Tu mandíbula se afloja con suavidad mientras el banco firme sostiene todo tu peso.
 [PAUSE|4.0]
 [209|NARRATOR_NATIVE_en|0.80] The mosaic paving around the bench stays dry while no roof mist reaches this quiet wall. Rain keeps cleanly inside the pool, leaving your ankles warm and your seat peaceful.
 [PAUSE|2.0]
@@ -995,21 +995,21 @@
 [PAUSE|4.0]
 [210|NARRATOR_NATIVE_en|0.80] The rainy street and the deep underground vault now feel equally distant and calm. Here beside the pool, the dry wooden bench beneath you is the only near thing.
 [PAUSE|2.0]
-[210|NARRATOR_TARGET_es|0.75] La calle mojada y el pozo profundo quedan ya lejos y en calma. Ambas cosas siguen tranquilas en su sitio. Aquí junto a ti solo está la madera tibia y seca del banco.
+[210|NARRATOR_TARGET_es|0.75] La calle con lluvia y la bóveda profunda se sienten ahora igual de lejanas y calmas. Aquí junto a la pileta, el banco de madera seca es lo único cercano.
 [PAUSE|2.0]
-[210|NARRATOR_TARGET_es_repeat|0.70] La calle mojada y el pozo profundo quedan ya lejos y en calma. Ambas cosas siguen tranquilas en su sitio. Aquí junto a ti solo está la madera tibia y seca del banco.
+[210|NARRATOR_TARGET_es_repeat|0.70] La calle con lluvia y la bóveda profunda se sienten ahora igual de lejanas y calmas. Aquí junto a la pileta, el banco de madera seca es lo único cercano.
 [PAUSE|4.0]
 [211|NARRATOR_NATIVE_en|0.80] A brief garden breeze leans the lamp flame softly and brings one crisp trace of damp rosemary. Then the small flame stands straight again while the room settles deeper.
 [PAUSE|2.0]
-[211|NARRATOR_TARGET_es|0.75] Una brisa del jardín inclina apenas la llama y trae un rastro verde de hojas húmedas. En un instante la luz vuelve a quedar recta y firme dentro de la sala tranquila.
+[211|NARRATOR_TARGET_es|0.75] Una brisa breve del jardín inclina suave la llama. Trae un rastro limpio de romero húmedo. Luego la llama pequeña vuelve a quedar recta mientras la sala entra en más calma.
 [PAUSE|2.0]
-[211|NARRATOR_TARGET_es_repeat|0.70] Una brisa del jardín inclina apenas la llama y trae un rastro verde de hojas húmedas. En un instante la luz vuelve a quedar recta y firme dentro de la sala tranquila.
+[211|NARRATOR_TARGET_es_repeat|0.70] Una brisa breve del jardín inclina suave la llama. Trae un rastro limpio de romero húmedo. Luego la llama pequeña vuelve a quedar recta mientras la sala entra en más calma.
 [PAUSE|4.0]
 [212|NARRATOR_NATIVE_en|0.80] Your relaxed fingers seek no task while one fingertip rests near a smooth ridge of bench grain. Without tracing or adjusting anything, you let the peaceful room keep its own pace.
 [PAUSE|2.0]
-[212|NARRATOR_TARGET_es|0.75] Las manos no buscan ninguna tarea en la sala. Un dedo descansa junto a una veta suave de la madera tibia. No hace falta mover nada mientras la noche sigue su curso tranquilo.
+[212|NARRATOR_TARGET_es|0.75] Tus dedos sueltos no buscan tarea mientras una yema descansa junto a una veta lisa del banco. Sin mover ni ajustar nada, dejas que la sala tranquila siga su propio ritmo.
 [PAUSE|2.0]
-[212|NARRATOR_TARGET_es_repeat|0.70] Las manos no buscan ninguna tarea en la sala. Un dedo descansa junto a una veta suave de la madera tibia. No hace falta mover nada mientras la noche sigue su curso tranquilo.
+[212|NARRATOR_TARGET_es_repeat|0.70] Tus dedos sueltos no buscan tarea mientras una yema descansa junto a una veta lisa del banco. Sin mover ni ajustar nada, dejas que la sala tranquila siga su propio ritmo.
 [PAUSE|4.0]
 [213|NARRATOR_NATIVE_en|0.80] You let go of counting ripples on the pool, trusting the atrium to keep the night's rhythm. Through lowered eyes, fresh golden rings drift softly toward the near stone rim.
 [PAUSE|2.0]
@@ -1031,9 +1031,9 @@
 [PAUSE|4.0]
 [216|NARRATOR_NATIVE_en|0.80] Your walk from street to garden, pool, cistern, and dry bench is complete. Warm lamplight remains beside you while the silent Roman house rests peacefully beneath steady night rain.
 [PAUSE|2.0]
-[216|NARRATOR_TARGET_es|0.75] El paseo termina ahora, desde la calle mojada hasta este banco seco. La pileta responde con su sonido suave. Puedes quedarte aquí con la lámpara encendida mientras la casa descansa en silencio.
+[216|NARRATOR_TARGET_es|0.75] Tu camino desde la calle al jardín, la pileta, la cisterna y el banco seco termina. La luz cálida sigue junto a ti mientras la casa romana descansa bajo la lluvia.
 [PAUSE|2.0]
-[216|NARRATOR_TARGET_es_repeat|0.70] El paseo termina ahora, desde la calle mojada hasta este banco seco. La pileta responde con su sonido suave. Puedes quedarte aquí con la lámpara encendida mientras la casa descansa en silencio.
+[216|NARRATOR_TARGET_es_repeat|0.70] Tu camino desde la calle al jardín, la pileta, la cisterna y el banco seco termina. La luz cálida sigue junto a ti mientras la casa romana descansa bajo la lluvia.
 [PAUSE|4.0]
 
 ## BLOCK: PLOT_TARGET_1
@@ -1113,7 +1113,7 @@
 [IMAGE|06] First-person view of a Roman atrium at night, rain falling through a square roof opening into a shallow pool, no people
 [251|NARRATOR_TARGET_es|0.75] Al cruzar el umbral, el aire más cálido de la sala reemplaza el frescor del jardín. El suelo es de grandes losas limpias de piedra, y en el centro del atrio la lluvia cae por una abertura cuadrada del techo hacia un estanque.
 [PAUSE|2.5]
-[252|NARRATOR_TARGET_es|0.75] Detrás queda el jardín lloviendo sobre sus hojas, mientras aquí todo el agua entra por una sola abertura cuadrada en el techo. Te detienes donde las paredes secas enmarcan el cielo y el estanque juntos.
+[252|NARRATOR_TARGET_es|0.75] Detrás queda el jardín lloviendo sobre sus hojas, mientras aquí toda el agua entra por una sola abertura cuadrada en el techo. Te detienes donde las paredes secas enmarcan el cielo y el estanque juntos.
 [PAUSE|2.5]
 
 ## BLOCK: PLOT_TARGET_2
@@ -1255,7 +1255,7 @@
 [PAUSE|2.5]
 [317|NARRATOR_TARGET_es|0.75] El suelo alrededor del banco permanece seco y ninguna brizna de agua del techo abierto alcanza esta pared. La lluvia trabaja ordenada dentro del estanque y deja tus tobillos templados y tranquilos.
 [PAUSE|2.5]
-[318|NARRATOR_TARGET_es|0.75] La calle es ya solo lluvia sobre piedras lejanas y la cisterna es apenas una gota honda en lo oscuro. Ambas quedan lejos y en paz; lo único cercano es esta madera seca bajo tus manos.
+[318|NARRATOR_TARGET_es|0.75] La calle es ya solo lluvia sobre piedras lejanas y la cisterna es apenas una gota honda en la oscuridad. Ambas quedan lejos y en paz; lo único cercano es esta madera seca bajo tus manos.
 [PAUSE|2.5]
 [319|NARRATOR_TARGET_es|0.75] Una leve brisa del jardín inclina un instante la llama, trayendo por una respiración el aroma verde y mojado de las plantas, antes de que la lámpara y toda la sala vuelvan a quedar firmes.
 [PAUSE|2.5]
