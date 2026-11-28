@@ -445,7 +445,7 @@ async function createServer() {
     app.use(vite.middlewares);
   } else if (fs.existsSync(DIST_DIR)) {
     app.use(express.static(DIST_DIR));
-    app.get('*', (_req, res) => {
+    app.get('/{*splat}', (_req, res) => {
       res.sendFile(path.join(DIST_DIR, 'index.html'));
     });
   }
