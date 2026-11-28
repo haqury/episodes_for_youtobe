@@ -70,9 +70,9 @@
 [PAUSE|1.5]
 [020|NARRATOR_NATIVE_en|0.85] Along the right-hand rafters, small bundles of dried herbs hang upside down in tidy rows from dark twine. Whenever warm air rises gently from the center of the room, the pale stems turn a fraction of an inch. Their soft shadows drift across the edge of the wool rug and fade again. Outside the far gable window, thick cloud still hides the moon.
 [PAUSE|1.5]
-[020|NARRATOR_TARGET_es|0.78] La hierba está seca.
+[020|NARRATOR_TARGET_es|0.78] Las hierbas están secas.
 [PAUSE|1.5]
-[020|NARRATOR_NATIVE_en_translate|0.85] The herb is dry.
+[020|NARRATOR_NATIVE_en_translate|0.85] The herbs are dry.
 [PAUSE|2.0]
 [021|NARRATOR_NATIVE_en|0.85] Your hands hang empty at your sides, and there is nothing you need to carry or mend. A last bead of street rain slips from your coat cuff and disappears instantly into the thirsty wool rug. The attic is drier and warmer than the night outside, and it offers its shelter freely. You stand still for a moment, letting the room settle around you.
 [PAUSE|1.5]
@@ -283,9 +283,9 @@
 [IMAGE|10] First-person view of an empty bowl and a folded cloth on a narrow table under the herbs, no people
 [085|NARRATOR_NATIVE_en|0.82] You touch the folded linen cloth beside the bowl and find it soft, thick, and faintly scented with lavender. Someone washed, dried, and folded it carefully days ago and laid it here without hurry. You leave the cloth folded neatly just as you found it. Nearby, a tiny trickle of rainwater sings softly down the outer gutter pipe.
 [PAUSE|1.5]
-[085|NARRATOR_TARGET_es|0.75] La tela es suave. La mesa está tranquila.
+[085|NARRATOR_TARGET_es|0.75] La tela es suave. La mesa está quieta.
 [PAUSE|1.5]
-[085|NARRATOR_NATIVE_en_translate|0.82] The cloth is soft. The table is calm.
+[085|NARRATOR_NATIVE_en_translate|0.82] The cloth is soft. The table is still.
 [PAUSE|2.5]
 [086|NARRATOR_NATIVE_en|0.82] Raising your gaze just above the stoneware bowl, you notice a small iron hook holding a plain brass snuffer and a cold candle stub. No flame is needed when the sealed bottles and the moon already share their gentle glow. The room keeps its dim, sleep-friendly twilight effortlessly. You breathe out slowly and feel your chest soften.
 [PAUSE|1.5]
@@ -308,7 +308,7 @@
 [PAUSE|1.5]
 [091|NARRATOR_TARGET_es|0.75] Estás sentado en silencio. La luz verde está lejos.
 [PAUSE|1.5]
-[091|NARRATOR_NATIVE_en_translate|0.82] You are seated in silence. The green light is far.
+[091|NARRATOR_NATIVE_en_translate|0.82] You are seated in silence. The green light is far away.
 [PAUSE|2.5]
 [092|NARRATOR_NATIVE_en|0.82] You stretch your legs lightly forward onto the woven wool rug and let your ankles fall comfortably outward. There is no dampness left in your shoes or along the hem of your coat. Gentle warmth radiates inward from the thick wool beneath you and wraps slowly around your knees. Your hands lie open and heavy on your lap with fingers relaxed.
 [PAUSE|1.5]
@@ -395,9 +395,9 @@
 [IMAGE|02] First-person view of a worn wooden stair climbing away from the storm, honey light from above, no people
 [113|NARRATOR_NATIVE_en|0.80] Your damp shoe finds the smooth hollow in each worn wooden step. Beside your shoulder, the plaster wall feels dry and mild. Far-off thunder softens behind thick brick and timber.
 [PAUSE|2.0]
-[113|NARRATOR_TARGET_es|0.75] Tu zapato pisa la madera suave de cada escalón. La pared junto a tu hombro está seca y tibia. El trueno suena mucho más lejos ahora. La casa guarda silencio.
+[113|NARRATOR_TARGET_es|0.75] Tu zapato húmedo pisa el centro suave de cada escalón. La pared junto al hombro está seca. También se siente tibia al tacto. El trueno lejano suena suave detrás del ladrillo y la madera.
 [PAUSE|2.0]
-[113|NARRATOR_TARGET_es_repeat|0.70] Tu zapato pisa la madera suave de cada escalón. La pared junto a tu hombro está seca y tibia. El trueno suena mucho más lejos ahora. La casa guarda silencio.
+[113|NARRATOR_TARGET_es_repeat|0.70] Tu zapato húmedo pisa el centro suave de cada escalón. La pared junto al hombro está seca. También se siente tibia al tacto. El trueno lejano suena suave detrás del ladrillo y la madera.
 [PAUSE|4.0]
 [IMAGE|03] First-person view of a small landing window full of rain, no moon, no people
 [114|NARRATOR_NATIVE_en|0.80] A square landing window shows wet roofs and dark cloud with no moon yet. Above the bend in the stairs, warm honey-colored light grows brighter. You turn calmly and climb higher.
@@ -617,15 +617,15 @@
 [PAUSE|4.0]
 [149|NARRATOR_NATIVE_en|0.80] The thick cushion yields beneath you while the dry wall supports your back comfortably. Your shoes rest neatly on the faded rug. Roof rain turns into a soft blanket of sound overhead.
 [PAUSE|2.0]
-[149|NARRATOR_TARGET_es|0.75] El cojín cede bajo tu peso y la pared seca sostiene tu espalda. Tus zapatos descansan sobre la alfombra limpia. El calor sube por tu cuello. La lluvia arriba suena como una manta suave.
+[149|NARRATOR_TARGET_es|0.75] El cojín grueso cede bajo tu peso. La pared seca sostiene tu espalda con calma. Tus zapatos descansan sobre la alfombra gastada. La lluvia arriba suena como una manta suave.
 [PAUSE|2.0]
-[149|NARRATOR_TARGET_es_repeat|0.70] El cojín cede bajo tu peso y la pared seca sostiene tu espalda. Tus zapatos descansan sobre la alfombra limpia. El calor sube por tu cuello. La lluvia arriba suena como una manta suave.
+[149|NARRATOR_TARGET_es_repeat|0.70] El cojín grueso cede bajo tu peso. La pared seca sostiene tu espalda con calma. Tus zapatos descansan sobre la alfombra gastada. La lluvia arriba suena como una manta suave.
 [PAUSE|4.0]
 [150|NARRATOR_NATIVE_en|0.80] From your low seat, the distant bottles form a calm horizon of green, blue, and soft rose. At this distance, their hum feels warm and gentle against your ear. Seeing the row glow is enough.
 [PAUSE|2.0]
-[150|NARRATOR_TARGET_es|0.75] Desde el suelo, las botellas forman un horizonte verde, azul y rosa. Desde aquí su sonido es más suave y tibio al oído. No necesitas contar los frascos. Mirar la luz basta.
+[150|NARRATOR_TARGET_es|0.75] Desde el asiento bajo, las botellas forman un horizonte verde, azul y rosa. A esta distancia su sonido es tibio. Llega muy suave al oído. Mirar brillar la fila es suficiente.
 [PAUSE|2.0]
-[150|NARRATOR_TARGET_es_repeat|0.70] Desde el suelo, las botellas forman un horizonte verde, azul y rosa. Desde aquí su sonido es más suave y tibio al oído. No necesitas contar los frascos. Mirar la luz basta.
+[150|NARRATOR_TARGET_es_repeat|0.70] Desde el asiento bajo, las botellas forman un horizonte verde, azul y rosa. A esta distancia su sonido es tibio. Llega muy suave al oído. Mirar brillar la fila es suficiente.
 [PAUSE|4.0]
 [151|NARRATOR_NATIVE_en|0.80] Dried herb bundles frame your view in pale silver along the rafters. One slender stem sways slightly past the small pane and stops. The storm has moved on, leaving only gentle rain behind.
 [PAUSE|2.0]
@@ -708,9 +708,9 @@
 [PAUSE|4.0]
 [164|NARRATOR_NATIVE_en|0.80] Your fingers trace the cool belly of the round green bottle without touching its wax-sealed cork. Inside the thick glass, tiny sparks drift lazily like sleeping fireflies. A gentle warmth meets your skin.
 [PAUSE|2.0]
-[164|NARRATOR_TARGET_es|0.75] Tus dedos tocan el vidrio curvo y frío de la botella redonda. Dentro flotan pequeñas luces pálidas muy despacio. Una sensación tibia sube por tu mano mientras miras. Luego bajas el brazo con calma.
+[164|NARRATOR_TARGET_es|0.75] Tus dedos tocan el vidrio curvo y frío de la botella redonda. No tocan el corcho con cera. Dentro flotan pequeñas chispas pálidas muy despacio. Una sensación tibia y suave toca tu piel.
 [PAUSE|2.0]
-[164|NARRATOR_TARGET_es_repeat|0.70] Tus dedos tocan el vidrio curvo y frío de la botella redonda. Dentro flotan pequeñas luces pálidas muy despacio. Una sensación tibia sube por tu mano mientras miras. Luego bajas el brazo con calma.
+[164|NARRATOR_TARGET_es_repeat|0.70] Tus dedos tocan el vidrio curvo y frío de la botella redonda. No tocan el corcho con cera. Dentro flotan pequeñas chispas pálidas muy despacio. Una sensación tibia y suave toca tu piel.
 [PAUSE|4.0]
 [165|NARRATOR_NATIVE_en|0.80] Right beside the green flask sits a slender teardrop bottle filled with soft evening blue. Its dim glow looks like twilight resting over a quiet pond. Only one tiny silver shimmer breathes gently inside.
 [PAUSE|2.0]
@@ -868,9 +868,9 @@
 [PAUSE|4.0]
 [190|NARRATOR_NATIVE_en|0.80] Looking down from the window, you trace a pale rectangle of moonlight across the narrow wooden table. Cool silver meets distant green bottle light halfway across the rug. Your eyes drop softly to the tabletop.
 [PAUSE|2.0]
-[190|NARRATOR_TARGET_es|0.75] Miras abajo y ves una figura de luz blanca sobre la mesa estrecha. La luz fría de la luna toca el brillo verde en la alfombra. El aire entre las dos luces parece muy tranquilo.
+[190|NARRATOR_TARGET_es|0.75] Miras abajo desde la ventana. Ves un rectángulo pálido de luna sobre la mesa estrecha. La luz fría toca el brillo verde a mitad de la alfombra. Tus ojos bajan despacio hacia la mesa.
 [PAUSE|2.0]
-[190|NARRATOR_TARGET_es_repeat|0.70] Miras abajo y ves una figura de luz blanca sobre la mesa estrecha. La luz fría de la luna toca el brillo verde en la alfombra. El aire entre las dos luces parece muy tranquilo.
+[190|NARRATOR_TARGET_es_repeat|0.70] Miras abajo desde la ventana. Ves un rectángulo pálido de luna sobre la mesa estrecha. La luz fría toca el brillo verde a mitad de la alfombra. Tus ojos bajan despacio hacia la mesa.
 [PAUSE|4.0]
 [191|NARRATOR_NATIVE_en|0.80] The narrow walnut table stands against the wall with moonlight pooling over its smooth center. A single dried mint leaf rests near one corner. Everything else along the wood stays tidy and bare.
 [PAUSE|2.0]
@@ -960,9 +960,9 @@
 [PAUSE|4.0]
 [205|NARRATOR_NATIVE_en|0.80] A thin cloud passes over the moon outside the gable window, dimming the table light to pearl grey. Across the rug, the green bottles feel even warmer in the deeper shade. Your gaze softens gently.
 [PAUSE|2.0]
-[205|NARRATOR_TARGET_es|0.75] Una nube fina cruza sobre la luna y baja la luz de la mesa. En esa sombra más honda, las botellas verdes dan más calma al cuarto. Parpadeas despacio y sueltas la vista lejos.
+[205|NARRATOR_TARGET_es|0.75] Una nube fina cruza sobre la luna afuera de la ventana. La luz de la mesa baja a un gris perla. En esa sombra más honda, las botellas verdes se sienten más cálidas. Tu mirada se suaviza despacio.
 [PAUSE|2.0]
-[205|NARRATOR_TARGET_es_repeat|0.70] Una nube fina cruza sobre la luna y baja la luz de la mesa. En esa sombra más honda, las botellas verdes dan más calma al cuarto. Parpadeas despacio y sueltas la vista lejos.
+[205|NARRATOR_TARGET_es_repeat|0.70] Una nube fina cruza sobre la luna afuera de la ventana. La luz de la mesa baja a un gris perla. En esa sombra más honda, las botellas verdes se sienten más cálidas. Tu mirada se suaviza despacio.
 [PAUSE|4.0]
 [206|NARRATOR_NATIVE_en|0.80] Your eyelids grow pleasantly heavy in the warm dry air of the loft. Through half-closed lashes, the glowing shelf blurs into soft green, gold, and blue. Every sharp line melts quietly into shadow.
 [PAUSE|2.0]
@@ -1015,9 +1015,9 @@
 [PAUSE|4.0]
 [214|NARRATOR_NATIVE_en|0.80] Every sound in the attic now feels soft-edged and distant like rain soaking into moss. The quiet chord of the glass stays low beneath your ribs. You sink deeper into the warm cushion.
 [PAUSE|2.0]
-[214|NARRATOR_TARGET_es|0.75] Cada sonido en el ático suena lejano y blando como lluvia sobre el musgo. La nota baja del vidrio sigue suave bajo tu pecho. Las hierbas respiran menta arriba mientras te hundes en calma.
+[214|NARRATOR_TARGET_es|0.75] Cada sonido en el ático suena lejano y blando. Es como lluvia cayendo sobre el musgo. La nota baja del vidrio sigue suave bajo tu pecho. Te hundes más en el cojín tibio.
 [PAUSE|2.0]
-[214|NARRATOR_TARGET_es_repeat|0.70] Cada sonido en el ático suena lejano y blando como lluvia sobre el musgo. La nota baja del vidrio sigue suave bajo tu pecho. Las hierbas respiran menta arriba mientras te hundes en calma.
+[214|NARRATOR_TARGET_es_repeat|0.70] Cada sonido en el ático suena lejano y blando. Es como lluvia cayendo sobre el musgo. La nota baja del vidrio sigue suave bajo tu pecho. Te hundes más en el cojín tibio.
 [PAUSE|4.0]
 [215|NARRATOR_NATIVE_en|0.80] Nothing in the loft needs changing or remembering as midnight settles over the rooftops. Rain stays outside on the shingles while warm light rests inside the glass. There is only warmth and calm darkness.
 [PAUSE|2.0]
