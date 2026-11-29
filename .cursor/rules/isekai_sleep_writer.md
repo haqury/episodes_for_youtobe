@@ -24,6 +24,7 @@ globs: ["templates/template_isekai_sleep/**", "channels/**"]
 2. Прочитай `series_bible.md` плейлиста, `# BRIEF:` эпизода, `backlog.csv`, `published.csv` и соседние `script.md`. ID совпадает с бэклогом.
 3. Дедуп между эпизодами: по соседним `script.md` (или опционально `python scripts/db_manager.py check …`). Целевая фраза не копирует уже опубликованную в плейлисте; новое слово — один раз на канал по смыслу.
 4. Папка: `channels/<X>/playlists/<PLAYLIST_FOLDER>/episodes/<ID>_<slug>/`. `<PLAYLIST_FOLDER>` = `{id}_{slug}` из `playlists.json`. Slug латиницей через `_`.
+5. **Мастер-словарь канала (`vocab_master_a1_b2.csv`):** если в папке канала есть `vocab_master_a1_b2.csv`, прочитай его перед написанием или обновлением эпизода. Выбирай слова со `Status=todo`, у которых `Suggested_Playlists` подходит к текущему плейлисту (например, `S07` или `all`), в порядке приоритета `A1 → A2 → B1/B2`. Все слова, которые естественно ложатся в сцены эпизода, включай в `# BRIEF: Слова:` и `NARRATOR_TARGET` (не нарушая Presente de Indicativo и грамматику A1), чтобы как можно быстрее закрыть весь список.
 
 ## Обязательная редактура и QA перед сдачей
 
@@ -36,6 +37,7 @@ globs: ["templates/template_isekai_sleep/**", "channels/**"]
 3. **`_translate`:** после каждой целевой реплики в `ACT_1`–`ACT_6` есть `NARRATOR_NATIVE_<язык>_translate` с тем же ID; перевод точный, без лишнего. Темп `_translate` = темп `NARRATOR_NATIVE` той же фазы акта (см. «Четыре фазы»).
 4. **Структура:** `ACT_1`–`ACT_6` — по **18 связок** на акт (в `ACT_1` дополнительно хук `000`); `RECALL_1`–`RECALL_3` — по **36 связок** (ID `109`–`216`); `PLOT_TARGET_1`–`PLOT_TARGET_3` — по **36 связок** (ID `217`–`324`, темп `0.75`, пауза `[PAUSE|2.5]`). ID строго возрастают; в актах 1–3 — **3–4** вставки `TARGET` на акт, в актах 4–6 — **5–6**; метки `[IMAGE|XX]` стоят во всех трёх проходах (`ACT`, `RECALL`, `PLOT_TARGET`). Темпы, паузы и `PLAYLIST_SEQUENCE` — как в «Четыре фазы».
 5. **`# BRIEF:`** в шапке совпадает с сюжетом; `metadata.md` без персонажей-гидов, если в сценарии их нет.
+6. **Обновление `vocab_master_a1_b2.csv`:** после завершения или правки `script.md` обнови в `channels/<X>/vocab_master_a1_b2.csv` поля `Status` (`todo` → `covered`), `Playlist_IDs`, `Episode_IDs` и `Occurrences` по строкам `NARRATOR_TARGET_*` (без `_repeat`) всех готовых эпизодов канала, чтобы прогресс покрытия оставался актуальным.
 
 ### Отчёт пользователю
 
