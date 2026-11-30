@@ -10,7 +10,7 @@
 
 ### Description
 
-Arcane Library Tower at Night. Шелест бумаги и тихое пламя свечей. A quiet night for simple Spanish.
+Arcane Library Tower at Night. Soft rustling parchment and quiet candlelight for learning simple Spanish while resting.
 
 ### Tags
 

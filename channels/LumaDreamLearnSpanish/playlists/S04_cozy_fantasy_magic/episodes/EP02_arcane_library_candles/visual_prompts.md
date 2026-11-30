@@ -1,7 +1,7 @@
-PROMPT: First-person night view of candlelight between tall book stacks, no people, 16:9, no text
-PROMPT: First-person night view of loose scrolls resting on a reading desk, no letters, no people, 16:9, no text
-PROMPT: First-person night view of a spiral stair in a stone tower, no people, 16:9, no text
-PROMPT: First-person night view of soft shadows on wooden shelves, no people, 16:9, no text
-PROMPT: First-person night view of a single flame in a brass holder, no people, 16:9, no text
-PROMPT: First-person night view of a high tower window at night, no people, 16:9, no text
-PROMPT: First-person night view of a quiet aisle of closed books, no people, 16:9, no text
+PROMPT: First-person night view of a pale stone courtyard and tall arched oak library door under clear autumn stars with warm amber light in upper tower windows, no people, 16:9, no text
+PROMPT: First-person night view of a broad curved stone spiral staircase with a dark walnut handrail and woven wool runner lit by warm brass sconces in a stone tower, no people, 16:9, no text
+PROMPT: First-person night view inside a grand circular arcane library with tall oak bookcases, wool carpet, warm beeswax candles in brass holders, and faint floating scrolls overhead, no people, 16:9, no text
+PROMPT: First-person night view along a high wooden balcony with pale cream parchment scrolls tied in silk ribbons hovering gently beside carved oak shelves under warm candlelight, no people, 16:9, no text
+PROMPT: First-person night view of a half-unrolled blank parchment scroll with geometric star drawings resting on a smooth oak lectern beside a glowing brass candle stand, no people, 16:9, no text
+PROMPT: First-person night view inside a cozy top tower reading sanctuary with a low stone hearth fire, a deep green velvet armchair with cream wool blanket, a stoneware teapot, and starlit mountains through a tall arched window, no people, 16:9, no text
+PROMPT: First-person late night view of one lone candle burning softly inside crystal glass beside a closed leather book, glowing hearth ash, and quiet dark oak bookshelves under starlight, no people, 16:9, no text
