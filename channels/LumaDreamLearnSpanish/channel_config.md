@@ -7,7 +7,7 @@
 - Тема: изучение языка на слух (Comprehensible Input / TPRS), уют-исекай перед сном.
 - Уровень: A1. Одно новое слово за раз, 3–4 знакомых слова вокруг.
 - Формат: длинные аудио-ролики 2.5–3 часа (картинки + озвучка + тихий ambient).
-- Подача: ночное путешествие от первого лица. В историческом плейлисте зритель идёт за спокойным местным проводником в простом тканом плаще с тусклым фонарём (со спины или вполоборота, лицо не в фокусе). Серый кот Аурелиус — только для чисто фэнтезийного плейлиста.
+- Подача: ночное путешествие от первого лица. Разрешены: исторические личности (если органично попадают в сюжет), персонажи и спутники (если это фэнтези-сеттинг, например серый кот Аурелиус или спокойный проводник), а также местные жители (если их спокойные действия описывают быт тех времён). В кадре фигуры подаются спокойно и ненавязчиво (в мягком свете, со спины, вполоборота или на расстоянии).
 - Запреты: никакого хоррора, никаких медицинских обещаний про сон («выучишь язык во сне», «лечит бессонницу»), никаких внезапных поворотов и вопросов к зрителю.
 
 ## Машинные ключи (читает `scripts/isekai_config.py`)
@@ -21,7 +21,7 @@ MENTOR_TARGET: es-ES-AlvaroNeural
 NPC_TARGET: es-ES-AlvaroNeural
 SPEECH_SPEED_BIAS: 0.96
 SPEECH_PITCH: -12Hz
-BASE_STYLE_PROMPT: cozy dark anime illustration, muted desaturated colors for sleep, night jungle or ancient stone or temple, warm rain, a small pool of dim lantern light on wet leaves or stone, no people, chiaroscuro, no text, no neon, no horror
+BASE_STYLE_PROMPT: cozy dark anime illustration, muted desaturated colors for sleep, night jungle or ancient stone or temple, warm rain, a small pool of dim lantern light on wet leaves or stone, chiaroscuro, no text, no neon, no horror
 Channel Name: LumaDream: Learn Spanish
 Handle: @LumaDreamLearnSpanish
 
@@ -54,7 +54,7 @@ Handle: @LumaDreamLearnSpanish
 - Сценарий только в скобочной разметке смысловых ID: `[001|MENTOR_TARGET_es|0.82]`, `[001|transitions_bank_describe_in_native|0.90]`, `[PAUSE|2.5]`, блоки `## BLOCK:`, затем `## PLAYLIST_SEQUENCE` по фазам: все `full`, потом все `target_only`, потом все `shuffle_target`.
 - Политика длины: уникальные блоки короткие, акт ≈ 3–5 минут в режиме `mode=full`. `PLAYLIST_SEQUENCE` растягивает уникальный текст к 2.5–3 часам (full → target_only → shuffle_target с повторами). Пример `EP01_example` — короткий референс, а не полная ночь.
 - Каждая целевая фраза сразу получает перевод на родной язык (в блоке для full).
-- `visual_prompts.md`: строки `PROMPT:` — только сцена. `BASE_STYLE_PROMPT` добавляет `generate_images.py`. Каждая строка заканчивается на `16:9, no text`. В кадре нет людей и именных проводников.
+- `visual_prompts.md`: строки `PROMPT:` — только сцена. `BASE_STYLE_PROMPT` добавляет `generate_images.py`. Каждая строка заканчивается на `16:9, no text`. Люди в кадре допустимы в рамках правил (исторические личности по сюжету, персонажи в фэнтези-сеттинге, местные жители за тихим бытом эпохи — мягкий свет, спокойная поза, без резких эмоций и текста).
 - Дедуп: перед новым эпизодом сверять `backlog.csv` и `published.csv`.
 - `Expected_Views`: медиана `Views_7d` из `published.csv`. Если публикаций нет — `1000-5000` и пометка `Тест`.
 

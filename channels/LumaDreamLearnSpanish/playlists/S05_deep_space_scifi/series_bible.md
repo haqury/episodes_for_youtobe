@@ -4,8 +4,8 @@ _Убежище в глубоком космосе: уютные фантаст�
 
 ## World
 
-Quiet spaceships, moons, and distant planets at night. Soft cabin light, glass, and no people in frame.
+Quiet spaceships, moons, and distant planets at night. Soft cabin light, glass, and deep stillness.
 
 ## Frame
 
-First-person night frames. No people.
+First-person night frames. Usually empty and quiet; when fitting a story or fantastical station setting, calm crew or characters may appear softly lit, from behind, in three-quarter view, or at a distance.
