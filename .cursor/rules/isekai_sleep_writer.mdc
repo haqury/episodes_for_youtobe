@@ -49,9 +49,9 @@ globs: ["templates/template_isekai_sleep/**", "channels/**"]
 
 Пропорция **1 к 1**. В `ACT_1`–`ACT_6` ровно **18 связок на акт**, всего **108**. В `RECALL_1`, `RECALL_2`, `RECALL_3` ровно **36 связок на блок**, всего **108**: по одной связке на каждую сцену `001`–`108`, ничего не выкидывая. `RECALL_1` = сцены `001`–`036`, `RECALL_2` = `037`–`072`, `RECALL_3` = `073`–`108`. ID закрепления не повторяют ID сюжета и идут следом.
 
-1. **Хук `000`** (внутри `ACT_1_<SCENE>`, до первого слова изучаемого языка). Три реплики только `NARRATOR_NATIVE`, темп `0.88`. Паузы `[PAUSE|3.5]`…`[PAUSE|4.0]`. Смысл: тело отпускает день; воздух и звук места из `# BRIEF:`.
-2. **Фаза 1, `ACT_1_<SCENE>`–`ACT_3_<SCENE>`.** По **18 связок** в каждом акте, ~85% родного языка и ~15% изучаемого. Почти весь акт — сплошной `NARRATOR_NATIVE` (`0.84`) и `[PAUSE|1.5]`. Целевой язык только в **3–4 связках акта**, примерно раз в 4–5 связок. В такой связке: родной текст → `[PAUSE|1.5]` → одна короткая A1-фраза `NARRATOR_TARGET` (`0.78`) → `[PAUSE|1.5]` → `NARRATOR_NATIVE_<язык>_translate` (`0.84`) → `[PAUSE|2.0]`.
-3. **Фаза 2, `ACT_4_<SCENE>`–`ACT_6_<SCENE>`.** По **18 связок** в каждом акте, ~70% родного языка и ~30% изучаемого. Целевой язык в **5–6 связках акта**, примерно раз в 2–3 связки: 1–2 простых A1-предложения. Те же паузы, и после каждой целевой реплики обязателен `_translate`. Остальные связки акта — только родной язык.
+1. **Хук `000`** (внутри `ACT_1_<SCENE>`, до первого слова изучаемого языка). Три реплики только `NARRATOR_NATIVE`, темп `0.88`. Паузы не длиннее 2.0 с (`[PAUSE|2.0]`). Смысл: тело отпускает день; воздух и звук места из `# BRIEF:`.
+2. **Фаза 1, `ACT_1_<SCENE>`–`ACT_3_<SCENE>`.** По **18 связок** в каждом акте, ~85% родного языка и ~15% изучаемого. Почти весь акт — сплошной `NARRATOR_NATIVE` (`0.84`) и `[PAUSE|1.5]`. Целевой язык только в **3–4 связках акта**, примерно раз в 4–5 связок. В такой связке: родной текст → `[PAUSE|1.5]` → одна короткая A1-фраза `NARRATOR_TARGET` (`0.78`) → `[PAUSE|1.5]` → `NARRATOR_NATIVE_<язык>_translate` (`0.84`) → `[PAUSE|2.0]`. В актах без пауз длиннее `2.0` с.
+3. **Фаза 2, `ACT_4_<SCENE>`–`ACT_6_<SCENE>`.** По **18 связок** в каждом акте, ~70% родного языка и ~30% изучаемого. Целевой язык в **5–6 связках акта**, примерно раз в 2–3 связки: 1–2 простых A1-предложения. Те же паузы (не длиннее `[PAUSE|2.0]`), и после каждой целевой реплики обязателен `_translate`. Остальные связки акта — только родной язык.
 4. **Фаза 3, `RECALL_1`, `RECALL_2`, `RECALL_3`.** Это не сюжетные акты, а пошаговое закрепление каждой сцены. Каждая связка — один новый ID, строго так:
    1. `NARRATOR_NATIVE` (`0.88`) — **2–3 предложения, 25–35 слов**, эта сцена целиком.
    2. `[PAUSE|2.0]`
@@ -72,11 +72,11 @@ globs: ["templates/template_isekai_sleep/**", "channels/**"]
 
     ## BLOCK: ACT_1_<SCENE>
     [000|NARRATOR_NATIVE_en|0.88] Let the day slip from your shoulders, and let your hands rest open. Nothing you did today needs you now. The night can be slow.
-    [PAUSE|3.5]
+    [PAUSE|2.0]
     [000|NARRATOR_NATIVE_en_scene|0.88] The air of this place is close and mild. A small sound repeats, and the dark around you stays kind.
-    [PAUSE|4.0]
+    [PAUSE|2.0]
     [000|NARRATOR_NATIVE_en_lantern|0.88] A low warm light touches what is nearest. The rest of the room can wait.
-    [PAUSE|3.5]
+    [PAUSE|2.0]
     [001|NARRATOR_NATIVE_en|0.84] The nearest surface is cool under your hand. A small sound repeats in the same place. The air does not hurry. You stay with that sound.
     [PAUSE|1.5]
     [002|NARRATOR_NATIVE_en|0.84] The same place is still around you. The light is lower than before. A quiet texture meets your hand.
