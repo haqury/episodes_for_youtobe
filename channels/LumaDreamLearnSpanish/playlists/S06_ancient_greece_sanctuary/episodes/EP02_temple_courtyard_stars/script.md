@@ -6,11 +6,11 @@
 
 ## BLOCK: ACT_1_SANCTUARY_GATE
 [000|NARRATOR_NATIVE_en|0.88] Let the weight of the day settle quietly off your shoulders, and allow your hands to rest loose beside you. Unclench your jaw and let your breathing find an easy, unhurried pace. Nothing from earlier asks for your attention anymore. You have all night to simply linger in stillness and rest.
-[PAUSE|2.0]
+[PAUSE|3.5]
 [000|NARRATOR_NATIVE_en_scene|0.88] Warm evening air moves softly across a quiet hilltop sanctuary in ancient Greece long after dusk. Sun-warmed limestone paving holds mild afternoon heat beneath an open canopy of clear stars. A mild sea breeze passes gently between tall dark cypresses without bringing any footsteps or voices.
-[PAUSE|2.0]
+[PAUSE|4.0]
 [000|NARRATOR_NATIVE_en_lantern|0.88] Most of this quiet evening unfolds gently in English, keeping the sanctuary courtyard clear and restful as you explore at your own speed. Every once in a while, a short Spanish phrase arrives softly and is translated right beside the moment. Nothing here needs memorizing or effort before you drift toward sleep.
-[PAUSE|2.0]
+[PAUSE|3.5]
 [IMAGE|01] First-person night view looking along a pale limestone sanctuary path bordered by cypress trees toward an open arched stone temple courtyard gate lit by a single clay oil lamp under Greek stars, no people
 [001|NARRATOR_NATIVE_en|0.85] You pause near the foot of a pale limestone path rising calmly along a quiet Greek hillside beneath clear midnight stars. Slender dark cypress trees stand motionless on either side of the smooth stone track. Wild mountain thyme grows along low dry borders, releasing a clean dry fragrance in the mild night air. Ahead, a single oil lamp warms the open sanctuary gate.
 [PAUSE|1.5]
@@ -62,7 +62,7 @@
 [PAUSE|1.5]
 [018|NARRATOR_TARGET_es|0.78] Entras despacio en el patio abierto.
 [PAUSE|1.5]
-[018|NARRATOR_NATIVE_en_translate|0.85] You enter slowly into the open courtyard.
+[018|NARRATOR_NATIVE_en_translate|0.85] You enter the open courtyard slowly.
 [PAUSE|2.0]
 
 ## BLOCK: ACT_2_STARLIT_COURTYARD
@@ -136,7 +136,7 @@
 [PAUSE|2.0]
 [041|NARRATOR_NATIVE_en|0.85] Leaving your fingertips gliding lightly off the carved flute, you continue slowly past two quiet recessed wooden temple doors. Heavy bronze studs gleam dimly along dark cypress planks closed neatly for the silent night hours. No lock clinks and no hinges creak anywhere down the sheltered corridor. Only soft quietness keeps watch behind those smooth timber panels until morning.
 [PAUSE|1.5]
-[042|NARRATOR_NATIVE_en|0.85] Near the middle of the shaded gallery sits a broad low bench carved from a single pale block of weathered limestone. Resting quietly atop one end sits an old folded linen cloth left dry and spotless against the wall. You brush past the smooth carved seat without sitting down just yet, letting your eyes follow the line of pillars ahead. Everything remains orderly and calm.
+[042|NARRATOR_NATIVE_en|0.85] Near the middle of the shaded gallery sits a broad low bench carved from a single pale block of weathered limestone. Resting neatly atop one end sits an old folded linen cloth left dry and spotless against the wall. You brush past the smooth carved seat without sitting down just yet, letting your eyes follow the line of pillars ahead. Amber lamp pools mark each column base.
 [PAUSE|1.5]
 [043|NARRATOR_NATIVE_en|0.85] Overhead, dark cedar rafters fit neatly into carved stone pockets without a single loose timber or creaking joint. Faint resinous wood scent drifts lightly down through the warm sheltered air beneath the clay eaves. Outside between the pillars, the open courtyard stars shine crystal clear above the central marble altar. Indoor shelter and wide open night sky share one peaceful edge.
 [PAUSE|1.5]
@@ -161,15 +161,15 @@
 [PAUSE|1.5]
 [049|NARRATOR_NATIVE_en_translate|0.85] The dark water is cold and still.
 [PAUSE|2.0]
-[050|NARRATOR_NATIVE_en|0.85] Beside the marble basin stand two tall unpainted clay amphorae resting securely on low braided straw rings. Smooth damp sheen coats their rounded sides faintly where cool spring water sits stored inside baked terracotta. You trail two dry fingers lightly across one cool clay handle without tilting the heavy vessel. Everything around the quiet corner fountain remains calm, grounded, and neatly placed.
+[050|NARRATOR_NATIVE_en|0.85] Beside the marble basin stand two tall unpainted clay amphorae resting securely on low braided straw rings. Smooth damp sheen coats their rounded sides faintly where cool spring water sits stored inside baked terracotta. You trail two dry fingers lightly across one cool clay handle without tilting the heavy vessel. Dark spring water beside the jars stays level inside its smooth marble bowl.
 [PAUSE|1.5]
 [051|NARRATOR_NATIVE_en|0.85] Stepping half a pace backward from the reflective water bowl, you glance back down the long quiet line of the western portico. Soft amber oil lamps hang evenly down the shadowy gallery like quiet beads of warm honey. Beyond the fluted pillars, the vast courtyard opens smoothly again toward an ancient dark tree silhouette across the square. The quiet outer terrace calls you onward.
 [PAUSE|1.5]
-[052|NARRATOR_NATIVE_en|0.85] You follow the northern colonnade return for a few easy steps where smooth flagstones meet open courtyard earth ahead. Faint warmth still clings gently to the shaded wall behind your shoulder while crisp night air greets your face. Listening carefully, you hear zero crickets, zero voices, and zero distant footsteps across the quiet stone sanctuary. Only soft evening stillness fills the wide space.
+[052|NARRATOR_NATIVE_en|0.85] You follow the northern colonnade return for a few easy steps where smooth flagstones meet open courtyard earth ahead. Faint warmth still clings gently to the shaded wall behind your shoulder while crisp night air greets your face. Listening carefully, you hear zero crickets, zero voices, and zero distant footsteps across the quiet stone sanctuary. Cool starlight settles gently along the smooth marble curb beside your sandals.
 [PAUSE|1.5]
 [053|NARRATOR_NATIVE_en|0.85] Pausing at the last fluted corner column before stepping back beneath the stars, you rest your shoulders effortlessly down. One long, unhurried exhale leaves your lips quietly without disturbing the still air inside the portico. Looking outward, you see the spreading dark canopy of an ancient sacred olive tree rooted near the far wall. Its silvered leaves catch faint light calmly.
 [PAUSE|1.5]
-[054|NARRATOR_NATIVE_en|0.85] Stepping cleanly down the single marble stair back into the open night air, you carry the deep quiet of the portico with you. Smooth limestone flags guide your sandals easily toward the ancient olive tree waiting across the courtyard. Everything behind you under the roof rests undisturbed in warm amber shadow. The vast quiet sanctuary wraps gently around every unhurried step.
+[054|NARRATOR_NATIVE_en|0.85] Stepping cleanly down the single marble stair back into the open night air, you carry the deep quiet of the portico with you. Smooth limestone flags guide your sandals easily toward the ancient olive tree waiting across the courtyard. Behind your shoulders, shaded portico pillars stand dim under warm amber oil light. Open starlit paving leads smoothly forward across the square.
 [PAUSE|1.5]
 [054|NARRATOR_TARGET_es|0.78] Todo el patio guarda un silencio hondo.
 [PAUSE|1.5]
@@ -190,7 +190,7 @@
 [PAUSE|2.0]
 [058|NARRATOR_NATIVE_en|0.82] Letting your palm slide smoothly down from the dry bark, you lean lightly forward to glance upward through the dark canopy. Thin gaps between twisted olive boughs open straight onto crisp silver pinpoints scattered across the indigo sky. Whenever a gentle breath of night air touches the hilltop, narrow leaves whisper once and settle instantly quiet. No sudden rustle disturbs the calm branches.
 [PAUSE|1.5]
-[059|NARRATOR_NATIVE_en|0.82] Moving slowly around the circular stone border, you notice fallen dried olive leaves tucked softly along the curb joints. Beneath the curved root ledge, pale limestone blocks fit cleanly together to protect the ancient soil bed from washing away. Smooth pebbles scattered gently across the earth reflect barely any light in the velvet shadow. Every step around the sacred tree stays unhurried and light.
+[059|NARRATOR_NATIVE_en|0.82] Moving slowly around the circular stone border, you notice fallen dried olive leaves tucked softly along the curb joints. Beneath the curved root ledge, pale limestone blocks fit cleanly together to protect the ancient soil bed from washing away. Smooth pebbles scattered gently across the earth lie dim inside velvet shadow. Soft dust cushions your sandals as you turn toward the outer wall.
 [PAUSE|1.5]
 [060|NARRATOR_NATIVE_en|0.82] Stepping out from beneath the far side of the olive boughs, you face the unobstructed northern sky opening cleanly above the courtyard parapet. Vast clear night spreads outward past the hillside sanctuary with zero clouds crossing the constellations. Bright stars sit sharp, still, and unblinking directly over the quiet sanctuary ridge. Watching their patient calm eases every lingering thought from behind your eyes.
 [PAUSE|1.5]
@@ -202,7 +202,7 @@
 [PAUSE|1.5]
 [062|NARRATOR_NATIVE_en|0.82] You step close enough to see delicate painted red bands circling the broad curved shoulders of the tall terracotta jars. Clean olive oil and spring water rest sealed safely inside their narrow mouths beneath smooth wooden stoppers. Subtle starlight traces a soft silver highlight down one rounded clay cheek while deep shadow hugs the opposite curve. Nothing in this quiet corner asks to be moved.
 [PAUSE|1.5]
-[063|NARRATOR_NATIVE_en|0.82] Touching the cool rounded neck of the nearest clay vessel lightly with two fingertips, you feel smooth fired earth beneath your skin. The tall terracotta jar stays cool even beside stone slabs that kept afternoon sun until dusk. Neat clay handles curve cleanly downward without a single crack or chip anywhere along the shoulder. Everything around the small stone slab rests in quiet harmony.
+[063|NARRATOR_NATIVE_en|0.82] Touching the cool rounded neck of the nearest clay vessel lightly with two fingertips, you feel smooth fired earth beneath your skin. The tall terracotta jar stays cool even beside stone slabs that kept afternoon sun until dusk. Neat clay handles curve cleanly downward without a single crack or chip anywhere along the shoulder. Both tall jars sit upright beside the cold incense dish.
 [PAUSE|1.5]
 [063|NARRATOR_TARGET_es|0.75] Un ánfora alta descansa junto al muro. El barro está fresco y liso.
 [PAUSE|1.5]
@@ -220,7 +220,7 @@
 [PAUSE|2.0]
 [067|NARRATOR_NATIVE_en|0.82] Leaning lightly on your wrists along the warm stone coping, you notice how soft evening air feels against your knuckles and cheeks. Mild Aegean breeze climbs gradually over the stone parapet, carrying faint mountain lavender and warm pine needles from lower ridges. Zero wind gusts pull at your sleeves, only a calm slow wave of gentle freshness. Your shoulders settle down comfortably lower than before.
 [PAUSE|1.5]
-[068|NARRATOR_NATIVE_en|0.82] Glancing back briefly over your left shoulder, you see the entire temple courtyard resting peacefully behind the ancient olive tree. Pale limestone flags gleam softly under indigo starlight while distant portico lamps cast faint warm amber arches along the sheltered gallery. Between the tall dark olive trunk and low marble altar, the wide square remains empty and still. Everything stays tucked inside silent stone walls.
+[068|NARRATOR_NATIVE_en|0.82] Glancing back briefly over your left shoulder, you see the entire temple courtyard resting peacefully behind the ancient olive tree. Pale limestone flags gleam softly under indigo starlight while distant portico lamps cast faint warm amber arches along the sheltered gallery. Between the tall dark olive trunk and low marble altar, the wide square remains empty and still. Thick limestone walls hold that quiet space safely apart from the valley.
 [PAUSE|1.5]
 [069|NARRATOR_NATIVE_en|0.82] Turning back slightly toward the shadowed eastern corner along the parapet, you feel deep peace settling cleanly through the open court. Neither distant hooves nor hushed footsteps break the stillness of this hilltop sanctuary at midnight. Only warm limestone, silvered olive leaves, and patient stars keep quiet company with your slow breathing. You walk gently along the low stone wall toward a corner bench.
 [PAUSE|1.5]
@@ -247,17 +247,17 @@
 [PAUSE|1.5]
 [075|NARRATOR_NATIVE_en|0.82] Every couple of calm breaths, another feather-light wave of evening air glides quietly across the limestone wall and through the olive boughs. It touches your cheeks softly, carries faint dried thyme across the terrace, and fades smoothly back into absolute stillness. There is zero sudden chill or sharp draft anywhere along this sheltered corner. Only gentle, unhurried coolness passes peacefully over the stone.
 [PAUSE|1.5]
-[075|NARRATOR_TARGET_es|0.75] Una brisa tibia pasa muy suave. El aire de la noche acaricia tu cara.
+[075|NARRATOR_TARGET_es|0.75] Una brisa tibia pasa muy suave. El aire de la noche toca tu cara.
 [PAUSE|1.5]
-[075|NARRATOR_NATIVE_en_translate|0.82] A warm breeze passes very gently. The night air touches your face softly.
+[075|NARRATOR_NATIVE_en_translate|0.82] A warm breeze passes very gently. The night air touches your face.
 [PAUSE|2.0]
 [076|NARRATOR_NATIVE_en|0.82] Beside your left elbow, the tiny terracotta wall lamp burns quietly inside its shallow carved stone pocket. Its low steady amber flame barely reaches the nearest olive twigs, leaving the wide courtyard wrapped cleanly in peaceful night blue. Warm stone beneath your palms holds an easy, comforting temperature like sunlit bread cooled slightly after dusk. Watching that small steady glow makes your eyelids feel pleasantly heavy.
 [PAUSE|1.5]
-[077|NARRATOR_NATIVE_en|0.82] Letting your chin lift slightly without straining your neck, you gaze lazily upward past the low courtyard wall into open sky. Clear stars shine brightly from horizon to zenith without flickering through dusty heat or rising haze. Subtle silver starlight settles calmly across pale temple column tops on the opposite side of the square. Everything under the open night dome appears vast, balanced, and deeply safe.
+[077|NARRATOR_NATIVE_en|0.82] Letting your chin lift slightly without straining your neck, you gaze lazily upward past the low courtyard wall into open sky. Clear stars shine brightly from horizon to zenith without flickering through dusty heat or rising haze. Subtle silver starlight settles calmly across pale temple column tops on the opposite side of the square. Even the tallest fluted capitals stay clear against deep indigo.
 [PAUSE|1.5]
-[078|NARRATOR_NATIVE_en|0.82] Resting still on the warm corner bench, you feel how effortlessly deep calm settles across the entire hilltop sanctuary. Wide indigo heavens arch patiently overhead while quiet valleys sleep untouched far below the parapet wall. Neither anxious thoughts nor daytime plans belong inside this serene marble space tonight. Pure quietude fills every inch between earth and distant stars.
+[078|NARRATOR_NATIVE_en|0.82] Resting still on the warm corner bench, you feel how effortlessly deep calm settles across the entire hilltop sanctuary. Wide indigo heavens arch patiently overhead while quiet valleys sleep untouched far below the parapet wall. Neither anxious thoughts nor daytime plans belong inside this serene marble space tonight. Your breathing slows naturally to match the unhurried rhythm of the night.
 [PAUSE|1.5]
-[078|NARRATOR_TARGET_es|0.75] El cielo grande trae mucha paz. Todo el mundo parece tranquilo desde aquí.
+[078|NARRATOR_TARGET_es|0.75] El cielo grande trae mucha paz. El mundo entero parece tranquilo desde aquí.
 [PAUSE|1.5]
 [078|NARRATOR_NATIVE_en_translate|0.82] The wide sky brings deep peace. The whole world seems calm from here.
 [PAUSE|2.0]
@@ -273,7 +273,7 @@
 [PAUSE|2.0]
 [082|NARRATOR_NATIVE_en|0.82] After several relaxed minutes, you reach calmly sideways to draw the folded undyed wool cloak closer across your lap. Soft brushed wool feels cozy, dry, and faintly scented with clean cedar storage chests and mountain air. Draped lightly across your knees, it keeps away the mild coolness rising gently off the night breeze. Warm stone below and soft wool above hold you cleanly in comfort.
 [PAUSE|1.5]
-[083|NARRATOR_NATIVE_en|0.82] Leaning your head back carefully until your crown touches the smooth warm limestone wall, you let your jaw go slack. Every muscle along your temples, cheeks, and neck yields easily to quiet gravity on the stone seat. Across the open square, the pale marble altar stands faintly luminous beneath motionless white stars. The quiet sanctuary expects nothing from you except unhurried stillness.
+[083|NARRATOR_NATIVE_en|0.82] Leaning your head back carefully until your crown touches the smooth warm limestone wall, you let your jaw go slack. Every muscle along your temples, cheeks, and neck yields easily to quiet gravity on the stone seat. Across the open square, the pale marble altar stands faintly luminous beneath motionless white stars. Your breathing slows easily to match the hush across the stones.
 [PAUSE|1.5]
 [084|NARRATOR_NATIVE_en|0.82] Closing your eyes briefly for three long easy breaths, you feel the calm shape of the temple courtyard lingering behind your lids. Warm limestone walls enclose the open square gently while clear stars keep watch high above the portico roof. When your heavy eyelids lift again, the whole silent courtyard looks softer and darker than before. Peace holds steady inside every shadowed column bay.
 [PAUSE|1.5]
@@ -285,7 +285,7 @@
 [PAUSE|1.5]
 [086|NARRATOR_NATIVE_en|0.82] You uncurl your fingers completely against the soft folds of wool resting lightly across your waist and palms. Warmth spreads evenly from the stone backrest straight down into your relaxed forearms and fingertips. Another whisper of mild hillside breeze passes softly through the silvered olive canopy without waking a single dried leaf on the path. Your breathing settles into long, effortless, quiet waves.
 [PAUSE|1.5]
-[087|NARRATOR_NATIVE_en|0.82] Looking sideways toward the spreading olive branches beside your bench, you watch dark shadow gather calmly along the pale courtyard wall. Narrow leaves blend softly into the deep indigo sky until only subtle silver outlines trace the upper crown. Beneath the boughs, the low limestone tree ring fades gently into dark quiet earth. Everything familiar around the courtyard softens peacefully together.
+[087|NARRATOR_NATIVE_en|0.82] Looking sideways toward the spreading olive branches beside your bench, you watch dark shadow gather calmly along the pale courtyard wall. Narrow leaves blend softly into the deep indigo sky until only subtle silver outlines trace the upper crown. Beneath the boughs, the low limestone tree ring fades gently into dark earth. Only faint silver edges trace the highest twigs.
 [PAUSE|1.5]
 [087|NARRATOR_TARGET_es|0.75] El olivo oscuro guarda sombra tibia. Sus hojas descansan quietas bajo el cielo.
 [PAUSE|1.5]
@@ -295,7 +295,7 @@
 [PAUSE|1.5]
 [089|NARRATOR_NATIVE_en|0.82] Stretching comfortably along the wide warm bench, you settle the folded wool pillow cleanly underneath your cheek and ear. Smooth woven wool cushions your head while the sturdy limestone block holds your full weight steady and warm. Cool starlit air drifts gently above the parapet edge without chilling your covered shoulders. Looking straight up from the bench reveals the vast uncluttered sky overhead.
 [PAUSE|1.5]
-[090|NARRATOR_NATIVE_en|0.82] Beneath the wide open vault of stars, you draw the loose edge of wool smoothly up toward your collarbone and exhale long. Warmth from sun-baked temple stone radiates up through the cloak like a gentle earthen hearth long after embers fade. Above your quiet face, clear Greek night stretches endless, calm, and completely protective. Everything feels perfectly arranged for deep uninterrupted rest.
+[090|NARRATOR_NATIVE_en|0.82] Beneath the wide open vault of stars, you draw the loose edge of wool smoothly up toward your collarbone and exhale long. Warmth from sun-baked temple stone radiates up through the cloak like a gentle earthen hearth long after embers fade. Above your quiet face, clear Greek night stretches endless and mild. Soft wool holds steady warmth evenly across your chest.
 [PAUSE|1.5]
 [090|NARRATOR_TARGET_es|0.75] La noche serena envuelve el patio. El aire suave acompaña tu respiración lenta.
 [PAUSE|1.5]
@@ -328,7 +328,7 @@
 [PAUSE|1.5]
 [098|NARRATOR_NATIVE_en|0.82] You allow your lips to part barely a breath while your jaw softens completely against the folded wool pillow. Warmth spreads evenly across your palms, wrists, and ankles beneath the cozy dry cloak. Nothing left behind on the path or across the distant hills asks for another thought tonight. Your whole breathing rhythm slows naturally into deep calm ease.
 [PAUSE|1.5]
-[099|NARRATOR_NATIVE_en|0.82] Just before closing your eyes completely, you hold one quiet glance upward at the clear night sky above the olive leaves. Still white stars rest patiently across deep indigo velvet as though watching silently over the old stone court. No clouds gather, and no wind rises to hurry the peaceful hours away. Everything overhead remains gentle, vast, and timeless.
+[099|NARRATOR_NATIVE_en|0.82] Just before closing your eyes completely, you hold one quiet glance upward at the clear night sky above the olive leaves. Still white stars rest patiently across deep indigo velvet as though watching silently over the old stone court. No clouds gather, and no wind rises to hurry the peaceful hours away. Each star rests motionless above the dark rim of the olive canopy.
 [PAUSE|1.5]
 [099|NARRATOR_TARGET_es|0.75] Una estrella tranquila brilla en el cielo. La noche oscura cuida tu sueño.
 [PAUSE|1.5]
@@ -336,7 +336,7 @@
 [PAUSE|2.0]
 [100|NARRATOR_NATIVE_en|0.82] Lowering your heavy eyelids completely shut at last, you rest comfortably wrapped inside dark warmth and utter stillness. Behind closed eyes remain soft lingering shapes of silvered olive boughs, pale flagstones, and motionless white stars. Not one bright glow pierces the quiet velvet dark resting gently behind your lashes. Every limb settles heavy, warm, and unhurried against the stone bench.
 [PAUSE|1.5]
-[101|NARRATOR_NATIVE_en|0.82] Back beneath the corner portico eaves, dark still water inside the circular marble basin holds its tiny reflection of the stars untouched. Beside the carved parapet, terracotta jars and dry mountain herbs sleep quietly through the cool midnight hours. Warmth lingers gently inside the thick limestone wall supporting your resting shoulders and back. All around the sanctuary, everything stays peacefully silent.
+[101|NARRATOR_NATIVE_en|0.82] Back beneath the corner portico eaves, dark still water inside the circular marble basin holds its tiny reflection of the stars untouched. Beside the carved parapet, terracotta jars and dry mountain herbs sleep quietly through the cool midnight hours. Warmth lingers gently inside the thick limestone wall supporting your resting shoulders and back. Not even a dry olive leaf stirs along the flagstones nearby.
 [PAUSE|1.5]
 [102|NARRATOR_NATIVE_en|0.82] You notice only the soft rise and fall of your covered chest beneath the dry wool cloak as deep peace settles in. Air enters cool and scented lightly with sage before leaving warm and unhurried into the quiet dark. Zero voices, zero hurried steps, and zero restless sounds touch this hillside courtyard tonight. Only ancient stillness surrounds you completely.
 [PAUSE|1.5]
@@ -354,11 +354,11 @@
 [PAUSE|1.5]
 [105|NARRATOR_NATIVE_en_translate|0.82] The cool breeze passes slowly. The quiet night holds the temple.
 [PAUSE|2.0]
-[106|NARRATOR_NATIVE_en|0.82] Beneath the tall dark olive tree, fallen dry leaves stay motionless along the pale stone border until dawn. Cool clear water fills the stone basin calmly while tall terracotta amphorae keep quiet watch beside the low wall. Nothing changes abruptly, and nothing disturbs the deep restful calm stretching across the sanctuary ridge. You drift easily deeper into dark quiet peace.
+[106|NARRATOR_NATIVE_en|0.82] Beneath the tall dark olive tree, fallen dry leaves stay motionless along the pale stone border until dawn. Cool clear water fills the stone basin calmly while tall terracotta amphorae keep quiet watch beside the low wall. Neither breeze nor footsteps stir the mild air stretching across the sanctuary ridge. Every corner of the courtyard holds the same slow dusk until your thoughts turn dim.
 [PAUSE|1.5]
-[107|NARRATOR_NATIVE_en|0.82] Warm stone beneath soft folded wool keeps you grounded, unhurried, and completely protected through every calm hour ahead. Each soft inhale blends smoothly into the mild mountain air while your shoulders rest utterly slack. Overhead, bright timeless stars glide invisibly slowly across deep velvet indigo above the sacred court. Everything here belongs gently to quiet night.
+[107|NARRATOR_NATIVE_en|0.82] Warm stone beneath soft folded wool keeps you grounded, unhurried, and completely protected through every calm hour ahead. Each soft inhale blends smoothly into the mild mountain air while your shoulders rest utterly slack. Overhead, bright timeless stars glide slowly across deep velvet indigo above the sacred court. Soft wool keeps your shoulders warm while cool ridge air drifts past the wall.
 [PAUSE|1.5]
-[108|NARRATOR_NATIVE_en|0.82] Pale marble columns stand silent around the empty starlit square as the whole ancient temple courtyard rests until dawn. Under warm wool and mild evening air, nothing asks you to wake, move, or think until first light arrives. Calm stillness lingers evenly over every warm stone, olive leaf, and quiet star above. The peaceful night courtyard is wholly yours.
+[108|NARRATOR_NATIVE_en|0.82] Pale marble columns stand silent around the empty starlit square as the whole ancient temple courtyard rests until dawn. Under warm wool and mild evening air, nothing asks you to wake, move, or think until first light arrives. Calm stillness lingers evenly over every warm stone, olive leaf, and quiet star above. Your eyes stay closed as slow mountain breeze carries the silent courtyard toward morning.
 [PAUSE|1.5]
 [108|NARRATOR_TARGET_es|0.75] El templo antiguo guarda tu descanso. La noche serena queda en paz.
 [PAUSE|1.5]
@@ -399,9 +399,9 @@
 [PAUSE|4.0]
 [114|NARRATOR_NATIVE_en|0.80] Your right palm brushes a smooth weathered corner block beside the sanctuary entrance. Dry pale limestone feels gently warm and silky beneath your fingertips before you step nearer.
 [PAUSE|2.0]
-[114|NARRATOR_TARGET_es|0.75] Tu mano derecha roza un bloque liso junto a la entrada. La piedra seca y clara se siente suave y tibia bajo tus dedos. Los bordes muestran siglos de aire. Paras un instante antes de seguir.
+[114|NARRATOR_TARGET_es|0.75] Tu mano derecha roza un bloque liso junto a la entrada. La piedra seca y clara se siente tibia bajo tus dedos. Su borde gastado es muy suave al tacto. Paras un instante antes de seguir.
 [PAUSE|2.0]
-[114|NARRATOR_TARGET_es_repeat|0.70] Tu mano derecha roza un bloque liso junto a la entrada. La piedra seca y clara se siente suave y tibia bajo tus dedos. Los bordes muestran siglos de aire. Paras un instante antes de seguir.
+[114|NARRATOR_TARGET_es_repeat|0.70] Tu mano derecha roza un bloque liso junto a la entrada. La piedra seca y clara se siente tibia bajo tus dedos. Su borde gastado es muy suave al tacto. Paras un instante antes de seguir.
 [PAUSE|4.0]
 [115|NARRATOR_NATIVE_en|0.80] Outside the gate stand two slender clay jars holding dried olive twigs and pale lavender. Soft golden light touches their rounded clay sides while the wide entrance remains completely clear.
 [PAUSE|2.0]
@@ -429,9 +429,9 @@
 [PAUSE|4.0]
 [119|NARRATOR_NATIVE_en|0.80] Near the warm alcove, you catch the mild clean scent of olive oil inside baked clay. Soft shadows fill the gateway corners without harsh dark or bitter smoke.
 [PAUSE|2.0]
-[119|NARRATOR_TARGET_es|0.75] Cerca del hueco tibio notas el olor limpio de aceite de oliva. Sale suave del barro cocido sin humo amargo. Sombras blandas llenan los rincones de la puerta. Tus ojos se acostumbran pronto.
+[119|NARRATOR_TARGET_es|0.75] Cerca del hueco tibio notas el olor limpio de aceite de oliva. Sale suave del barro cocido. Sombras blandas llenan los rincones de la puerta. No hay oscuridad dura ni humo amargo.
 [PAUSE|2.0]
-[119|NARRATOR_TARGET_es_repeat|0.70] Cerca del hueco tibio notas el olor limpio de aceite de oliva. Sale suave del barro cocido sin humo amargo. Sombras blandas llenan los rincones de la puerta. Tus ojos se acostumbran pronto.
+[119|NARRATOR_TARGET_es_repeat|0.70] Cerca del hueco tibio notas el olor limpio de aceite de oliva. Sale suave del barro cocido. Sombras blandas llenan los rincones de la puerta. No hay oscuridad dura ni humo amargo.
 [PAUSE|4.0]
 [120|NARRATOR_NATIVE_en|0.80] Across the threshold, warm amber glow blends smoothly into cool silver starlight from above. Zero footsteps echo along the stone porticoes, and zero voices cross the quiet sanctuary hill.
 [PAUSE|2.0]
@@ -484,15 +484,15 @@
 [PAUSE|4.0]
 [128|NARRATOR_NATIVE_en|0.80] You stroll calmly toward the middle of the terrace with quiet steps across smooth dry stone. Warm evening air wraps evenly around your arms without sudden chill, loosening your chest.
 [PAUSE|2.0]
-[128|NARRATOR_TARGET_es|0.75] Caminas tranquilo hacia el centro de la terraza abierta. Cada paso suena casi nada sobre piedra seca y lisa. Aire tibio envuelve tus brazos sin frío repentino. El espacio amplio relaja tu pecho.
+[128|NARRATOR_TARGET_es|0.75] Caminas tranquilo hacia el centro de la terraza abierta. Cada paso suena apenas sobre piedra seca y lisa. Aire tibio envuelve tus brazos sin frío repentino. El espacio amplio relaja tu pecho.
 [PAUSE|2.0]
-[128|NARRATOR_TARGET_es_repeat|0.70] Caminas tranquilo hacia el centro de la terraza abierta. Cada paso suena casi nada sobre piedra seca y lisa. Aire tibio envuelve tus brazos sin frío repentino. El espacio amplio relaja tu pecho.
+[128|NARRATOR_TARGET_es_repeat|0.70] Caminas tranquilo hacia el centro de la terraza abierta. Cada paso suena apenas sobre piedra seca y lisa. Aire tibio envuelve tus brazos sin frío repentino. El espacio amplio relaja tu pecho.
 [PAUSE|4.0]
 [129|NARRATOR_NATIVE_en|0.80] Pausing halfway across the square, you look comfortably up at crisp white stars filling the dark blue vault. A faint silver band crosses overhead above the dark colonnade roofs.
 [PAUSE|2.0]
-[129|NARRATOR_TARGET_es|0.75] Paras a medio camino y miras arriba sin esfuerzo. Estrellas blancas llenan toda la bóveda azul oscura. Una banda pálida de plata cruza sobre los tejados en sombra. El cielo quieto hace pequeña toda prisa.
+[129|NARRATOR_TARGET_es|0.75] Paras a medio camino y miras arriba sin esfuerzo. Estrellas blancas llenan toda la bóveda azul oscura. Una banda pálida de plata cruza sobre los tejados. Las columnas quedan en sombra abajo.
 [PAUSE|2.0]
-[129|NARRATOR_TARGET_es_repeat|0.70] Paras a medio camino y miras arriba sin esfuerzo. Estrellas blancas llenan toda la bóveda azul oscura. Una banda pálida de plata cruza sobre los tejados en sombra. El cielo quieto hace pequeña toda prisa.
+[129|NARRATOR_TARGET_es_repeat|0.70] Paras a medio camino y miras arriba sin esfuerzo. Estrellas blancas llenan toda la bóveda azul oscura. Una banda pálida de plata cruza sobre los tejados. Las columnas quedan en sombra abajo.
 [PAUSE|4.0]
 [130|NARRATOR_NATIVE_en|0.80] Keeping your eyes lifted for several quiet breaths, you feel warm courtyard stone steadying your feet. Hundreds of steady stars rest still above the dark roofline without moving quickly.
 [PAUSE|2.0]
@@ -574,9 +574,9 @@
 [PAUSE|4.0]
 [143|NARRATOR_NATIVE_en|0.80] Stepping slowly back one pace, you watch soft shadow wrap around the carved shoulders beneath faint starlight. Every quiet line of the sculpture rests in patient stillness inside the dark court.
 [PAUSE|2.0]
-[143|NARRATOR_TARGET_es|0.75] Das un paso atrás sin prisa frente a la base. Sombra suave envuelve los hombros tallados bajo estrellas pálidas. Cada línea de la estatua descansa hecha para silencio largo. Sigues cómodo en el patio oscuro.
+[143|NARRATOR_TARGET_es|0.75] Das un paso atrás sin prisa frente a la base. Sombra suave envuelve los hombros tallados bajo estrellas pálidas. Cada línea de la estatua descansa en silencio largo. La figura queda quieta en el patio oscuro.
 [PAUSE|2.0]
-[143|NARRATOR_TARGET_es_repeat|0.70] Das un paso atrás sin prisa frente a la base. Sombra suave envuelve los hombros tallados bajo estrellas pálidas. Cada línea de la estatua descansa hecha para silencio largo. Sigues cómodo en el patio oscuro.
+[143|NARRATOR_TARGET_es_repeat|0.70] Das un paso atrás sin prisa frente a la base. Sombra suave envuelve los hombros tallados bajo estrellas pálidas. Cada línea de la estatua descansa en silencio largo. La figura queda quieta en el patio oscuro.
 [PAUSE|4.0]
 [144|NARRATOR_NATIVE_en|0.80] Turning away from the eastern wall, you look across the open starlit floor toward the covered western portico. Warm amber lamps beneath dark rafters glow gently above cool shaded steps ahead.
 [PAUSE|2.0]
@@ -601,9 +601,9 @@
 [PAUSE|4.0]
 [147|NARRATOR_NATIVE_en|0.80] Hanging bronze oil lamps burn steadily along the ceiling beams in soft golden pools. Long quiet shadows stretch evenly from each column base toward the inner sanctuary wall.
 [PAUSE|2.0]
-[147|NARRATOR_TARGET_es|0.75] Lámparas pequeñas de bronce cuelgan de cadenas bajo las vigas. Sus llamas doradas siguen quietas sin temblar en el aire calmo. Sombras largas van de cada columna hacia el muro interior. Nada brilla fuerte aquí.
+[147|NARRATOR_TARGET_es|0.75] Lámparas de bronce cuelgan de las vigas del techo. Arden quietas y dan charcos suaves de luz dorada. Sombras largas salen de cada columna. Llegan parejas hasta el muro interior del templo.
 [PAUSE|2.0]
-[147|NARRATOR_TARGET_es_repeat|0.70] Lámparas pequeñas de bronce cuelgan de cadenas bajo las vigas. Sus llamas doradas siguen quietas sin temblar en el aire calmo. Sombras largas van de cada columna hacia el muro interior. Nada brilla fuerte aquí.
+[147|NARRATOR_TARGET_es_repeat|0.70] Lámparas de bronce cuelgan de las vigas del techo. Arden quietas y dan charcos suaves de luz dorada. Sombras largas salen de cada columna. Llegan parejas hasta el muro interior del templo.
 [PAUSE|4.0]
 [148|NARRATOR_NATIVE_en|0.80] Pausing beside a fluted stone column, you press your fingers gently into a vertical groove. Cool pale limestone grounds your hand while soft amber light meets cool night shadow on the floor.
 [PAUSE|2.0]
@@ -644,9 +644,9 @@
 [IMAGE|04] First-person night view of a shallow circular stone water basin beside a fluted temple column reflecting crisp white stars in dark still water with two tall clay amphorae nearby, no people
 [154|NARRATOR_NATIVE_en|0.80] At the corner column stands a round marble water basin raised on a fluted pedestal. Dark clear spring water mirrors crisp white stars while two tall clay jars rest beside it.
 [PAUSE|2.0]
-[154|NARRATOR_TARGET_es|0.75] Junto a la columna norte hay una pila redonda de mármol. Agua oscura y limpia refleja estrellas blancas como un espejo quieto. Cerca del pie esperan dos jarras altas de barro. Todo junto al agua sigue intacto.
+[154|NARRATOR_TARGET_es|0.75] Junto a la columna de la esquina hay una pila redonda de mármol. Descansa sobre una base alta y lisa. Agua oscura y limpia refleja estrellas blancas. Dos jarras altas de barro esperan al lado.
 [PAUSE|2.0]
-[154|NARRATOR_TARGET_es_repeat|0.70] Junto a la columna norte hay una pila redonda de mármol. Agua oscura y limpia refleja estrellas blancas como un espejo quieto. Cerca del pie esperan dos jarras altas de barro. Todo junto al agua sigue intacto.
+[154|NARRATOR_TARGET_es_repeat|0.70] Junto a la columna de la esquina hay una pila redonda de mármol. Descansa sobre una base alta y lisa. Agua oscura y limpia refleja estrellas blancas. Dos jarras altas de barro esperan al lado.
 [PAUSE|4.0]
 [155|NARRATOR_NATIVE_en|0.80] Leaning lightly over the rounded stone rim, you watch the motionless dark pool untouched by ripples. Looking straight down feels like gazing into a tiny still sky warmed only along the stone edge.
 [PAUSE|2.0]
@@ -680,9 +680,9 @@
 [PAUSE|4.0]
 [160|NARRATOR_NATIVE_en|0.80] Following the northern colonnade for a few easy strides, you hear zero crickets, zero voices, and zero footsteps. Only deep peaceful stillness fills the sheltered limestone walk beneath the roof.
 [PAUSE|2.0]
-[160|NARRATOR_TARGET_es|0.75] Sigues por el lado norte del pórtico con pasos fáciles. No suena ningún grillo, ninguna voz ni ningún paso en el lugar. Solo aire fresco de noche saluda tu cara. Todo el santuario guarda calma y silencio.
+[160|NARRATOR_TARGET_es|0.75] Sigues por el lado norte del pórtico con pasos fáciles. No suena ningún grillo, ninguna voz ni ningún paso. Solo una paz honda llena el suelo de piedra. Todo el paso bajo el techo queda en calma.
 [PAUSE|2.0]
-[160|NARRATOR_TARGET_es_repeat|0.70] Sigues por el lado norte del pórtico con pasos fáciles. No suena ningún grillo, ninguna voz ni ningún paso en el lugar. Solo aire fresco de noche saluda tu cara. Todo el santuario guarda calma y silencio.
+[160|NARRATOR_TARGET_es_repeat|0.70] Sigues por el lado norte del pórtico con pasos fáciles. No suena ningún grillo, ninguna voz ni ningún paso. Solo una paz honda llena el suelo de piedra. Todo el paso bajo el techo queda en calma.
 [PAUSE|4.0]
 [161|NARRATOR_NATIVE_en|0.80] Pausing at the final corner column, you let your shoulders fall effortlessly down with one long quiet exhale. Ahead, silvered leaves of the ancient olive tree catch faint starlight calmly near the wall.
 [PAUSE|2.0]
@@ -692,9 +692,9 @@
 [PAUSE|4.0]
 [162|NARRATOR_NATIVE_en|0.80] Stepping smoothly down the single marble stair, you carry the deep quiet of the portico into open night air. Pale flagstones guide you easily toward the sacred olive tree waiting ahead.
 [PAUSE|2.0]
-[162|NARRATOR_TARGET_es|0.75] Bajas un escalón de mármol de vuelta al aire abierto. Llevas contigo el silencio hondo del pórtico cubierto. Las losas claras guían tus pies hacia el olivo antiguo. Todo el patio descansa en paz contigo.
+[162|NARRATOR_TARGET_es|0.75] Bajas un escalón de mármol hacia el aire abierto de noche. Llevas contigo la calma honda del pórtico. Las losas claras guían fácil tus pasos. Adelante espera el olivo sagrado del patio.
 [PAUSE|2.0]
-[162|NARRATOR_TARGET_es_repeat|0.70] Bajas un escalón de mármol de vuelta al aire abierto. Llevas contigo el silencio hondo del pórtico cubierto. Las losas claras guían tus pies hacia el olivo antiguo. Todo el patio descansa en paz contigo.
+[162|NARRATOR_TARGET_es_repeat|0.70] Bajas un escalón de mármol hacia el aire abierto de noche. Llevas contigo la calma honda del pórtico. Las losas claras guían fácil tus pasos. Adelante espera el olivo sagrado del patio.
 [PAUSE|4.0]
 [IMAGE|05] First-person night view of a gnarled ancient olive tree rooted beside a low limestone courtyard altar and stone wall under deep Greek stars, silver-green leaves catching soft amber lamp glow from the portico, no people
 [163|NARRATOR_NATIVE_en|0.80] You step off smooth flagstones onto packed pale earth circling a gnarled ancient olive tree. Its broad trunk rises from deep roots inside a low stone ring beneath clear Greek stars.
@@ -711,9 +711,9 @@
 [PAUSE|4.0]
 [165|NARRATOR_NATIVE_en|0.80] Laying one bare palm gently against the furrowed pale grey trunk, you feel mild daytime heat lingering inside solid wood. Standing beside the patient living tree feels calm and reassuring.
 [PAUSE|2.0]
-[165|NARRATOR_TARGET_es|0.75] Pones la palma abierta sobre el tronco gris y antiguo del árbol. Siglos de sol y aire de mar dibujan surcos suaves en la madera. El tronco guarda todavía calor suave de la tarde. Tocar el árbol da calma firme.
+[165|NARRATOR_TARGET_es|0.75] Pones una mano abierta sobre el tronco gris del árbol. La madera firme guarda aún calor suave del día. El tronco antiguo descansa paciente bajo tus dedos. Estar junto al árbol vivo da calma.
 [PAUSE|2.0]
-[165|NARRATOR_TARGET_es_repeat|0.70] Pones la palma abierta sobre el tronco gris y antiguo del árbol. Siglos de sol y aire de mar dibujan surcos suaves en la madera. El tronco guarda todavía calor suave de la tarde. Tocar el árbol da calma firme.
+[165|NARRATOR_TARGET_es_repeat|0.70] Pones una mano abierta sobre el tronco gris del árbol. La madera firme guarda aún calor suave del día. El tronco antiguo descansa paciente bajo tus dedos. Estar junto al árbol vivo da calma.
 [PAUSE|4.0]
 [166|NARRATOR_NATIVE_en|0.80] Glancing upward through twisted olive boughs, you see crisp stars glittering in small gaps of dark sky. Narrow leaves whisper barely once when gentle night air touches them, then settle quiet.
 [PAUSE|2.0]
@@ -747,9 +747,9 @@
 [PAUSE|4.0]
 [171|NARRATOR_NATIVE_en|0.80] Your fingertips brush the cool smooth neck of the nearest tall amphora beside the low stone wall. Baked terracotta stays crisp and unbroken beneath your light touch in the quiet corner.
 [PAUSE|2.0]
-[171|NARRATOR_TARGET_es|0.75] Tocas suave con dos dedos el cuello liso del ánfora cercana. El barro cocido sigue fresco y firme junto al muro bajo. Las asas curvas bajan limpias sin ninguna grieta ni corte. Todo en el rincón descansa en orden.
+[171|NARRATOR_TARGET_es|0.75] Tus dedos rozan el cuello frío y liso del ánfora cercana. El vaso alto está junto al muro bajo de piedra. El barro cocido sigue entero y firme bajo tu mano. El rincón tranquilo queda en calma.
 [PAUSE|2.0]
-[171|NARRATOR_TARGET_es_repeat|0.70] Tocas suave con dos dedos el cuello liso del ánfora cercana. El barro cocido sigue fresco y firme junto al muro bajo. Las asas curvas bajan limpias sin ninguna grieta ni corte. Todo en el rincón descansa en orden.
+[171|NARRATOR_TARGET_es_repeat|0.70] Tus dedos rozan el cuello frío y liso del ánfora cercana. El vaso alto está junto al muro bajo de piedra. El barro cocido sigue entero y firme bajo tu mano. El rincón tranquilo queda en calma.
 [PAUSE|4.0]
 [172|NARRATOR_NATIVE_en|0.80] Walking two paces past the jars, you reach the low waist-high stone parapet overlooking the valley. Cool night air drifts softly upward from dark olive slopes while your hands rest on dry rock.
 [PAUSE|2.0]
@@ -882,9 +882,9 @@
 [PAUSE|4.0]
 [193|NARRATOR_NATIVE_en|0.80] Across the square, the distant portico lamp burns down to a calm low golden ember. One pale column edge keeps a thin warm rim while the carved eastern statue rests deep in blue shadow.
 [PAUSE|2.0]
-[193|NARRATOR_TARGET_es|0.75] Al otro lado del patio, la lámpara lejana baja a brasa suave. Apenas toca el borde de una columna antes de perderse en sombra azul. Allá la estatua descansa quieta en sombra dulce. Todo el recinto queda en calma.
+[193|NARRATOR_TARGET_es|0.75] Al otro lado del patio, la lámpara del pórtico baja a brasa suave. Su luz toca apenas un borde claro de columna. Allá lejos la estatua tallada descansa en sombra azul. Esa sombra profunda cubre el lado este.
 [PAUSE|2.0]
-[193|NARRATOR_TARGET_es_repeat|0.70] Al otro lado del patio, la lámpara lejana baja a brasa suave. Apenas toca el borde de una columna antes de perderse en sombra azul. Allá la estatua descansa quieta en sombra dulce. Todo el recinto queda en calma.
+[193|NARRATOR_TARGET_es_repeat|0.70] Al otro lado del patio, la lámpara del pórtico baja a brasa suave. Su luz toca apenas un borde claro de columna. Allá lejos la estatua tallada descansa en sombra azul. Esa sombra profunda cubre el lado este.
 [PAUSE|4.0]
 [194|NARRATOR_NATIVE_en|0.80] Uncurling your fingers completely against the soft wool, you feel steady warmth reach down into your palms. Another quiet whisper of night breeze crosses the olive crown while breathing settles deep and even.
 [PAUSE|2.0]
@@ -925,15 +925,15 @@
 [PAUSE|4.0]
 [200|NARRATOR_NATIVE_en|0.80] Letting both heavy arms rest along your sides, you feel every ounce of weight settle straight into the bench. Cool breeze brushes your forehead while dry wool keeps your chest comfortably warm.
 [PAUSE|2.0]
-[200|NARRATOR_TARGET_es|0.75] Dejas caer los brazos pesados junto a tu cuerpo tranquilo. Cada resto de peso baja directo hacia el banco sólido. La brisa fresca roza apenas tu frente bajo las estrellas. La lana tibia cubre tu pecho sin prisa ni horas.
+[200|NARRATOR_TARGET_es|0.75] Dejas caer los brazos pesados junto a tu cuerpo tranquilo. Cada resto de peso baja directo hacia el banco sólido. La brisa fresca roza apenas tu frente bajo las estrellas. La lana tibia cubre tu pecho con calma.
 [PAUSE|2.0]
-[200|NARRATOR_TARGET_es_repeat|0.70] Dejas caer los brazos pesados junto a tu cuerpo tranquilo. Cada resto de peso baja directo hacia el banco sólido. La brisa fresca roza apenas tu frente bajo las estrellas. La lana tibia cubre tu pecho sin prisa ni horas.
+[200|NARRATOR_TARGET_es_repeat|0.70] Dejas caer los brazos pesados junto a tu cuerpo tranquilo. Cada resto de peso baja directo hacia el banco sólido. La brisa fresca roza apenas tu frente bajo las estrellas. La lana tibia cubre tu pecho con calma.
 [PAUSE|4.0]
 [201|NARRATOR_NATIVE_en|0.80] Beneath soft wool, ancient limestone supports your back, hips, and heels with steady patient strength. No creaking boards disturb your quiet rest as your shoulders sink effortlessly into the folded cloth.
 [PAUSE|2.0]
-[201|NARRATOR_TARGET_es|0.75] Bajo la lana suave, la piedra antigua sostiene tu espalda entera. Ninguna tabla suena ni se mueve debajo de tu descanso. Tus hombros bajan pesados hacia la tela doblada sin hacer fuerza. Descansar sobre roca vieja da seguridad.
+[201|NARRATOR_TARGET_es|0.75] Bajo la lana suave, la piedra antigua sostiene espalda, caderas y pies. Ninguna tabla suena ni rompe tu descanso quieto. Tus hombros bajan sin esfuerzo sobre la tela doblada. La roca firme guarda toda su fuerza paciente.
 [PAUSE|2.0]
-[201|NARRATOR_TARGET_es_repeat|0.70] Bajo la lana suave, la piedra antigua sostiene tu espalda entera. Ninguna tabla suena ni se mueve debajo de tu descanso. Tus hombros bajan pesados hacia la tela doblada sin hacer fuerza. Descansar sobre roca vieja da seguridad.
+[201|NARRATOR_TARGET_es_repeat|0.70] Bajo la lana suave, la piedra antigua sostiene espalda, caderas y pies. Ninguna tabla suena ni rompe tu descanso quieto. Tus hombros bajan sin esfuerzo sobre la tela doblada. La roca firme guarda toda su fuerza paciente.
 [PAUSE|4.0]
 [202|NARRATOR_NATIVE_en|0.80] Beside the wall, the tiny clay oil lamp dims down to one warm ember touching the nearest limestone joint. Midnight blue fills the courtyard flags, marble altar, and tall fluted pillars cleanly.
 [PAUSE|2.0]
@@ -955,9 +955,9 @@
 [PAUSE|4.0]
 [205|NARRATOR_NATIVE_en|0.80] Letting eyelids drop halfway down, you feel cool night air carry faint thyme and olive leaf across your face. Across the courtyard, dark water inside the marble basin holds still stars untouched.
 [PAUSE|2.0]
-[205|NARRATOR_TARGET_es|0.75] Dejas caer los párpados a la mitad con calma. Aire fresco lleva olor tenue de tomillo y olivo por tu cara. En el rincón, la pila de mármol guarda estrellas quietas. Todo el patio descansa en orden.
+[205|NARRATOR_TARGET_es|0.75] Dejas caer los párpados a la mitad con calma. Aire fresco de noche lleva olor suave de tomillo y olivo por tu cara. Al otro lado del patio, el agua oscura llena la pila. Refleja estrellas quietas e intactas.
 [PAUSE|2.0]
-[205|NARRATOR_TARGET_es_repeat|0.70] Dejas caer los párpados a la mitad con calma. Aire fresco lleva olor tenue de tomillo y olivo por tu cara. En el rincón, la pila de mármol guarda estrellas quietas. Todo el patio descansa en orden.
+[205|NARRATOR_TARGET_es_repeat|0.70] Dejas caer los párpados a la mitad con calma. Aire fresco de noche lleva olor suave de tomillo y olivo por tu cara. Al otro lado del patio, el agua oscura llena la pila. Refleja estrellas quietas e intactas.
 [PAUSE|4.0]
 [206|NARRATOR_NATIVE_en|0.80] Your lips part slightly while your jaw softens completely against the folded wool pillow beneath your cheek. Steady warmth fills your palms and ankles while your breathing slows into deep ease.
 [PAUSE|2.0]
@@ -979,9 +979,9 @@
 [PAUSE|4.0]
 [209|NARRATOR_NATIVE_en|0.80] Under the portico eaves, dark water inside the marble bowl keeps its star reflection untouched. Beside the parapet, terracotta jars and mountain herbs sleep quietly as warm limestone supports your back.
 [PAUSE|2.0]
-[209|NARRATOR_TARGET_es|0.75] Bajo el pórtico el agua oscura guarda intacto el reflejo estelar. Junto al muro duermen las jarras de barro y las hierbas secas. El muro grueso sigue tibio detrás de tus hombros y espalda. Todo el santuario queda en silencio.
+[209|NARRATOR_TARGET_es|0.75] Bajo el pórtico el agua oscura guarda intacto el reflejo de estrellas. Junto al muro duermen las jarras de barro en calma. Las hierbas de monte descansan al lado. La piedra tibia sostiene firme tu espalda.
 [PAUSE|2.0]
-[209|NARRATOR_TARGET_es_repeat|0.70] Bajo el pórtico el agua oscura guarda intacto el reflejo estelar. Junto al muro duermen las jarras de barro y las hierbas secas. El muro grueso sigue tibio detrás de tus hombros y espalda. Todo el santuario queda en silencio.
+[209|NARRATOR_TARGET_es_repeat|0.70] Bajo el pórtico el agua oscura guarda intacto el reflejo de estrellas. Junto al muro duermen las jarras de barro en calma. Las hierbas de monte descansan al lado. La piedra tibia sostiene firme tu espalda.
 [PAUSE|4.0]
 [210|NARRATOR_NATIVE_en|0.80] You notice only the soft rise and fall of your chest beneath dry wool as deep peace settles in. Cool sage-scented air enters gently while zero voices or footsteps touch the courtyard.
 [PAUSE|2.0]
@@ -1009,15 +1009,15 @@
 [PAUSE|4.0]
 [214|NARRATOR_NATIVE_en|0.80] Under the ancient olive tree, dry leaves lie motionless along the stone ring until morning. Still water fills the marble bowl beside tall clay amphorae as deep peace fills the dark ridge.
 [PAUSE|2.0]
-[214|NARRATOR_TARGET_es|0.75] Bajo el olivo alto siguen quietas las hojas junto a piedra. Agua calma llena la pila cerca de las ánforas de barro. Nada cambia de pronto sobre la colina. Te hundes fácil en paz nocturna.
+[214|NARRATOR_TARGET_es|0.75] Bajo el olivo alto siguen quietas las hojas junto a piedra. Agua calma llena la pila cerca de las ánforas de barro. Nada cambia rápido sobre la colina. Te hundes fácil en paz nocturna.
 [PAUSE|2.0]
-[214|NARRATOR_TARGET_es_repeat|0.70] Bajo el olivo alto siguen quietas las hojas junto a piedra. Agua calma llena la pila cerca de las ánforas de barro. Nada cambia de pronto sobre la colina. Te hundes fácil en paz nocturna.
+[214|NARRATOR_TARGET_es_repeat|0.70] Bajo el olivo alto siguen quietas las hojas junto a piedra. Agua calma llena la pila cerca de las ánforas de barro. Nada cambia rápido sobre la colina. Te hundes fácil en paz nocturna.
 [PAUSE|4.0]
 [215|NARRATOR_NATIVE_en|0.80] Warm stone beneath folded wool holds you grounded and protected through every quiet hour ahead. Above the sacred courtyard, timeless bright stars glide slowly across deep indigo night.
 [PAUSE|2.0]
-[215|NARRATOR_TARGET_es|0.75] Piedra tibia bajo la lana doblada sostiene firme tu sueño calmo. Cada aire suave entra limpio mientras tus hombros sueltos descansan bien. Arriba pasan lento estrellas eternas por el cielo azul oscuro. Todo aquí pertenece a la noche.
+[215|NARRATOR_TARGET_es|0.75] Piedra tibia bajo lana doblada te sostiene firme y protegido. Así pasan en calma todas las horas que quedan. Arriba del patio sagrado brillan estrellas eternas. Cruzan lento por la noche azul profunda.
 [PAUSE|2.0]
-[215|NARRATOR_TARGET_es_repeat|0.70] Piedra tibia bajo la lana doblada sostiene firme tu sueño calmo. Cada aire suave entra limpio mientras tus hombros sueltos descansan bien. Arriba pasan lento estrellas eternas por el cielo azul oscuro. Todo aquí pertenece a la noche.
+[215|NARRATOR_TARGET_es_repeat|0.70] Piedra tibia bajo lana doblada te sostiene firme y protegido. Así pasan en calma todas las horas que quedan. Arriba del patio sagrado brillan estrellas eternas. Cruzan lento por la noche azul profunda.
 [PAUSE|4.0]
 [216|NARRATOR_NATIVE_en|0.80] Pale marble columns wait silently around the open court as the ancient temple rests until dawn. Under warm wool and gentle air, nothing asks you to stir, wake, or think anymore.
 [PAUSE|2.0]
@@ -1032,7 +1032,7 @@
 [PAUSE|2.5]
 [218|NARRATOR_TARGET_es|0.75] Das tu primer paso lento por la senda ancha de piedra y notas qué firme y llana sigue cada losa bajo tus sandalias. La piedra clara guarda aún la memoria tibia del sol de la tarde durante las horas oscuras. Polvo fino descansa quieto y sin moverse en las juntas bajas entre rocas. Cada paso sin prisa te acerca al umbral protegido.
 [PAUSE|2.5]
-[219|NARRATOR_TARGET_es|0.75] Ramas altas de ciprés arriba permanecen quietas salvo cuando una brisa suave de costa cruza la loma alta. Sus hojas oscuras dan un aroma leve de resina que se mezcla sin esfuerzo con piedra tibia y hierba seca de ladera. Ningún insecto ruidoso ni charla lejana molesta esta tarde la colina. Solo aire abierto de noche pasa tranquilo por tus hombros.
+[219|NARRATOR_TARGET_es|0.75] Ramas altas de ciprés arriba permanecen quietas salvo cuando una brisa suave de costa cruza la loma alta. Sus hojas oscuras dan un aroma leve de resina que se mezcla sin esfuerzo con piedra tibia y hierba seca de ladera. Ningún insecto ruidoso ni charla lejana molesta esta noche la colina. Solo aire abierto nocturno pasa tranquilo por tus hombros.
 [PAUSE|2.5]
 [220|NARRATOR_TARGET_es|0.75] Paras junto a un muro bajo y gastado de piedra y miras abajo por la ladera calma que dejas atrás. Colinas en sombra caen suaves hacia la oscuridad lejana de la costa sin una sola luz por el valle. Aquí arriba en la loma, el santuario antiguo espera ancho, abierto y hondo en paz. Luz dorada tibia marca el arco pocos pasos adelante.
 [PAUSE|2.5]
@@ -1050,7 +1050,7 @@
 [PAUSE|2.5]
 [227|NARRATOR_TARGET_es|0.75] Te inclinas apenas más cerca del hueco tibio y percibes el aroma limpio y suave de aceite de oliva tibio dentro del barro cocido. Ningún hollín duro ni humo amargo sube de la mecha ordenada esta noche. Los rincones en sombra junto a la entrada quedan blandos y suaves en lugar de negros del todo. Tus ojos se adaptan fácil a la penumbra mansa del patio.
 [PAUSE|2.5]
-[228|NARRATOR_TARGET_es|0.75] Sobre el umbral plano de piedra, luz dorada tibia cede con gracia paso a luz fría de estrellas que cae desde arriba. Escuchas atento varios segundos calmos dentro del arco abierto sin prisa alguna. Cero pasos suenan por los pórticos del muro y cero voces cruzan la colina del santuario. Solo aire suave de tarde pasa callado por el ancho espacio de piedra.
+[228|NARRATOR_TARGET_es|0.75] Sobre el umbral plano de piedra, luz dorada tibia cede con gracia paso a luz fría de estrellas que cae desde arriba. Escuchas atento varios segundos calmos dentro del arco abierto sin prisa alguna. Ningún paso suena por los pórticos del muro y ninguna voz cruza la colina del santuario. Solo aire suave de noche pasa callado por el ancho espacio de piedra.
 [PAUSE|2.5]
 [229|NARRATOR_TARGET_es|0.75] Das dos pasos tranquilos lejos del muro exterior para dejar la lámpara firme atrás de tu hombro izquierdo. Un halo dorado pálido sigue una curva corta por las losas claras antes de perderse en sombra azul nocturna. Adelante, columnas acanaladas altas bordean un patio abierto enorme bajo el cielo ancho. El brillo apacible guía tu mirada hacia adelante sin esfuerzo.
 [PAUSE|2.5]
@@ -1067,7 +1067,7 @@
 [IMAGE|02] First-person night view across a wide open ancient Greek temple courtyard paved in warm pale limestone slabs under a vast starry indigo sky, surrounded by shadowed Doric colonnades and faint bronze oil lamps, no people
 [235|NARRATOR_TARGET_es|0.75] Ante tus sandalias se extiende el ancho suelo abierto del patio del templo bajo un cielo griego inmenso. Grandes losas claras de caliza encajan sin junta dura guardando calor suave de la larga tarde mediterránea. Oscuridad azul profunda se arquea arriba de techo de columnas a muro opuesto sin una sola nube. Lejos por la plaza arde tenue una lámpara solitaria de bronce.
 [PAUSE|2.5]
-[236|NARRATOR_TARGET_es|0.75] Empiezas a pasear en calma hacia el centro de la ancha terraza de piedra con paso flotante y sin prisa. Cada pisada cae silenciosa sobre roca seca y lisa sin gravilla suelta debajo de tus pies. Aire tibio de tarde envuelve igual tus antebrazos y cuello sin sombra de frío brusco. La amplitud abierta del patio suelta toda tensión que queda en tu pecho.
+[236|NARRATOR_TARGET_es|0.75] Empiezas a pasear en calma hacia el centro de la ancha terraza de piedra con paso flotante y sin prisa. Cada pisada cae silenciosa sobre roca seca y lisa sin gravilla suelta debajo de tus pies. Aire tibio de noche envuelve igual tus antebrazos y cuello sin sombra de frío brusco. La amplitud abierta del patio suelta toda tensión que queda en tu pecho.
 [PAUSE|2.5]
 [237|NARRATOR_TARGET_es|0.75] Paras a mitad de camino hacia el centro e inclinas la cabeza cómodo atrás mirando toda la cúpula estrellada arriba. Estrellas blancas y limpias cuelgan inmóviles por azul terciopelo encima de los aleros en sombra de las columnas. Polvo pálido de plata marca el río tenue de estrellas de la loma hacia el horizonte del mar. Estar bajo tanta quietud vuelve mínimo cualquier detalle del día.
 [PAUSE|2.5]
@@ -1087,13 +1087,13 @@
 [PAUSE|2.5]
 [245|NARRATOR_TARGET_es|0.75] Caminas suave hasta el borde bajo de piedra y paras junto al huerto sereno del templo antiguo. Tallos largos de romero se inclinan con gracia sobre la orilla clara sin cerrar el sendero liso. Pones una mano cerca de las hojas y aspiras hierbas limpias mezcladas con roca antigua tibia. Ningún viento ruidoso agita las plantas, solo un suspiro lento y blando.
 [PAUSE|2.5]
-[246|NARRATOR_TARGET_es|0.75] Más adelante junto al muro plantado crece una higuera joven silvestre arraigada firme en un rincón hondo de tierra. Sus hojas anchas cuelgan del todo quietas en silueta azul oscura contra el muro encalado del patio. A veces un soplo suave de noche pasa y mueve apenas un borde claro de hoja. Pronto todo el huerto vuelve entero a su descanso tranquilo.
+[246|NARRATOR_TARGET_es|0.75] Más adelante junto al muro plantado crece una higuera joven silvestre plantada firme en un rincón hondo de tierra. Sus hojas anchas cuelgan del todo quietas en silueta azul oscura contra el muro blanco del patio. A veces un soplo suave de noche pasa y mueve apenas un borde claro de hoja. Pronto todo el huerto vuelve entero a su descanso tranquilo.
 [PAUSE|2.5]
-[247|NARRATOR_TARGET_es|0.75] Paras junto al huerto oloroso y ves qué suave encuentra el fresco de la tarde el calor que sube de tierra seca. A veces una racha tibia cruza el muro trayendo tomillo puro y salvia junto a tu manga. Luego vuelve limpia la quietud absoluta sobre cada hoja y bloque claro alrededor. Calor y fresco manso comparten el santuario sin esfuerzo.
+[247|NARRATOR_TARGET_es|0.75] Paras junto al huerto oloroso y ves qué suave encuentra el fresco de la noche el calor que sube de tierra seca. A veces una racha tibia cruza el muro trayendo tomillo puro y salvia junto a tu manga. Luego vuelve limpia la quietud absoluta sobre cada hoja y bloque claro alrededor. Calor y fresco suave comparten el santuario sin esfuerzo.
 [PAUSE|2.5]
 [248|NARRATOR_TARGET_es|0.75] Más allá del borde de hierbas se abre un nicho poco hondo en arco excavado en el muro este del recinto. Dentro de ese hueco quieto se alza una estatua clara de piedra cubierta en pliegues calmos del hombro a la sandalia. Rayos tenues de ámbar de una lámpara lejana tocan una mejilla lisa sin sombra dura. La figura serena mira quieta la plaza vacía.
 [PAUSE|2.5]
-[249|NARRATOR_TARGET_es|0.75] Das tres pasos relajados hacia el hueco en arco y paras tranquilo frente al pedestal alto de piedra. El tiempo y el aire salado de costa suavizan las líneas talladas del manto en ondas redondas y blandas. Dos vasos pequeños de barro con agua clara descansan intactos al pie del zócalo. Nada en la presencia quieta de piedra se siente severo esta noche.
+[249|NARRATOR_TARGET_es|0.75] Das tres pasos relajados hacia el hueco en arco y paras tranquilo frente al pedestal alto de piedra. El tiempo y el aire salado de costa suavizan las líneas talladas del manto en ondas redondas y blandas. Dos vasos pequeños de barro con agua clara descansan intactos al pie de la base. Nada en la presencia quieta de piedra se siente severo esta noche.
 [PAUSE|2.5]
 [250|NARRATOR_TARGET_es|0.75] Miras con dulzura los pliegues gastados de caliza y aprecias cómo la piedra guarda quietud por siglos de noches calmas. Vetas pálidas corren por la base del pedestal como agua calma helada en roca crema tibia. Dejas ambas manos cómodas junto a tu túnica sin tocar el tallado antiguo. Paz limpia sale del hueco hacia todo el patio.
 [PAUSE|2.5]
@@ -1106,26 +1106,26 @@
 [IMAGE|03] First-person night view beneath a sheltered stone temple portico with fluted limestone columns casting soft amber oil-lamp shadows across smooth floor slabs, a carved stone bench, and open starry sky beyond, no people
 [253|NARRATOR_TARGET_es|0.75] Subes limpio un escalón ancho de mármol hacia el pórtico cubierto del templo que corre por el lado oeste del patio. Columnas altas acanaladas suben lisas junto a ti sosteniendo vigas firmes de cedro viejo bajo tejas de barro. Al abrigo del cielo abierto, el aire bajo los aleros se siente seco, quieto y con leve aroma de madera tibia. Luz dorada suave cubre el suelo de piedra.
 [PAUSE|2.5]
-[254|NARRATOR_TARGET_es|0.75] Caminas calmo por el centro de la columnata siguiendo una senda lisa de grandes losas claras pulidas por visitas suaves. A tu izquierda, muros gruesos enlucidos guardan cómodo adentro el calor dulce de la tarde. A tu derecha, huecos estrechos entre pilares acanalados abren de nuevo hacia la plaza estrellada del patio. Cada paso se siente equilibrado, sin prisa y ligero.
+[254|NARRATOR_TARGET_es|0.75] Caminas calmo por el centro de la columnata siguiendo una senda lisa de grandes losas claras pulidas por visitas suaves. A tu izquierda, muros gruesos y lisos guardan cómodo adentro el calor dulce de la tarde. A tu derecha, huecos estrechos entre pilares tallados abren de nuevo hacia la plaza estrellada del patio. Cada paso se siente equilibrado, sin prisa y ligero.
 [PAUSE|2.5]
-[255|NARRATOR_TARGET_es|0.75] Colgadas de cadenas finas de bronce por las vigas del techo, pequeñas lámparas de aceite vierten charcos de luz miel cada diez pasos. Cada llama dorada sigue firme en la galería protegida sin temblar apenas en el aire calmo. Sombras largas y blandas van desde cada basa de columna hacia el muro interior. Nada deslumbra con dureza bajo este techo.
+[255|NARRATOR_TARGET_es|0.75] Colgadas de cadenas finas de bronce por las vigas del techo, pequeñas lámparas de aceite vierten charcos de luz miel cada diez pasos. Cada llama dorada sigue firme en la galería protegida sin temblar apenas en el aire calmo. Sombras largas y blandas van desde cada base de columna hacia el muro interior. Nada brilla fuerte ni molesta bajo este techo.
 [PAUSE|2.5]
 [256|NARRATOR_TARGET_es|0.75] Paras tranquilo junto a una columna gruesa acanalada donde luz tibia de lámpara encuentra sombra estrellada por las losas. Alargas una mano suelta y apoyas los dedos planos dentro de un surco vertical liso tallado en piedra antigua. Caliza fresca afirma tu palma al instante mientras oscuridad blanda descansa por el suelo del pórtico. Estar aquí se siente firme y muy resguardado.
 [PAUSE|2.5]
-[257|NARRATOR_TARGET_es|0.75] Dejas deslizarse suaves tus dedos fuera del surco tallado y sigues despacio frente a dos puertas de madera remetidas del templo. Clavos gruesos de bronce brillan tenues sobre tablas oscuras de ciprés cerradas limpias para las horas quietas de noche. Ningún cerrojo suena y ninguna bisagra cruje en el corredor protegido. Solo quietud blanda cuida tras esos tableros hasta la mañana.
+[257|NARRATOR_TARGET_es|0.75] Apartas suave los dedos del surco tallado y sigues despacio frente a dos puertas de madera hondas del templo. Clavos gruesos de bronce brillan tenues sobre tablas oscuras de ciprés cerradas limpias para las horas quietas de noche. Ningún cerrojo suena y ninguna bisagra cruje en el corredor protegido. Solo quietud blanda cuida tras esos tableros hasta la mañana.
 [PAUSE|2.5]
 [258|NARRATOR_TARGET_es|0.75] Cerca del medio de la galería en sombra descansa un banco ancho y bajo labrado en un solo bloque de caliza gastada. En un extremo espera una tela doblada de lino viejo seca e intacta contra la pared. Pasas junto al asiento liso sin sentarte todavía y dejas tus ojos seguir la fila de pilares adelante. Todo permanece ordenado y tranquilo.
 [PAUSE|2.5]
 [259|NARRATOR_TARGET_es|0.75] Arriba, vigas oscuras de cedro encajan limpias en huecos de piedra sin un solo madero flojo ni crujido. Un leve olor resinoso de madera baja por el aire tibio y protegido bajo los aleros de barro. Afuera entre columnas brillan nítidas las estrellas del patio sobre el altar central de mármol. Refugio interior y cielo ancho comparten un borde sereno.
 [PAUSE|2.5]
-[260|NARRATOR_TARGET_es|0.75] Te acercas al borde abierto exterior del pórtico y sientes aire suave de tarde rozar ligero tu mejilla y muñeca. A veces una brisa fresca de montaña pasa suave entre dos columnas trayendo hierbas silvestres desde la ladera. Igual de pronto vuelve aire tibio y quieto bajo el techo de cedro alrededor de tus hombros. El cambio manso resulta calmante.
+[260|NARRATOR_TARGET_es|0.75] Te acercas al borde abierto exterior del pórtico y sientes aire suave de noche rozar ligero tu mejilla y muñeca. A veces una brisa fresca de montaña pasa suave entre dos columnas trayendo hierbas silvestres desde la ladera. Poco después vuelve aire tibio y quieto bajo el techo de cedro alrededor de tus hombros. El cambio suave resulta calmante.
 [PAUSE|2.5]
-[261|NARRATOR_TARGET_es|0.75] Miras en diagonal hacia la esquina norte de la columnata donde dos pilares lisos enmarcan una curva oscura brillante. Luz tibia de la lámpara cercana toca un borde ancho de piedra junto a la basa de la columna. Incluso desde varios pasos de distancia, quietud oscura como espejo reluce limpia dentro de esa pila baja. Caminas sin prisa hacia el agua tranquila.
+[261|NARRATOR_TARGET_es|0.75] Miras en diagonal hacia la esquina norte de la columnata donde dos pilares lisos enmarcan una curva oscura brillante. Luz tibia de la lámpara cercana toca un borde ancho de piedra junto a la base de la columna. Incluso desde varios pasos de distancia, quietud oscura como espejo reluce limpia dentro de esa pila baja. Caminas sin prisa hacia el agua tranquila.
 [PAUSE|2.5]
 [IMAGE|04] First-person night view of a shallow circular stone water basin beside a fluted temple column reflecting crisp white stars in dark still water with two tall clay amphorae nearby, no people
 [262|NARRATOR_TARGET_es|0.75] Llegas al pilar de esquina y paras calmo ante una pila circular ancha de piedra elevada sobre un pie acanalado de mármol. Este cuenco antiguo guarda agua oscura y clara de manantial llena hasta el borde y sin onda bajo el alero. Estrellas blancas del cielo del patio se reflejan nítidas en su espejo inmóvil. Junto al pedestal esperan dos jarras altas llenas de agua fresca.
 [PAUSE|2.5]
-[263|NARRATOR_TARGET_es|0.75] Te inclinas apenas sobre el borde redondo de mármol dejando ambas manos quietas junto a la cintura con soltura. Ni una gota cae por el labio ni una sola onda cruza el círculo oscuro de espejo. Mirar recto dentro del cuenco poco hondo parece asomarse a un bolsillo diminuto de cielo nocturno. Luz de aceite entibia apenas el canto exterior de piedra.
+[263|NARRATOR_TARGET_es|0.75] Te inclinas apenas sobre el borde redondo de mármol dejando ambas manos quietas junto a la cintura con soltura. Ni una gota cae por el labio ni una sola onda cruza el círculo oscuro de espejo. Mirar recto dentro del cuenco poco hondo parece ver un trozo pequeño de cielo nocturno. Luz de aceite entibia apenas el canto exterior de piedra.
 [PAUSE|2.5]
 [264|NARRATOR_TARGET_es|0.75] Tiendes despacio la mano derecha adelante y mantienes las yemas abiertas medio dedo sobre el agua fría como cristal. Frescor tenue sube suave desde la pila protegida hacia tu palma tibia antes de tocar el fondo. Despacio sumerges solo las puntas de dos dedos bajo la superficie oscura y mansa. Agua fría de montaña se abre callada sin ruido alguno.
 [PAUSE|2.5]
@@ -1135,7 +1135,7 @@
 [PAUSE|2.5]
 [267|NARRATOR_TARGET_es|0.75] Das medio paso atrás lejos del cuenco brillante y miras atrás por la larga línea quieta del pórtico oeste. Lámparas tibias de aceite cuelgan iguales por la galería sombría como cuentas quietas de miel dorada. Más allá de los pilares acanalados, el ancho patio se abre suave otra vez hacia la silueta oscura de un árbol sagrado. La terraza exterior te llama adelante.
 [PAUSE|2.5]
-[268|NARRATOR_TARGET_es|0.75] Sigues el recodo norte de la columnata varios pasos fáciles donde losas lisas se unen adelante con tierra abierta del patio. Calor tenue se pega todavía al muro en sombra tras tu hombro mientras aire fresco de noche saluda tu rostro. Escuchas atento sin oír grillos, voces ni pasos lejanos por el santuario de piedra. Solo quietud mansa de tarde llena el ancho espacio.
+[268|NARRATOR_TARGET_es|0.75] Sigues el recodo norte de la columnata varios pasos fáciles donde losas lisas se unen adelante con tierra abierta del patio. Calor tenue se pega todavía al muro en sombra tras tu hombro mientras aire fresco de noche saluda tu rostro. Escuchas atento sin oír grillos, voces ni pasos lejanos por el santuario de piedra. Solo quietud suave de noche llena el ancho espacio.
 [PAUSE|2.5]
 [269|NARRATOR_TARGET_es|0.75] Paras en la última columna acanalada de esquina antes de salir bajo estrellas y sueltas los hombros abajo sin esfuerzo. Una exhalación larga y sin prisa sale callada de tus labios sin mover el aire quieto del pórtico. Mirando afuera ves la copa ancha y oscura de un olivo sagrado viejo junto al muro opuesto. Sus hojas plateadas guardan luz tenue en calma.
 [PAUSE|2.5]
@@ -1160,13 +1160,13 @@
 [PAUSE|2.5]
 [279|NARRATOR_TARGET_es|0.75] Tocas ligero el cuello redondo y fresco de la vasija cercana con dos yemas sintiendo tierra cocida lisa bajo la piel. La jarra alta de barro sigue fresca aun junto a losas que guardaron sol hasta la tarde. Asas limpias bajan curvas sin una grieta ni golpe en todo el hombro. Todo junto a la losa pequeña descansa en armonía quieta.
 [PAUSE|2.5]
-[280|NARRATOR_TARGET_es|0.75] Das dos pasos calmos más allá de las jarras y llegas al parapeto bajo de caliza que forma la orilla exterior del patio. Piedras gastadas llegan cómodas a tu cintura dejando pasar limpia tu mirada hacia la noche griega. Aire fresco sube perezoso desde laderas oscuras de olivos bajo la cima del templo. Apoyas suave ambas manos sobre el muro seco.
+[280|NARRATOR_TARGET_es|0.75] Das dos pasos calmos más allá de las jarras y llegas al muro bajo de piedra que forma la orilla exterior del patio. Bloques gastados llegan cómodos a tu cintura dejando pasar limpia tu mirada hacia la noche griega. Aire fresco sube perezoso desde laderas oscuras de olivos bajo la cima del templo. Apoyas suave ambas manos sobre la piedra seca.
 [PAUSE|2.5]
-[281|NARRATOR_TARGET_es|0.75] Miras afuera sobre el ancho parapeto y abarcas valles oscuros apacibles y colinas mansas durmiendo bajo el templo. Luz tenue de plata dibuja crestas suaves curvando en paz hacia un horizonte marino oscuro y lejano. Ni una antorcha se mueve por sendas del valle ni humo de aldea oculta las lomas limpias. Todo el paisaje griego yace del todo quieto esta noche.
+[281|NARRATOR_TARGET_es|0.75] Miras afuera sobre el ancho muro bajo y ves valles oscuros apacibles y colinas suaves durmiendo bajo el templo. Luz tenue de plata dibuja líneas suaves curvando en paz hacia un horizonte marino oscuro y lejano. Ni una antorcha se mueve por sendas del valle ni humo de aldea oculta las lomas limpias. Todo el paisaje griego descansa del todo quieto esta noche.
 [PAUSE|2.5]
 [282|NARRATOR_TARGET_es|0.75] Sigues cómodo junto al muro bajo varias respiraciones calmas dejando pasar los ojos por siluetas oscuras de montes lejanos. Cerca suben lanzas oscuras de ciprés sobre laderas bajas mientras bancales antiguos caen en sombra más honda. Nada en esa inmensidad nocturna corre, brilla duro ni pide atención. Mirar los montes oscuros se siente muy reparador.
 [PAUSE|2.5]
-[283|NARRATOR_TARGET_es|0.75] Apoyas ligero las muñecas por el remate tibio de piedra y notas qué suave toca el aire de noche tus nudillos y mejillas. Brisa mansa del Egeo sube despacio sobre el muro trayendo lavanda de monte y agujas tibias de pino desde abajo. Cero rachas tiran de tus mangas, solo una ola lenta de frescura suave. Tus hombros bajan más cómodos todavía.
+[283|NARRATOR_TARGET_es|0.75] Apoyas ligero las muñecas por el remate tibio de piedra y notas qué suave toca el aire de noche tus nudillos y mejillas. Brisa mansa del Egeo sube despacio sobre el muro trayendo lavanda de monte y agujas tibias de pino desde abajo. Ninguna racha fuerte tira de tus mangas, solo una ola lenta de frescura suave. Tus hombros bajan más cómodos todavía.
 [PAUSE|2.5]
 [284|NARRATOR_TARGET_es|0.75] Miras atrás breve sobre tu hombro izquierdo viendo todo el patio del templo descansar en paz tras el viejo olivo. Losas claras brillan tenues bajo estrellas azules mientras lámparas del pórtico tienden arcos suaves de ámbar por la galería. Entre el tronco alto de olivo y el altar bajo de mármol, la plaza ancha sigue vacía y quieta. Todo queda resguardado en muros mudos.
 [PAUSE|2.5]
@@ -1191,17 +1191,17 @@
 [PAUSE|2.5]
 [293|NARRATOR_TARGET_es|0.75] Alzas apenas la barbilla sin forzar el cuello y miras perezoso sobre el muro bajo hacia el cielo abierto. Estrellas claras brillan vivas de horizonte a cenit sin temblar entre polvo ni bruma. Luz sutil de plata se posa calma en los altos capiteles del templo al otro lado de la plaza. Todo bajo la cúpula nocturna luce inmenso, equilibrado y muy seguro.
 [PAUSE|2.5]
-[294|NARRATOR_TARGET_es|0.75] Sigues quieto en el banco tibio de esquina sintiendo qué fácil baja una paz honda por todo el santuario en la loma. Cielos anchos azul índigo se arquean pacientes arriba mientras valles mudos duermen intactos bajo el parapeto. Ni pensamientos inquietos ni planes del día pertenecen hoy a este espacio sereno de mármol. Quietud pura llena todo entre tierra y estrellas lejanas.
+[294|NARRATOR_TARGET_es|0.75] Sigues quieto en el banco tibio de esquina sintiendo qué fácil baja una paz honda por todo el santuario en la loma. Cielos anchos azul índigo se arquean pacientes arriba mientras valles mudos duermen intactos bajo el muro bajo. Ni pensamientos inquietos ni planes del día pertenecen hoy a este espacio sereno de mármol. Quietud pura llena todo entre tierra y estrellas lejanas.
 [PAUSE|2.5]
-[295|NARRATOR_TARGET_es|0.75] Estiras un poco ambas piernas adelante sobre las losas tibias dejando que tus talones descansen quietos lado a lado. Aire fresco de tarde rodea suave tus tobillos mientras piedra tibia guarda calor tras caderas y hombros. Por el muro abierto del santuario, juntas secas no guardan humedad ni frío. Toda tu postura se ablanda cómoda más hondo contra el ancho banco.
+[295|NARRATOR_TARGET_es|0.75] Estiras un poco ambas piernas adelante sobre las losas tibias dejando que tus talones descansen quietos lado a lado. Aire fresco de noche rodea suave tus tobillos mientras piedra tibia guarda calor tras caderas y hombros. Por el muro abierto del santuario, juntas secas no guardan humedad ni frío. Toda tu postura se ablanda cómoda más hondo contra el ancho banco.
 [PAUSE|2.5]
-[296|NARRATOR_TARGET_es|0.75] Escuchas quieto la noche limpia de Grecia y notas qué entero y puro se vuelve el silencio alrededor de ti. Hasta las hojas finas de plata del olivo cercano quedan inmóviles largos tramos pacientes entre brisas. Ningún búho llama por la colina, ningún carro rueda abajo y cero pasos suenan en el pórtico. Compartes el patio solo con cielo y piedra.
+[296|NARRATOR_TARGET_es|0.75] Escuchas quieto la noche limpia de Grecia y notas qué entero y puro se vuelve el silencio alrededor de ti. Hasta las hojas finas de plata del olivo cercano quedan quietas largos tramos pacientes entre brisas. Ningún búho llama por la colina, ningún carro rueda abajo y ningún paso suena en el pórtico. Compartes el patio solo con cielo y piedra.
 [PAUSE|2.5]
 [297|NARRATOR_TARGET_es|0.75] Fijas la vista blanda en una estrella blanca brillante quieta sobre las ramas oscuras de olivo y parpadeas lento. Luz pálida de plata encuentra tus ojos cansados sin herir ni exigir enfoque duro. Alrededor de ese punto claro salen estrellas menores por terciopelo oscuro mientras descansas la vista. Mirar el cielo calmo frena tus pensamientos casi por completo.
 [PAUSE|2.5]
 [298|NARRATOR_TARGET_es|0.75] Tras varios minutos relajados acercas despacio la manta doblada de lana sin teñir sobre tu regazo. Lana cepillada y suave se siente seca, tibia y con leve aroma a arca de cedro y aire serrano. Tendida ligera sobre tus rodillas guarda lejos el fresco manso que sube de la brisa nocturna. Piedra tibia abajo y lana blanda arriba te abrigan bien.
 [PAUSE|2.5]
-[299|NARRATOR_TARGET_es|0.75] Apoyas atrás con cuidado la cabeza hasta tocar la pared lisa y tibia dejando floja del todo tu mandíbula. Cada músculo de sienes, mejillas y cuello cede fácil al peso calmo sobre el asiento de piedra. Cruzando la plaza abierta, el altar pálido de mármol luce tenue bajo estrellas blancas inmóviles. El santuario callado no espera de ti más que quietud lenta.
+[299|NARRATOR_TARGET_es|0.75] Apoyas atrás con cuidado la cabeza hasta tocar la pared lisa y tibia dejando floja del todo tu cara. Cada músculo de sienes, mejillas y cuello cede fácil al peso calmo sobre el asiento de piedra. Al otro lado de la plaza abierta, el altar pálido de mármol luce tenue bajo estrellas blancas quietas. El santuario callado no espera de ti más que quietud lenta.
 [PAUSE|2.5]
 [300|NARRATOR_TARGET_es|0.75] Cierras los ojos brevemente tres respiraciones largas sintiendo la forma calma del patio quedarse blanda tras tus párpados. Muros tibios rodean la plaza abierta mientras estrellas limpias velan alto sobre el techo del pórtico. Cuando vuelven a abrirse tus párpados pesados, todo el patio mudo luce más oscuro y suave. Paz firme sigue dentro de cada hueco entre columnas.
 [PAUSE|2.5]
@@ -1213,7 +1213,7 @@
 [PAUSE|2.5]
 [304|NARRATOR_TARGET_es|0.75] Subes despacio los pies sobre el banco ancho y liso junto a ti y acomodas la manta extra bajo hombro y cabeza. Piedra ancha tallada ofrece apoyo plano y sobrado por todo tu lado sin bordes estrechos ni aristas duras. Girar suave de lado o boca arriba resulta fácil, lento y firme. El muro de esquina te resguarda blando del aire abierto del valle.
 [PAUSE|2.5]
-[305|NARRATOR_TARGET_es|0.75] Te estiras cómodo a lo largo del banco tibio y apoyas la almohada doblada de lana limpia bajo mejilla y oreja. Lana tejida suave acuna tu cabeza mientras el bloque firme sostiene entero tu peso estable y tibio. Aire fresco estrellado pasa suave sobre el parapeto sin enfriar tus hombros tapados. Mirar recto arriba desde el banco muestra el cielo vasto y limpio.
+[305|NARRATOR_TARGET_es|0.75] Te estiras cómodo a lo largo del banco tibio y apoyas la almohada doblada de lana limpia bajo mejilla y oreja. Lana tejida suave acuna tu cabeza mientras el bloque firme sostiene entero tu peso estable y tibio. Aire fresco estrellado pasa suave sobre el muro bajo sin enfriar tus hombros tapados. Mirar recto arriba desde el banco muestra el cielo vasto y limpio.
 [PAUSE|2.5]
 [306|NARRATOR_TARGET_es|0.75] Bajo la bóveda abierta de estrellas subes suave el borde suelto de lana hacia la clavícula y exhalas largo. Calor del sol guardado en piedra del templo irradia hacia arriba por la manta como hogar de tierra tras apagarse brasas. Sobre tu rostro calmo se tiende noche griega sin fin, mansa y protectora. Todo queda listo para descanso hondo y continuo.
 [PAUSE|2.5]
@@ -1226,7 +1226,7 @@
 [PAUSE|2.5]
 [310|NARRATOR_TARGET_es|0.75] Junto al muro de esquina baja aún más la diminuta llama de aceite en la lámpara mientras el aceite limpio llega a calma de medianoche. Luz suave de ámbar cae a una brasa tibia que toca solo la junta más cercana. Azul profundo de medianoche corre parejo por losas, altar y pilares altos de la plaza. Solo estrellas quietas arriba siguen brillando limpias y suaves.
 [PAUSE|2.5]
-[311|NARRATOR_TARGET_es|0.75] Tus párpados se vuelven gratamente pesados mirando suave hacia el río pálido de estrellas que cruza arriba. Borrándose dulces tras pestañas medio cerradas, constelaciones claras se vuelven motas diminutas de polvo tibio de plata. Ni movimiento ni sonido cruza la terraza del santuario bajo el cielo oscuro. Cada aire entra poco a poco y lento mientras cada salida dura un poco más.
+[311|NARRATOR_TARGET_es|0.75] Tus párpados se vuelven gratamente pesados mirando suave hacia el río pálido de estrellas que cruza arriba. Tras pestañas medio cerradas, constelaciones claras se vuelven suaves como motas diminutas de polvo tibio de plata. Ni movimiento ni sonido cruza la terraza del santuario bajo el cielo oscuro. Cada aire entra poco a poco y lento mientras cada salida dura un poco más.
 [PAUSE|2.5]
 [312|NARRATOR_TARGET_es|0.75] Giras apenas la mejilla hacia el patio interior y alcanzas el último borde dorado tenue en una columna lejana. Ese brillo tibio suave contrasta manso con sombras azules frías que duermen en paz bajo los aleros del pórtico. Nada dentro del templo mudo cambia ni tiembla duro contra tus ojos cansados. Oscuridad blanda se junta cómoda alrededor del banco de esquina.
 [PAUSE|2.5]
@@ -1240,19 +1240,19 @@
 [PAUSE|2.5]
 [317|NARRATOR_TARGET_es|0.75] Atrás bajo los aleros del pórtico, agua oscura dentro de la pila circular guarda intacto su menudo reflejo estelar. Junto al muro tallado, jarras de barro y hierbas secas duermen quietas en las horas frescas de medianoche. Calor dulce sigue dentro del grueso muro de piedra que sostiene espalda y hombros. Por todo el santuario reina silencio completo.
 [PAUSE|2.5]
-[318|NARRATOR_TARGET_es|0.75] Notas solo el subir y bajar blando de tu pecho cubierto bajo la lana seca al entrar paz honda. Aire entra fresco con leve aroma de salvia y sale tibio sin prisa hacia la oscuridad quieta. Cero voces, cero pasos rápidos y cero sonidos inquietos tocan esta noche el patio alto. Solo quietud antigua te rodea del todo.
+[318|NARRATOR_TARGET_es|0.75] Notas solo el subir y bajar blando de tu pecho cubierto bajo la lana seca al entrar paz honda. Aire entra fresco con leve aroma de salvia y sale tibio sin prisa hacia la oscuridad quieta. Ninguna voz, ningún paso rápido ni sonido inquieto toca esta noche el patio alto. Solo quietud antigua te rodea del todo.
 [PAUSE|2.5]
-[319|NARRATOR_TARGET_es|0.75] Muy abajo del parapeto bajo de piedra, valles griegos dormidos guardan sus líneas oscuras limpias bajo cielo despejado. Luz fina de estrellas cubre en silencio montes lejanos de olivo sin arrojar sombra dura en la loma. Aquí dentro del recinto amurallado, piedra soleada y lana seca te acunan firmes. Nada pide que te muevas antes del regreso de la luz.
+[319|NARRATOR_TARGET_es|0.75] Muy abajo del muro bajo de piedra, valles griegos dormidos guardan sus líneas oscuras limpias bajo cielo despejado. Luz fina de estrellas cubre en silencio montes lejanos de olivo sin arrojar sombra dura en la loma. Aquí dentro del recinto amurallado, piedra soleada y lana seca te acunan firmes. Nada pide ningún movimiento antes del regreso de la luz.
 [PAUSE|2.5]
 [320|NARRATOR_TARGET_es|0.75] Alguna palabra en español flota suave por tus pensamientos quietos como brisa mansa sobre losas pálidas de mármol. Dejas pasar cada sonido con dulzura sin retener, traducir ni buscar sentido esta noche. Piedra tibia, lana seca y estrellas pacientes guardan todo seguro en quietud alrededor. Cada respiro se vuelve más blando, hondo y apenas audible.
 [PAUSE|2.5]
-[321|NARRATOR_TARGET_es|0.75] Aire suave de tarde toca tu frente una vez tierna antes de calmarse en silencio por las ramas mudas del olivo. Dentro del muro de esquina, la brasa moribunda de la lámpara baja suave a sombra tibia de sueño. Solo noche honda y clara queda por arcos de piedra, columnas y losas estrelladas del patio. Todo tu cuerpo descansa inmóvil sin esfuerzo.
+[321|NARRATOR_TARGET_es|0.75] Aire suave de noche toca tu frente una vez tierna antes de calmarse en silencio por las ramas mudas del olivo. Dentro del muro de esquina, la brasa pequeña de la lámpara baja suave a sombra tibia de sueño. Solo noche honda y clara queda por arcos de piedra, columnas y losas estrelladas del patio. Todo tu cuerpo descansa quieto sin esfuerzo.
 [PAUSE|2.5]
 [322|NARRATOR_TARGET_es|0.75] Bajo el alto olivo oscuro siguen inmóviles hojas secas caídas junto al borde claro de piedra hasta el alba. Agua fresca llena serena la pila mientras ánforas altas de barro velan quietas junto al muro bajo. Nada cambia de golpe ni turba el hondo descanso que cubre la loma del santuario. Te hundes fácil en oscura paz tranquila.
 [PAUSE|2.5]
-[323|NARRATOR_TARGET_es|0.75] Piedra tibia bajo lana suave doblada te mantiene firme, sin prisa y protegido durante cada hora calma por venir. Cada aire blando entra en el aire serrano mientras tus hombros descansan del todo sueltos. Arriba, estrellas eternas se deslizan invisibles muy lento por el azul profundo sobre la plaza sagrada. Todo aquí pertenece dulce a la noche quieta.
+[323|NARRATOR_TARGET_es|0.75] Piedra tibia bajo lana suave doblada te mantiene firme, sin prisa y protegido durante cada hora calma por venir. Cada respiración blanda entra limpia en el aire serrano mientras tus hombros descansan del todo sueltos. Arriba, estrellas eternas se deslizan invisibles muy lento por el azul profundo sobre la plaza sagrada. Todo aquí pertenece dulce a la noche quieta.
 [PAUSE|2.5]
-[324|NARRATOR_TARGET_es|0.75] Columnas pálidas de mármol esperan mudas en torno al patio vacío bajo estrellas mientras todo el templo antiguo descansa hasta el alba. Bajo lana tibia y aire manso de noche nada pide que despiertes, te muevas ni pienses hasta el primer rayo. Calma quieta queda pareja sobre cada piedra tibia, hoja de olivo y estrella arriba. El patio nocturno en paz es todo tuyo.
+[324|NARRATOR_TARGET_es|0.75] Columnas pálidas de mármol esperan mudas en torno al patio vacío bajo estrellas mientras todo el templo antiguo descansa hasta el alba. Bajo lana tibia y aire suave de noche nada pide despertar, moverse ni pensar hasta la primera luz. Calma quieta queda pareja sobre cada piedra tibia, hoja de olivo y estrella arriba. El patio nocturno en paz es todo tuyo.
 [PAUSE|2.5]
 
 ## PLAYLIST_SEQUENCE
