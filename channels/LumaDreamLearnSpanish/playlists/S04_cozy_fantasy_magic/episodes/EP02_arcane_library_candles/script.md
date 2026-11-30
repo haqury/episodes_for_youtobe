@@ -6,11 +6,11 @@
 
 ## BLOCK: ACT_1_THE_TOWER_THRESHOLD
 [000|NARRATOR_NATIVE_en|0.88] Let the busy weight of the day settle quietly off your shoulders while your hands rest open and warm. Nothing outside your window requires an answer tonight, and every hurried thought can wait until morning.
-[PAUSE|3.5]
+[PAUSE|2.0]
 [000|NARRATOR_NATIVE_en_scene|0.88] Tonight you stand beneath clear autumn stars beside a tall round library tower built from pale ancient stone. Far up inside its arched windows, warm amber candle flames glow calmly against deep blue night air.
-[PAUSE|4.0]
+[PAUSE|2.0]
 [000|NARRATOR_NATIVE_en_lantern|0.88] A heavy oak door stands ready at the base with an antique brass key resting gently inside its lock. Most of this quiet night unfolds in English, with calm Spanish phrases drifting through now and then and followed right away by their meaning. There is nothing to study or memorize tonight, so simply settle comfortably into candlelight and rest.
-[PAUSE|3.5]
+[PAUSE|2.0]
 [IMAGE|01] First-person night view of a pale stone courtyard and tall arched oak library door under clear autumn stars with warm amber light in upper tower windows, no people
 [001|NARRATOR_NATIVE_en|0.85] Crisp autumn night air drifts quietly across the cobbled courtyard around the base of the arcane library tower. Tall cypress trees stand completely still along the outer wall while distant stars shine above dark slate roofs. No wind disturbs the sheltered stone porch where you stand beneath a carved stone arch. Everything smells faintly of cool moss, dry wood, and beeswax.
 [PAUSE|1.5]
@@ -238,7 +238,7 @@
 [072|NARRATOR_TARGET_es|0.75] Cierras el libro antiguo y guardas silencio. La noche avanza despacio hacia el sueño profundo.
 [PAUSE|1.5]
 [072|NARRATOR_NATIVE_en_translate|0.82] You close the ancient book and keep silence. Night advances slowly toward deep sleep.
-[PAUSE|2.5]
+[PAUSE|2.0]
 
 ## BLOCK: ACT_5_PAGES_AND_STARLIGHT
 [073|NARRATOR_NATIVE_en|0.82] Wrapped warmly under soft brushed wool inside the deep armchair, you feel every limb grow delightfully heavy and calm. Two of the three tall candles beside the desk burn steadily down toward warm brass sockets, softening the golden light even further. Shadows lengthen gently across oak shelves and woven rugs until sharp edges melt smoothly away. Calm evening dusk deepens smoothly around your eyes.
@@ -250,7 +250,7 @@
 [075|NARRATOR_TARGET_es|0.75] Afuera duermen las montañas bajo la niebla de plata. Adentro la vela tibia cuida tu reposo.
 [PAUSE|1.5]
 [075|NARRATOR_NATIVE_en_translate|0.82] Outside the mountains sleep beneath silver mist. Inside the warm candle watches over your rest.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [076|NARRATOR_NATIVE_en|0.82] Listening quietly inside the deep silence, you catch the softest whisper from a single parchment scroll turning lazily high near the dark rafters. Its mild papery sigh fades gently before finishing, replaced immediately by quiet stillness across the room. Not a floorboard creaks anywhere across all three circular tiers of the tower. The entire ancient library rests comfortably alongside you.
 [PAUSE|1.5]
 [077|NARRATOR_NATIVE_en|0.82] Taking one last small sip from the cooling stoneware cup on the silver tray, you savor sweet honey and mild vanilla resting softly on your tongue. Setting the cup carefully back on its saucer marks the quiet end of every small movement tonight. Both hands tuck easily underneath the soft wool blanket along your waist. Every finger stays warm, limp, and completely still.
@@ -260,7 +260,7 @@
 [078|NARRATOR_TARGET_es|0.75] Las brasas rojas descansan bajo ceniza suave. Sientes un calor tranquilo en todo el cuerpo.
 [PAUSE|1.5]
 [078|NARRATOR_NATIVE_en_translate|0.82] The red embers rest beneath soft ash. You feel a quiet warmth throughout your whole body.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [079|NARRATOR_NATIVE_en|0.82] Behind half-closed eyelids, gentle memories of the tall candlelit aisles below float calmly through your quiet mind. You picture crimson wool carpets, gleaming astrolabes, and smooth emerald inkwells resting silently behind carved pillars. None of those rooms need visiting again tonight, for everything remains safely tucked inside thick stone walls. Peace fills every floor from threshold to eaves.
 [PAUSE|1.5]
 [080|NARRATOR_NATIVE_en|0.82] A faint breeze from nowhere stirs the velvet stair curtain by a fraction of an inch, carrying one last gentle breath of cedar resin and dried lavender upstairs. Then the heavy fabric hangs motionless again, sealing the high reading alcove inside uninterrupted stillness. Your chest rises lightly once and sinks into deep ease. Thick wool and stone walls keep the high room sheltered and warm.
@@ -270,7 +270,7 @@
 [081|NARRATOR_TARGET_es|0.75] La llama pequeña brilla dulce en el cristal claro. Tus ojos cansados buscan la calma de la sombra.
 [PAUSE|1.5]
 [081|NARRATOR_NATIVE_en_translate|0.82] The small flame shines sweetly in the clear glass. Your tired eyes seek the calm of shadow.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [082|NARRATOR_NATIVE_en|0.82] Beneath the cozy blanket, both feet rest completely motionless upon the soft padded footstool, warm and light as resting wool. Every tiny knot behind your neck and between your shoulder blades melts slowly out into plush green velvet. You do not try to force quietness or chase stray ideas away. Stillness gathers smoothly on its own like dusk inside an old library.
 [PAUSE|1.5]
 [083|NARRATOR_NATIVE_en|0.82] High above the curved oak bookshelves, the last floating scroll slows its slow circle and drifts gently down to settle flat atop a tall folio stack. Its quiet papery rustle ends with one tiny sigh before silence folds completely over the rafters. Every parchment, volume, and quill across the high room sleeps peacefully in place. Nothing remains moving anywhere in the tower.
@@ -280,7 +280,7 @@
 [084|NARRATOR_TARGET_es|0.75] Cada palabra leída descansa ahora en tu memoria. Todo el universo parece quieto fuera de la ventana.
 [PAUSE|1.5]
 [084|NARRATOR_NATIVE_en_translate|0.82] Every word read rests now in your memory. The whole universe seems still outside the window.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [085|NARRATOR_NATIVE_en|0.82] Breathing slows smoothly until each inhale feels light as cool starlit air and each exhale drifts out warm as candle haze. Gently releasing your jaw lets your lips soften while your tongue rests completely still inside your mouth. Even your fingertips tucked under soft wool stop shifting altogether. You float peacefully inside warm, dim quietness high above the world.
 [PAUSE|1.5]
 [086|NARRATOR_NATIVE_en|0.82] Down in the silent hearth ring, a tiny coal sinks gently half an inch into pale ash without making any sound at all. Warmth lingers steadily across the rug and upholstered armchair, keeping every chill far outside thick stone masonry. Beneath closed lids, even the faint memory of golden candle halos dims gently into soft, restful night. Nothing pulls at your attention anywhere.
@@ -290,7 +290,7 @@
 [087|NARRATOR_TARGET_es|0.75] El sabor de miel y té acompaña tu sueño. Nada pide esfuerzo ni prisa en este refugio.
 [PAUSE|1.5]
 [087|NARRATOR_NATIVE_en_translate|0.82] The taste of honey and tea accompanies your sleep. Nothing asks for effort or hurry in this refuge.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [IMAGE|07] First-person late night view of one lone candle burning softly inside crystal glass beside a closed leather book, glowing hearth ash, and quiet dark oak bookshelves under starlight, no people
 [088|NARRATOR_NATIVE_en|0.82] Along the broad oak desk beside your elbow, one tall candle flickers calmly down into its brass dish and goes peacefully out. A single slender thread of sweet beeswax scent rises softly into warm air. Two gentle tapers still glow low and steady inside clear glass, keeping soft honey twilight across the alcove. Darkness grows kinder and deeper with every passing breath.
 [PAUSE|1.5]
@@ -301,7 +301,7 @@
 [090|NARRATOR_TARGET_es|0.75] Queda solo una luz mínima en el cuarto tranquilo. Tu mente se entrega en paz al descanso nocturno.
 [PAUSE|1.5]
 [090|NARRATOR_NATIVE_en_translate|0.82] Only a tiny light remains in the quiet room. Your mind surrenders in peace to night rest.
-[PAUSE|2.5]
+[PAUSE|2.0]
 
 ## BLOCK: ACT_6_CANDLES_LOW_AND_REST
 [091|NARRATOR_NATIVE_en|0.82] High inside the silent library tower, evening stillness settles completely across thick wooden beams and carved stone arches. One low candle flame glows calmly like a warm gold pearl inside clear blown glass beside the desk. Soft wool covers your shoulders evenly while gentle hearth warmth lingers calmly across the rug. Every corner of the alcove rests wrapped in deep quiet.
@@ -313,7 +313,7 @@
 [093|NARRATOR_TARGET_es|0.75] Toda la biblioteca duerme bajo el techo de madera. Cada libro descansa cerrado hasta mañana.
 [PAUSE|1.5]
 [093|NARRATOR_NATIVE_en_translate|0.82] The whole library sleeps beneath the wooden roof. Every book rests closed until tomorrow.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [094|NARRATOR_NATIVE_en|0.82] On the quiet hearth stones, pale white ash blankets the last sleeping embers until only faint rose warmth remains deep beneath the surface. The mild scent of toasted cedar and sweet beeswax hangs softly in still indoor air. Your hands stay completely motionless beneath warm cream wool, fingers uncurled and relaxed. Nothing calls you to stir for hours ahead.
 [PAUSE|1.5]
 [095|NARRATOR_NATIVE_en|0.82] Through the tall arched tower window, pale starlight rests silently across the brass telescope and glass inkwells standing neatly along the desk. Beyond the sleeping hills, midnight sky stretches wide, dark blue, and utterly calm without wind or cloud. Inside your warm chair, soft wool balances easily against the vast night outside. Your relaxed fingers lie motionless across your lap.
@@ -323,7 +323,7 @@
 [096|NARRATOR_TARGET_es|0.75] Olvidas todo cansancio de este día largo. Solo queda una paz honda y muy serena.
 [PAUSE|1.5]
 [096|NARRATOR_NATIVE_en_translate|0.82] You forget all tiredness of this long day. Only a deep and very serene peace remains.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [097|NARRATOR_NATIVE_en|0.82] Across the oak desk, the second taper sinks calmly down into warm melted wax and goes quietly dark. A tiny ribbon of sweet vanilla smoke fades quickly above its brass dish. Only one slender candle stays burning steadily inside crystal glass, casting soft honey twilight across velvet and wood. Gentle shadows gather smoothly around the bookshelves like dark curtains closing for sleep.
 [PAUSE|1.5]
 [098|NARRATOR_NATIVE_en|0.82] Resting your cheek a touch heavier into the padded cushion, you feel how effortlessly your breath moves now on its own. Each quiet exhale carries away the last trace of daytime weight, leaving limbs warm, light, and deeply settled. The ancient library holds your rest patiently beneath tall rafters and quiet stars. Nothing waits outside that velvet curtain tonight.
@@ -333,7 +333,7 @@
 [099|NARRATOR_TARGET_es|0.75] El viento calla fuera de la ventana alta. Tu respiración sigue lenta, suave y tranquila.
 [PAUSE|1.5]
 [099|NARRATOR_NATIVE_en_translate|0.82] The wind falls silent outside the high window. Your breathing stays slow, gentle, and calm.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [100|NARRATOR_NATIVE_en|0.82] Warmth under the cream wool blanket keeps knees, ankles, and shoulders completely comfortable as night cools gently beyond the stone walls. A tiny reflection of the lone candle gleams silently on the dark porcelain teapot. Behind closed eyes, even that faint golden glint fades softly out of sight. Everything inside your quiet mind widens into soft, velvety dark stillness.
 [PAUSE|1.5]
 [101|NARRATOR_NATIVE_en|0.82] In the quiet border between wakefulness and sleep, soft paper rustle and warm candle glow blend smoothly into one soothing rhythm. You feel surrounded by quiet ancient pages that ask nothing from you except comfortable rest. Dark timber beams hold cozy warmth steadily beneath tall slate eaves. Every floor of the stone tower sleeps cleanly beneath serene midnight stars.
@@ -343,7 +343,7 @@
 [102|NARRATOR_TARGET_es|0.75] Todo está sereno en este santuario antiguo. Duermes tranquilo bajo las estrellas claras.
 [PAUSE|1.5]
 [102|NARRATOR_NATIVE_en_translate|0.82] Everything is serene in this ancient sanctuary. You sleep peacefully beneath the clear stars.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [103|NARRATOR_NATIVE_en|0.82] Your fingers stay utterly relaxed inside the warm folds of wool across your chest, resting still down to the very tips. Gentle warmth lingers around your heart while clean night air near the ceiling keeps every breath easy. Your jaw and shoulders yield completely to the soft velvet armchair. Nothing across the entire library tower stirs to break deep quiet.
 [PAUSE|1.5]
 [104|NARRATOR_NATIVE_en|0.82] High above the slate roof, endless constellations turn silently above dark hills while the stone tower holds calm amber shelter inside. Memories of the brass key, winding steps, glowing aisles, and drifting parchment soften seamlessly into sleep. Even the warm taste of honey chamomile tea fades gently off your tongue. Nothing remains unfinished on the desk or shelves around you.
@@ -353,7 +353,7 @@
 [105|NARRATOR_TARGET_es|0.75] El silencio abraza cada rincón de la torre. Descansas libre de toda prisa y cuidado.
 [PAUSE|1.5]
 [105|NARRATOR_NATIVE_en_translate|0.82] Silence embraces every corner of the tower. You rest free of all hurry and care.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [106|NARRATOR_NATIVE_en|0.82] Soft wool, warm cushions, and the last tiny golden spark inside crystal glass cradle your quiet rest with dependable calm. Down through every silent gallery, closed leather books guard peaceful order until dawn arrives. Tucked parchment scrolls stay motionless across cedar shelves far below your feet. Everything across the high sanctuary shares one deep, unbroken rhythm of quiet night sleep.
 [PAUSE|1.5]
 [107|NARRATOR_NATIVE_en|0.82] Breathing grows quieter once more until every slow exhale leaves effortlessly, soft as warm air rising above sleeping ash. Not a sound stirs from the damp courtyard stones outside the heavy oak door. Even the winding spiral stairs and tall bookshelves stay completely hushed into darkness. Your eyelids rest lightly closed over tranquil stillness as deep sleep arrives completely.
@@ -363,7 +363,7 @@
 [108|NARRATOR_TARGET_es|0.75] Reina el silencio entre libros, velas y estrellas. Buenas noches y descansa en paz profunda.
 [PAUSE|1.5]
 [108|NARRATOR_NATIVE_en_translate|0.82] Silence reigns among books, candles, and stars. Good night, and rest in deep peace.
-[PAUSE|2.5]
+[PAUSE|2.0]
 
 ## BLOCK: RECALL_1
 [IMAGE|01] First-person night view of a pale stone courtyard and tall arched oak library door under clear autumn stars with warm amber light in upper tower windows, no people

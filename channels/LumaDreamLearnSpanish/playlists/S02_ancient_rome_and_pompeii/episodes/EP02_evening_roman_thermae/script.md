@@ -6,11 +6,11 @@
 
 ## BLOCK: ACT_1_EVENING_ENTRY
 [000|NARRATOR_NATIVE_en|0.88] Let the day slip from your shoulders, and let your hands rest open. Nothing you carried today needs you now. The evening can be slow, and no hour is waiting for you.
-[PAUSE|3.5]
+[PAUSE|2.0]
 [000|NARRATOR_NATIVE_en_scene|0.88] Warm air drifts out of a doorway ahead, soft with steam and the sweetness of olive oil. Somewhere beyond the walls, water murmurs against stone, and the dusk is quiet around it.
-[PAUSE|4.0]
+[PAUSE|2.0]
 [000|NARRATOR_NATIVE_en_lantern|0.88] Most of the evening stays in English, and now and then a short Spanish phrase passes through, easy and slow. You can let the words arrive without holding them.
-[PAUSE|3.5]
+[PAUSE|2.0]
 [IMAGE|01] First-person night view of steam over a warm stone pool, no people
 [001|NARRATOR_NATIVE_en|0.85] The evening light lies low and amber along the street, and it turns the dust in the air to slow gold. You walk on paving that has kept the warmth of the whole afternoon. Your sandals make a dry, unhurried sound, and it is easy to follow. Far ahead, above the rooftops, the sky is turning the color of a ripe apricot.
 [PAUSE|1.5]
@@ -187,7 +187,7 @@
 [057|NARRATOR_TARGET_es|0.75] El aceite huele a oliva.
 [PAUSE|1.5]
 [057|NARRATOR_NATIVE_en_translate|0.82] The oil smells of olive.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [058|NARRATOR_NATIVE_en|0.82] You smooth the oil along your forearm, from wrist to elbow, in long, unhurried strokes. The skin drinks it, and a thin gloss spreads behind your palm. Then the upper arm, the shoulder, the side of your neck. Each stroke is slow and even, and the lamplight rolls along your arm like water along a polished stone.
 [PAUSE|1.5]
 [059|NARRATOR_NATIVE_en|0.82] Your hands travel across your chest and ribs, then down your legs, thigh, knee, calf. The oil follows them in a wide, shining ribbon. Your skin warms where the oil lies, and a faint tingle rises through it. By the time you reach your ankles, your whole body is wrapped in a thin, golden sheen, and it smells faintly of the grove.
@@ -197,7 +197,7 @@
 [060|NARRATOR_TARGET_es|0.75] Tomas el estrígil. Es de bronce.
 [PAUSE|1.5]
 [060|NARRATOR_NATIVE_en_translate|0.82] You take the strigil. It is made of bronze.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [061|NARRATOR_NATIVE_en|0.82] You set the curve of the blade against your shoulder and draw it down your arm at a shallow slant. It makes a low, dry whisper, like a hand brushing fine sand. Behind the blade, a thin ridge of oil gathers, and with it the dust and salt of the day. The skin beyond it is bare, bright, and cool.
 [PAUSE|1.5]
 [062|NARRATOR_NATIVE_en|0.82] At the wrist you pause, and the ridge of oil and sweat sits along the blade like a bead of amber with a gray shadow. You wipe it onto the folded linen with one flick, and a dark, damp streak remains on the cloth. Then you set the blade at the shoulder once more and begin the same long stroke again.
@@ -207,7 +207,7 @@
 [063|NARRATOR_TARGET_es|0.75] El brazo está limpio.
 [PAUSE|1.5]
 [063|NARRATOR_NATIVE_en_translate|0.82] The arm is clean.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [064|NARRATOR_NATIVE_en|0.82] You pass the strigil into the other hand and begin on the second arm. The rhythm comes easily with each slow stroke, brief pause, and light flick against the cloth. It makes its own quiet music, a soft whisper followed by the tap of bronze on linen. Your breathing falls naturally into the same steady count from shoulder to wrist.
 [PAUSE|1.5]
 [065|NARRATOR_NATIVE_en|0.82] The blade travels across your chest and along your ribs, shaped to the curve of the body as if by long habit. You lift your arm to scrape the side, and the skin there is warm and tender under the edge. The oil gathers in a soft, glossy line, and you wipe it away. Each stroke leaves a little more air against your skin.
@@ -217,7 +217,7 @@
 [066|NARRATOR_TARGET_es|0.75] Utilizas el bronce en las piernas. La piel está suave y el calor sigue.
 [PAUSE|1.5]
 [066|NARRATOR_NATIVE_en_translate|0.82] You use the bronze on your legs. The skin is soft, and the heat continues.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [067|NARRATOR_NATIVE_en|0.82] Reaching your back is harder. You hook the strigil over your shoulder and draw it down the long muscles beside your spine, as far as your arm allows. The angle is awkward, and you smile at it. Where the blade reaches, the skin turns smooth and bright, and where it does not, the oil waits, warm and glossy, for another turn.
 [PAUSE|1.5]
 [068|NARRATOR_NATIVE_en|0.82] A shallow bronze ladle hangs beside the marble basin. You dip it, and it fills with clear, mild water that smells of the earth it came from. The ladle weighs a little more than you expect, and the handle is smooth with long use. You lift it, hold it over your shoulders, and wait a breath, listening to the room.
@@ -227,7 +227,7 @@
 [069|NARRATOR_TARGET_es|0.75] El agua corre por el cuerpo.
 [PAUSE|1.5]
 [069|NARRATOR_NATIVE_en_translate|0.82] The water runs over the body.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [070|NARRATOR_NATIVE_en|0.82] You dry yourself with the rough linen, pressing rather than rubbing, and the cloth lifts the last moisture from your skin. Where it passes, the skin tingles and glows. The towel smells faintly of sun and dried herbs. You fold it again along its first crease and set it beside the strigil and the flask, three quiet things in a row.
 [PAUSE|1.5]
 [071|NARRATOR_NATIVE_en|0.82] You sit with your hands on your knees and feel the new lightness of your skin. The green scent of the oil lingers at your wrists, and the heat of the room no longer clings to you but passes through, easy and slow. The bronze tools cool on the bench, and the little flask keeps a last gold glow.
@@ -237,7 +237,7 @@
 [072|NARRATOR_TARGET_es|0.75] Todo está limpio y tranquilo.
 [PAUSE|1.5]
 [072|NARRATOR_NATIVE_en_translate|0.82] Everything is clean and calm.
-[PAUSE|2.5]
+[PAUSE|2.0]
 
 ## BLOCK: ACT_5_COOL_ROOM
 [073|NARRATOR_NATIVE_en|0.82] You gather the linen cloth around your shoulders and rise from the bench. Your legs are slow and loose, and the wooden sandals tap softly as you cross the great hot room one last time. The steam parts before you and folds shut again behind. At the archway, the heat releases you one layer at a time, like a heavy hand slowly opening.
@@ -249,7 +249,7 @@
 [075|NARRATOR_TARGET_es|0.75] El aire es fresco.
 [PAUSE|1.5]
 [075|NARRATOR_NATIVE_en_translate|0.82] The air is cool.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [076|NARRATOR_NATIVE_en|0.82] The frigidarium opens before you, a tall hall with a vault high enough to lose the lamplight. Wide arches on one side stand open to the dusk, and the evening air drifts in over the sill. Pale columns rise on either side of the floor, and between them the shadows are deep blue. The space feels wide, calm, and almost like a quiet courtyard.
 [PAUSE|1.5]
 [077|NARRATOR_NATIVE_en|0.82] The floor is cool marble, smooth as the inside of a bowl. You step out of your sandals and leave them at the threshold, side by side, their wooden soles still faintly damp. The cold of the stone climbs your arches, and your toes curl slightly, then spread. Each step lands with a clean, round sound that echoes briefly and fades.
@@ -260,7 +260,7 @@
 [078|NARRATOR_TARGET_es|0.75] Hay una piscina fría.
 [PAUSE|1.5]
 [078|NARRATOR_NATIVE_en_translate|0.82] There is a cold pool.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [079|NARRATOR_NATIVE_en|0.82] You walk to the edge and crouch. The marble rim is cold under your palm, and the water, when you touch it, is a clean shock, bright and brief. It runs over your fingers and gathers at the wrist. You hold your hand there and count three breaths, and the cold becomes a clear, steady line you can follow with your attention.
 [PAUSE|1.5]
 [080|NARRATOR_NATIVE_en|0.82] You lower yourself onto the first step, and the cold wraps your ankles. It is sharp, but it is also clean, like a sound without echo. You wait on that step, shoulders loose, and let your breath find its own pace. The shock softens into a tingling, and the tingling into something almost like silence in your legs.
@@ -270,7 +270,7 @@
 [081|NARRATOR_TARGET_es|0.75] El agua es fría y clara.
 [PAUSE|1.5]
 [081|NARRATOR_NATIVE_en_translate|0.82] The water is cold and clear.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [082|NARRATOR_NATIVE_en|0.82] You sink to your shoulders for a few breaths. The pool is utterly still around you, and the quiet sits close to your ears. Your heartbeat is steady, a low drum under the water. A single drop falls from the vault into the pool and spreads in a wide, slow ring, the only movement in the entire hall.
 [PAUSE|1.5]
 [083|NARRATOR_NATIVE_en|0.82] You rise, and the water drops away from your shoulders in a silver sheet. The air meets your skin and tingles on every inch of it, brisk and sweet. For a moment you stand on the step, breathing, and feel the whole surface of your body bright and clear. Then the tingling settles into a clean calm, like the end of a long note.
@@ -280,7 +280,7 @@
 [084|NARRATOR_TARGET_es|0.75] Usas la toalla seca. La piel está fresca.
 [PAUSE|1.5]
 [084|NARRATOR_NATIVE_en_translate|0.82] You use the dry towel. The skin is cool.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [085|NARRATOR_NATIVE_en|0.82] Through the tall arches comes the scent of the night garden, jasmine and warm dust, and a hint of smoke from some distant hearth. You walk to the nearest arch and lean a shoulder against the cool stone. The sky is a deep, clear blue, and more stars have come out, hanging over the rooftops like drops of pale silver.
 [PAUSE|1.5]
 [086|NARRATOR_NATIVE_en|0.82] From the street below drift the small sounds of a town settling for the night. A cart wheel creaks and fades. A dog barks once, far away, and then thinks better of it. Water trickles in a gutter. These sounds reach you softly through the arches, as if they were passing through cloth, and none of them asks anything of you.
@@ -290,7 +290,7 @@
 [087|NARRATOR_TARGET_es|0.75] La noche llega despacio.
 [PAUSE|1.5]
 [087|NARRATOR_NATIVE_en_translate|0.82] The night arrives slowly.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [088|NARRATOR_NATIVE_en|0.82] Somewhere behind you, the bronze bell sounds twice, low and unhurried. It is the sign that the baths are closing, and it carries no urgency, only the plain note of an ending day. The echo drifts through the hall and slips out through the arches. You listen until the last of it is gone, and then the quiet seems larger and calmer.
 [PAUSE|1.5]
 [089|NARRATOR_NATIVE_en|0.82] Along the walls, the lamps have been turned down to low, steady beads of gold. The columns are tall shapes of pale gray, and the pool rests like a sheet of dark glass. You return to the bench near the arch and sit, feeling the cool air on your shoulders and the lingering heat in your chest, both held together at once.
@@ -300,7 +300,7 @@
 [090|NARRATOR_TARGET_es|0.75] El cuerpo está tranquilo.
 [PAUSE|1.5]
 [090|NARRATOR_NATIVE_en_translate|0.82] The body is calm.
-[PAUSE|2.5]
+[PAUSE|2.0]
 
 ## BLOCK: ACT_6_CLOSING_REST
 [091|NARRATOR_NATIVE_en|0.82] You pick up your sandals at the threshold and walk back through the long corridor toward the changing hall. The lamps along the walls have been trimmed to small, trembling flames, and the painted garlands look softer and older in their light. Your steps are almost silent on the brick. The air grows gradually warmer again, thick with the scent of oil and wet stone.
@@ -312,7 +312,7 @@
 [093|NARRATOR_TARGET_es|0.75] La ropa está seca en la estantería. Te pones la ropa con calma.
 [PAUSE|1.5]
 [093|NARRATOR_NATIVE_en_translate|0.82] The clothes are dry on the shelf. You put on your clothes calmly.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [094|NARRATOR_NATIVE_en|0.82] You settle the cloak across your shoulders and fasten the pin at its edge. The wool is heavy but comforting, and it keeps the heat of your body close. You smooth the front with your hands and straighten the hem. Everything about this small ritual is slow and sure, a last careful folding of the evening.
 [PAUSE|1.5]
 [095|NARRATOR_NATIVE_en|0.82] The bronze ring still lies on the bench, with the flask and the strigil resting together on it. You slide it back onto your wrist, and the metal clinks lightly against the bone. The strigil has taken on the warmth of the room, and the flask has the pleasant weight of an evening well spent. They tap together softly as you walk.
@@ -323,7 +323,7 @@
 [096|NARRATOR_TARGET_es|0.75] Dejas el vapor atrás.
 [PAUSE|1.5]
 [096|NARRATOR_NATIVE_en_translate|0.82] You leave the steam behind.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [097|NARRATOR_NATIVE_en|0.82] The corridor receives you with its quiet. The garlands, the lamps, the pale herringbone floor all stand where you left them, softened by the lateness of the hour. Your steps are slow, and the wooden soles tap a patient rhythm. You pass the last niche, the last painted leaf, and the heavy door ahead of you opens into cool, dark air.
 [PAUSE|1.5]
 [098|NARRATOR_NATIVE_en|0.82] On the porch the night air touches your face, clear and cool, faintly sweet with the smell of far-off bread ovens and trimmed hedges. Your skin, still glowing from the baths, welcomes it. The mosaic waves at your feet look black and silver in the lamplight, and the bronze lamp above you burns lower now, one small gold bead against the dark.
@@ -333,7 +333,7 @@
 [099|NARRATOR_TARGET_es|0.75] La calle está en silencio.
 [PAUSE|1.5]
 [099|NARRATOR_NATIVE_en_translate|0.82] The street is silent.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [100|NARRATOR_NATIVE_en|0.82] You walk down the steps slowly, one hand on the rail. The stone is no longer warm, but it holds a trace of the day, a faint mildness under your palm. Overhead the stars have thickened into a wide silver field. A bat flits past the lamp, a quick dark stitch across the glow, and the air settles back into stillness.
 [PAUSE|1.5]
 [101|NARRATOR_NATIVE_en|0.82] At the foot of the steps you pass the fountain again. The stone mask pours its clear rope of water into the basin, as steadily as before, as if the evening had changed nothing. You stop beside it for a moment. Its sound is round and low, and it seems to hold the whole street in a single, slow breath.
@@ -343,7 +343,7 @@
 [102|NARRATOR_TARGET_es|0.75] La fuente suena suave.
 [PAUSE|1.5]
 [102|NARRATOR_NATIVE_en_translate|0.82] The fountain sounds soft.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [103|NARRATOR_NATIVE_en|0.82] You cross the square at an easy pace. The flagstones have cooled, and the dew gives them a pale glimmer, like a thin skin of light. Your cloak swings once against your legs and settles. Your own footsteps are the only moving thing, and they are slow, even, and quiet, a sound you could follow all the way home.
 [PAUSE|1.5]
 [104|NARRATOR_NATIVE_en|0.82] The warmth of the baths is still inside you. It sits low in your chest and spreads out along your arms and legs, a quiet ember that the night air cannot reach. Your skin feels smooth and clean, your shoulders loose, your jaw soft. Each breath carries the scent of olive oil, faint at your wrist, and each one is easy.
@@ -353,7 +353,7 @@
 [105|NARRATOR_TARGET_es|0.75] Todavía hay calor en la piedra.
 [PAUSE|1.5]
 [105|NARRATOR_NATIVE_en_translate|0.82] There is still heat in the stone.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [106|NARRATOR_NATIVE_en|0.82] Above the rooftops the sky has become a deep clear well of stars. The thread of steam that rose over the baths at dusk is gone, and in its place there is only the cool dark. A single lamp glows behind a shutter far down the street, small and steady, a quiet marker in the night.
 [PAUSE|1.5]
 [107|NARRATOR_NATIVE_en|0.82] The street bends ahead, and the houses lean closer, their roofs dark against the stars. Your steps are the only sound, and they have grown slower and softer. The night air is mild, the paving is smooth, and the smell of woodsmoke has thinned to a trace. You carry the warm stillness of the baths all the way down the street.
@@ -363,7 +363,7 @@
 [108|NARRATOR_TARGET_es|0.75] Todo es calma y descanso. Estás limpio y contento.
 [PAUSE|1.5]
 [108|NARRATOR_NATIVE_en_translate|0.82] Everything is calm and rest. You are clean and content.
-[PAUSE|2.5]
+[PAUSE|2.0]
 
 ## BLOCK: RECALL_1
 [IMAGE|01] First-person night view of steam over a warm stone pool, no people

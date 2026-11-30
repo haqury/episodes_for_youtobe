@@ -6,11 +6,11 @@
 
 ## BLOCK: ACT_1_THE_COMPANIONWAY_STAIRS
 [000|NARRATOR_NATIVE_en|0.88] Let the weight of the day drain out through your heels and sink into the timber beneath your boots. Unclench your jaw, let your fingers open beside your coat, and allow your chest to rise and fall at its own unhurried speed. Everything you carried before stepping aboard can wait outside in the dark. You have nowhere left to hurry tonight.
-[PAUSE|3.5]
+[PAUSE|2.0]
 [000|NARRATOR_NATIVE_en_scene|0.88] Around you, the warm night air of the Caribbean settles quietly into the lower deck of an old wooden galleon. Dim lantern light pools across thick oak beams, coiled hemp rope, and rows of slung canvas hammocks swaying gently in empty space. Beyond the curved planking, deep sea water glides past the hull with a steady, muffled hush.
-[PAUSE|4.0]
+[PAUSE|2.0]
 [000|NARRATOR_NATIVE_en_lantern|0.88] Most of this journey remains in English so your mind can stay inside the room without effort. Now and then, a calm Spanish phrase enters at an easy pace and brings its clear English meaning right beside it. Nothing here asks you to study or memorize a single word before resting.
-[PAUSE|3.5]
+[PAUSE|2.0]
 [IMAGE|01] First-person night view of empty canvas hammocks between the beams, no people
 [001|NARRATOR_NATIVE_en|0.85] Your right palm rests on the smooth cedar handrail at the top of the companionway hatch. Above your head, the open rigging hums faintly in the warm trade wind, while below you lies a sheltered pool of amber dusk. You take the first slow step downward into the quiet belly of the hull. The oak tread holds firm and dry beneath your sole.
 [PAUSE|1.5]
@@ -187,7 +187,7 @@
 [058|NARRATOR_TARGET_es|0.75] Estás junto a la quinta viga. Cuentas diez cuerdas limpias.
 [PAUSE|1.5]
 [058|NARRATOR_NATIVE_en_translate|0.82] You are beside the fifth beam. You count ten clean ropes.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [059|NARRATOR_NATIVE_en|0.82] Beneath the slung hammock, a neat canvas ditty bag hangs from a small brass peg on the wooden pillar. Inside rest simple folded garments, a small comb of horn, and a dry handkerchief smelling faintly of lavender oil. Nothing clutters the floorboards under the sling, leaving clean open space beneath you. The floor below stays dim and calm in the mild lantern shade.
 [PAUSE|1.5]
 [IMAGE|04] First-person night view of a folded blanket in one hammock, no people
@@ -198,7 +198,7 @@
 [061|NARRATOR_TARGET_es|0.75] Colocas la manta sobre la hamaca. La almohada es muy suave.
 [PAUSE|1.5]
 [061|NARRATOR_NATIVE_en_translate|0.82] You place the blanket over the hammock. The pillow is very soft.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [IMAGE|05] First-person night view of a low lantern between the timbers, no people
 [062|NARRATOR_NATIVE_en|0.82] Turning toward the nearby bracket on the third oak post, you check the brass lantern hanging beside your corner nook. Its small wick burns evenly with a steady golden tip no taller than a fingernail. Sliding the thin perforated brass shutter halfway around the glass dims the light to a mild warm ember. Now only soft twilight spills across the floor and onto the edge of your blanket.
 [PAUSE|1.5]
@@ -209,7 +209,7 @@
 [064|NARRATOR_TARGET_es|0.75] La linterna tiene una luz suave. La sombra envuelve la madera.
 [PAUSE|1.5]
 [064|NARRATOR_NATIVE_en_translate|0.82] The lantern has a gentle light. The shadow wraps the wood.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [065|NARRATOR_NATIVE_en|0.82] Unbuttoning your heavy outer coat, you fold it neatly and lay it across the cedar lid of the chest beneath the ribs. In your light linen shirt, the warm Caribbean night air feels perfectly balanced against your arms. Neither cool draft nor heavy heat lingers anywhere near your corner. Your chest feels light and unencumbered as you turn back to the hammock.
 [PAUSE|1.5]
 [066|NARRATOR_NATIVE_en|0.82] Standing close beside the center of the slung cloth, you press one hand lightly into the middle of the blanket. The whole hammock dips smoothly an inch and swings gently forward toward the aisle, then glides back to meet your waist. Even before you lie down, you can sense how naturally it absorbs every small shift of the sea. The quiet canvas waits patiently right beside you.
@@ -219,7 +219,7 @@
 [067|NARRATOR_TARGET_es|0.75] Un par de nudos sostiene la hamaca. Todo está seguro aquí.
 [PAUSE|1.5]
 [067|NARRATOR_NATIVE_en_translate|0.82] A pair of knots holds the hammock. Everything is safe here.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [068|NARRATOR_NATIVE_en|0.82] High above in the rigging, the watch strikes a distant muted stroke on a small ship's bell to mark the quiet hour. The single bronze tone drifts down through two layers of oak planking as little more than a warm hum. No footsteps follow across the upper deck overhead. Silence folds cleanly back over the bell's last fade.
 [PAUSE|1.5]
 [069|NARRATOR_NATIVE_en|0.82] Turning slightly so your back faces the woven canvas, you place both hands evenly along the firm outer edges of the sling. Your fingertips curl lightly over the stitched rope hem, feeling the gentle tension run up toward the beams. Taking an unhurried breath, you ease your weight smoothly onto the middle of the cloth. The braided cords tighten silently and lift you clear of the planks.
@@ -229,7 +229,7 @@
 [070|NARRATOR_TARGET_es|0.75] Entras en la hamaca. Tu cabeza descansa sobre la almohada suave.
 [PAUSE|1.5]
 [070|NARRATOR_NATIVE_en_translate|0.82] You enter the hammock. Your head rests on the soft pillow.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [071|NARRATOR_NATIVE_en|0.82] Shifting your shoulders diagonally across the canvas, just as island weavers teach, you let the fabric flatten cleanly beneath your spine. Instead of curving tightly like a narrow trough, the woven cotton opens into a wide, level cradle. Both knees rest comfortably supported, with zero strain along your lower back or neck. You exhale a long, quiet sigh into the amber dusk.
 [PAUSE|1.5]
 [072|NARRATOR_NATIVE_en|0.82] Reaching down for the wool blanket, you draw its warm weight smoothly up to your collarbone and tuck the soft edges around your arms. Every muscle in your legs lets go as the hammock carries your full body above the floor. Around you, the amber lantern light stays calm, low, and warm. You are finally settled inside your suspended cradle for the night.
@@ -237,7 +237,7 @@
 [072|NARRATOR_TARGET_es|0.75] Entonces descansas bajo la manta cálida. El cuerpo está ligero.
 [PAUSE|1.5]
 [072|NARRATOR_NATIVE_en_translate|0.82] Then you rest under the warm blanket. The body is light.
-[PAUSE|2.5]
+[PAUSE|2.0]
 
 ## BLOCK: ACT_5_THE_GENTLE_SWAY
 [073|NARRATOR_NATIVE_en|0.82] As your weight settles fully into the woven cotton, you feel the magic of a suspended bed aboard a moving ship. When the oak hull leans three degrees toward the starboard swells, the braided hemp cords pivot silently in their iron rings. Your hammock remains almost completely level above the slanting floor. Only a smooth, slow pendulum drift reaches your resting body.
@@ -252,7 +252,7 @@
 [076|NARRATOR_TARGET_es|0.75] La hamaca se mece suavemente. Tus manos descansan tranquilas.
 [PAUSE|1.5]
 [076|NARRATOR_NATIVE_en_translate|0.82] The hammock rocks softly. Your hands rest calm.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [077|NARRATOR_NATIVE_en|0.82] Opening your eyes a sliver, you see the faint amber rim of the shielded lantern glowing quietly on the third oak post. Shadows from the braided ropes sway lazily across the low deck ceiling like kelp in clear water. Farther down the aisle, eleven other empty hammocks drift slowly in the same peaceful tempo. Watching them move together makes the whole wooden room feel serene and united.
 [PAUSE|1.5]
 [078|NARRATOR_NATIVE_en|0.82] Through the thick oak ribs beside your elbow, you feel the subtle pulse of deep ocean water traveling down the length of the ship. One long swell rolls softly under the bow, lifts your cradle imperceptibly toward the beams, and glides aft under the stern. There is no sudden drop or jolt anywhere along the crest. The ocean seems to hold the galleon in broad, patient hands.
@@ -262,7 +262,7 @@
 [079|NARRATOR_TARGET_es|0.75] Respiras profundamente. El viento nocturno trae paz y calma.
 [PAUSE|1.5]
 [079|NARRATOR_NATIVE_en_translate|0.82] You breathe deeply. The night wind brings peace and calm.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [080|NARRATOR_NATIVE_en|0.82] Every joint along your spine rests evenly supported by the diagonal weave of the canvas sling. Unlike a flat wooden plank or hard mattress, no single point carries more weight than another. Heels, calves, hips, and shoulders share the gentle tension of the braided hemp equally. The soft pressure feels like warm water holding your body afloat.
 [PAUSE|1.5]
 [081|NARRATOR_NATIVE_en|0.82] Far forward near the bow, the muffled murmur of the ship's cutwater turns into a continuous, velvety hush. It blends seamlessly with the faint whisper of canvas sails catching the night trade wind high overhead. Down inside the lower deck, both sounds arrive soft, round, and distant. Together they weave a steady curtain of calm around your corner berth.
@@ -272,7 +272,7 @@
 [082|NARRATOR_TARGET_es|0.75] El calor suave te envuelve. El mar suena despacio abajo.
 [PAUSE|1.5]
 [082|NARRATOR_NATIVE_en_translate|0.82] The gentle warmth wraps you. The sea sounds slowly below.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [083|NARRATOR_NATIVE_en|0.82] A tiny creak sounds once from an oak rib three beams away, then settles back into the soft silence of the hold. Your mind barely notes the small sound before letting it drift away like foam behind the rudder. Beneath your wool blanket, your fingers uncurl completely against the soft cloth. Even your ankles feel warm, loose, and weightless in the lower pocket of the sling.
 [PAUSE|1.5]
 [084|NARRATOR_NATIVE_en|0.82] Thinking briefly of the Taíno weavers who first tied cotton threads between palm trunks along warm island beaches, you feel grateful for their quiet invention. Suspended above damp ground and biting wind, those island hammocks offered stillness even in tropical nights. Here aboard a wooden galleon miles from shore, the same simple weave keeps you dry and balanced. Centuries of sea wisdom rest lightly beneath your shoulders.
@@ -282,7 +282,7 @@
 [085|NARRATOR_TARGET_es|0.75] Sientes el latido normal y tranquilo. El tiempo pasa muy despacio.
 [PAUSE|1.5]
 [085|NARRATOR_NATIVE_en_translate|0.82] You feel the normal and quiet heartbeat. Time passes very slowly.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [086|NARRATOR_NATIVE_en|0.82] Somewhere far topside, a soft footstep passes along the quarterdeck planks and pauses near the helm. Seconds later, even that distant sound fades cleanly away into the open wind. Down here between the thick oak ribs, nothing enters your corner except mild air and amber twilight. You remain tucked away in safe, gentle privacy beneath the waterline.
 [PAUSE|1.5]
 [087|NARRATOR_NATIVE_en|0.82] The soft wool blanket rises half an inch with every calm breath and settles gently back over your chest. Across your forehead, the mild Caribbean draft feels feather-light, like a cool hand passing overhead. No heaviness lingers behind your eyes or along your brow. Every part of your body agrees to stay still and let the ship do the traveling.
@@ -292,7 +292,7 @@
 [088|NARRATOR_TARGET_es|0.75] El agua canta afuera. Dentro hay calor y silencio profundo.
 [PAUSE|1.5]
 [088|NARRATOR_NATIVE_en_translate|0.82] The water sings outside. Inside there is warmth and deep silence.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [089|NARRATOR_NATIVE_en|0.82] Beneath your eyelids, even the dim amber smudge of the shielded lantern dims into soft warm darkness. You feel the smooth curve of the canvas cradle holding every inch of your back with patient ease. Each gentle sway feels slightly slower and wider than the one before it. You let yourself sink naturally into the rhythm of the Caribbean night.
 [PAUSE|1.5]
 [090|NARRATOR_NATIVE_en|0.82] Thirty quiet miles of open sea stretch smoothly ahead of the bow tonight under patient stars. You need not think about harbors, charts, or tomorrow's watch. Inside the lower berth deck, the oak beams and hemp ropes keep everything gentle and steady. You rest weightlessly inside your warm hammock as the deep night settles around the ship.
@@ -300,7 +300,7 @@
 [090|NARRATOR_TARGET_es|0.75] La hamaca flota en calma. Ya estás listo para dormir.
 [PAUSE|1.5]
 [090|NARRATOR_NATIVE_en_translate|0.82] The hammock floats in calm. Now you are ready to sleep.
-[PAUSE|2.5]
+[PAUSE|2.0]
 
 ## BLOCK: ACT_6_DEEP_NIGHT_DRIFT
 [091|NARRATOR_NATIVE_en|0.82] Now the whole lower deck seems to hush around you as night deepens over the dark Caribbean Sea. Your eyelids feel pleasantly heavy, resting softly together without squeezing shut. Behind them, only warm dark quiet fills your thoughts, untouched by daytime noise or hurry. The slow sway of the canvas cradle continues smoothly beneath your spine.
@@ -315,7 +315,7 @@
 [094|NARRATOR_TARGET_es|0.75] Tu aliento es sano y lento. El cuerpo descansa en paz.
 [PAUSE|1.5]
 [094|NARRATOR_NATIVE_en_translate|0.82] Your breath is healthy and slow. The body rests in peace.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [095|NARRATOR_NATIVE_en|0.82] Half asleep in the amber dark, you no longer trace which way the deck tilts or when the next swell arrives. All motion blurs into one continuous, cradle-like float suspended safely above the floor. The braided hemp lines overhead carry your weight as effortlessly as steady air. Every lingering thought drifts out across the dark ocean horizon.
 [PAUSE|1.5]
 [096|NARRATOR_NATIVE_en|0.82] Far above on the open deck, the small ship's bell sounds one quiet stroke into the humid night air, then settles immediately back into stillness. Down here beneath two timber decks, the soft chime arrives like a warm echo inside wood. No voices answer, and no boots hurry along the planking above. Only the calm ocean continues its patient song outside.
@@ -325,7 +325,7 @@
 [097|NARRATOR_TARGET_es|0.75] La campana suena lejos. La calma llena toda la cubierta.
 [PAUSE|1.5]
 [097|NARRATOR_NATIVE_en_translate|0.82] The bell sounds far away. Calm fills the entire deck.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [098|NARRATOR_NATIVE_en|0.82] Your breathing narrows to an effortless tide, rising a fraction under the wool blanket and falling slowly back down. Inside the warm cotton sling, your shoulders stay cradled softly against the gentle roll of the galleon. Every memory of yesterday loosens its grip and dissolves into the steady hush of the water. You belong only to the quiet darkness of this hour.
 [PAUSE|1.5]
 [099|NARRATOR_NATIVE_en|0.82] Across the berth deck, the twelve empty hammocks and dark oak ribs keep their patient watch in gentle shadow. No lantern flickers harshly. No timber strains against the calm trade wind. Even the coiled hemp cables and stowed anchor forward remain completely still inside the dark hull. Everything aboard rests in quiet trust upon the sea.
@@ -335,7 +335,7 @@
 [100|NARRATOR_TARGET_es|0.75] El sueño llega suavemente. Duermes tranquilo en tu hamaca suave.
 [PAUSE|1.5]
 [100|NARRATOR_NATIVE_en_translate|0.82] Sleep arrives softly. You sleep calmly in your soft hammock.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [101|NARRATOR_NATIVE_en|0.82] Miles of deep Caribbean water stretch endlessly around the dark timber walls, smooth as velvet beneath high tropical stars. Inside the thick oak hull, the air stays mild, dry, and scented gently with cedar and wool. Your heart keeps a slow, even beat beneath your resting palm. Everything outside and inside stays completely at peace.
 [PAUSE|1.5]
 [102|NARRATOR_NATIVE_en|0.82] One long gentle wave rolls smoothly beneath the keel, lifting your suspended bed an inch closer to the dark ceiling beams. Then the hull settles down again into the soft trough with barely a whisper along the planks. That slow, unhurried cradle motion repeats endlessly through the warm tropical night. Your mind drifts effortlessly along with the quiet tide.
@@ -345,7 +345,7 @@
 [103|NARRATOR_TARGET_es|0.75] La noche es apacible. Todo descansa en silencio sobre el mar.
 [PAUSE|1.5]
 [103|NARRATOR_NATIVE_en_translate|0.82] The night is peaceful. Everything rests in silence upon the sea.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [104|NARRATOR_NATIVE_en|0.82] Beneath your pillow, the soft linen holds the quiet warmth of your cheek while the wind sighs lightly above the masts. No dream asks for effort. No sound rises above the gentle water wash along the hull. Your chest rises and falls in complete, unhurried ease under the dark wool blanket. Every inch of your body feels safe and held.
 [PAUSE|1.5]
 [105|NARRATOR_NATIVE_en|0.82] Time slides effortlessly past the curved oak ribs like warm water flowing smoothly around a resting anchor stone. Whether an hour passes or three, the quiet rhythm of the lower deck remains unchanged. Gentle wood, soft wool, and slow sea motion stay faithfully around you. You stay cradled in warm darkness far from the surface noise.
@@ -355,7 +355,7 @@
 [106|NARRATOR_TARGET_es|0.75] Descansas profundamente. La hamaca y el mar mantienen la calma.
 [PAUSE|1.5]
 [106|NARRATOR_NATIVE_en_translate|0.82] You rest deeply. The hammock and the sea keep the calm.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [107|NARRATOR_NATIVE_en|0.82] Far out across the Caribbean, the galleon moves gently onward beneath silent constellations while the lower deck sleeps in amber shadow. Every oak plank, hemp knot, and wool fold holds its calm place in the dark. Nothing stirs to interrupt the deep stillness around your pillow. Only warm darkness and soft water remain beside you.
 [PAUSE|1.5]
 [108|NARRATOR_NATIVE_en|0.82] Held gently above the floor in your warm woven hammock, you let the night sea carry you forward in complete peace. Deep sleep, soft silence, and steady ocean rhythm gather into one quiet stillness around your resting mind. The wooden ship and the dark water breathe gently together through the night. All is calm, warm, and deeply at rest.
@@ -363,7 +363,7 @@
 [108|NARRATOR_TARGET_es|0.75] Todo está en paz. Duermes en el silencio suave de la noche.
 [PAUSE|1.5]
 [108|NARRATOR_NATIVE_en_translate|0.82] Everything is at peace. You sleep in the gentle silence of the night.
-[PAUSE|2.5]
+[PAUSE|2.0]
 ## BLOCK: RECALL_1
 [IMAGE|01] First-person night view of empty canvas hammocks between the beams, no people
 [109|NARRATOR_NATIVE_en|0.80] Your right hand rests on the smooth cedar handrail at the top of the stairs. You take the first slow step downward into the quiet hull. The oak tread holds dry and firm.
