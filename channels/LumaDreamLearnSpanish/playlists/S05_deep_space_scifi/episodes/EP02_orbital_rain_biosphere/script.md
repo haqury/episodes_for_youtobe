@@ -6,11 +6,12 @@
 
 ## BLOCK: ACT_1_THE_HUMID_THRESHOLD
 [000|NARRATOR_NATIVE_en|0.88] Let the tightness behind your eyes soften and melt away as your shoulders drop toward the mattress. Open both hands loosely at your sides and allow your breathing to find an unhurried, steady rhythm. Everything you carried through the daytime hours can stay outside this quiet threshold. Nothing ahead asks you for effort, planning, or attention tonight.
-[PAUSE|3.5]
+[PAUSE|2.0]
 [000|NARRATOR_NATIVE_en_scene|0.88] You stand inside the peaceful orbital greenhouse of a quiet space station while its gentle midnight rain cycle begins. Overhead, curved structural glass shelters tall dark trees, broad damp leaves, and winding stone garden paths. Outside the transparent dome, silent stars and the dark curve of Earth wait across deep night while warm mist gathers softly inside.
-[PAUSE|4.0]
+[PAUSE|2.0]
 [000|NARRATOR_NATIVE_en_lantern|0.88] Most of this journey flows gently in English, guiding your attention through soft rain, warm leaves, and quiet shadows at an unhurried pace. Every so often, a brief Spanish phrase enters calmly into the sound of the garden, followed closely by its simple translation. There is no test to pass and nothing you need to hold onto before sleep.
-[PAUSE|3.5]
+[PAUSE|2.0]
+[IMAGE|01] First-person night view of night rain on leaves inside a glass garden, no people
 [001|NARRATOR_NATIVE_en|0.85] Stepping out of the dry metal ring corridor of the orbital station, you pause on the threshold mat before the inner biosphere airlock. A narrow strip of amber floor lighting marks the smooth curved seam. Brushed titanium meets dark recycled slate cleanly beneath your shoes. Through the tall inner glass panel ahead, misty emerald foliage gleams faintly under low night lamps.
 [PAUSE|1.5]
 [002|NARRATOR_NATIVE_en|0.85] Reaching lightly with your right fingers, you brush the recessed palm sensor plate set flush into the dark frame. No chime sounds inside the silent midnight station. No screen flashes bright text across your eyes. The heavy curved glass leaf glides smoothly sideways into its wall pocket. A narrow gap opens gently toward the damp garden air.
@@ -59,12 +60,13 @@
 [PAUSE|1.5]
 [017|NARRATOR_TARGET_es|0.78] Las hojas son de color verde.
 [PAUSE|1.5]
-[017|NARRATOR_NATIVE_en_translate|0.85] The leaves are green in color.
+[017|NARRATOR_NATIVE_en_translate|0.85] The leaves are green.
 [PAUSE|2.0]
 [018|NARRATOR_NATIVE_en|0.85] Walking calmly onward along the gentle curve of wet slate, you leave the narrow entryway behind. The path opens steadily into the main central grove of the orbital biosphere. Tall trunks rise cleanly from dark mossy mounds toward ceiling ribs misted with gentle spray. Ahead, an unbroken canopy weaves a sheltered roof above the rain-washed stones.
 [PAUSE|1.5]
 
 ## BLOCK: ACT_2_THE_RAIN_CANOPY
+[IMAGE|02] First-person night view of trees under a curved station roof, no people
 [019|NARRATOR_NATIVE_en|0.85] Beneath the tall central trees, the steady artificial rain changes its gentle character completely. What sounded bright on open curved glass turns into a deep, wooden hush under heavy boughs. Droplets strike upper foliage first and break into finer drifting mist. Water drips gently down from tier to tier while your footsteps blend seamlessly into the shower.
 [PAUSE|1.5]
 [020|NARRATOR_NATIVE_en|0.85] Looking upward through tangled silhouettes of broad fig leaves and slender palms, you trace the skyward branches. Sweeping metal ribs of the curved station roof span high above the treetops. Faint mist swirls softly around concealed ceiling sprinklers, blurring the dark titanium arches into shadow. Nothing overhead hints at machinery, only quiet height and sheltering foliage.
@@ -119,6 +121,7 @@
 [PAUSE|1.5]
 
 ## BLOCK: ACT_3_THE_WET_PATH
+[IMAGE|03] First-person night view of water on a path, no people
 [037|NARRATOR_NATIVE_en|0.85] The secondary path narrows gradually to broad individual flagstones set neatly into living ground cover. Thick cushions of lush Irish moss fill every wide space between the gray rocks. Bright emerald greenery rises softly around your soles without ever feeling muddy or uneven. Walking here feels gentler and quieter than the main promenade you left behind.
 [PAUSE|1.5]
 [038|NARRATOR_NATIVE_en|0.85] On both sides of the mossy stones, dense banks of broad tropical plants press close to the walkway. Wide leaves lean inward enough to brush lightly across your sleeves as you pass. Heavy foliage weighed down by midnight rain dips gracefully toward the damp earth and gleams softly. Every surface within reach looks rinsed clean and deeply hydrated.
@@ -131,23 +134,24 @@
 [PAUSE|1.5]
 [040|NARRATOR_NATIVE_en_translate|0.85] The path continues among plants.
 [PAUSE|2.0]
-[041|NARRATOR_NATIVE_en|0.85] Along the outer edge of the narrow stones sit small white ceramic garden markers. Creeping thyme and wet clover leaves half hide them beneath a soft green mat. When your shoes brush lightly across the tiny herb sprigs, a clean soothing burst of thyme and basil rises. That fresh garden scent lingers pleasantly around you for steps.
+[041|NARRATOR_NATIVE_en|0.85] Along the outer edge of the narrow stepping stones sit small white ceramic garden markers. Creeping thyme and wet clover leaves half hide them beneath a soft green mat. When your shoes brush lightly across the tiny herb sprigs, a clean soothing burst of thyme and basil rises. That fresh garden scent lingers pleasantly around your ankles for several quiet steps.
 [PAUSE|1.5]
 [042|NARRATOR_NATIVE_en|0.85] Ahead, a shallow rainwater puddle spreads smoothly across a slightly recessed flagstone. Its dark glassy face catches the soft warm glow of a lamp tucked inside nearby ferns. Tiny falling droplets make delicate concentric rings that break and reform in effortless rhythm. Stepping neatly onto the dry stone rim beside it leaves the quiet reflection undisturbed.
 [PAUSE|1.5]
 [043|NARRATOR_NATIVE_en|0.85] Just beyond the ferns rises a tiered mossy rock terrace damp with fine hydroponic mist. Thick curtains of trailing pothos and delicate maidenhair ferns drape gracefully down the stone face. Tiny clear beads gather at the tips of every frond and tremble for a quiet second. One by one, they drop softly onto the wet slate below.
 [PAUSE|1.5]
-[044|NARRATOR_NATIVE_en|0.85] Stopping at the base of the damp rock terrace, you lower your eyes toward the ground. Dark slate flagstones glow softly with scattered water beads and tiny golden lamp reflections. Clear pools along the recessed seams catch every stray glint of warm amber from the borders. The wet path beneath your boots looks serene, polished, and quietly luminous.
+[044|NARRATOR_NATIVE_en|0.85] Stopping at the base of the damp rock terrace, you lower your eyes toward the ground. Dark slate flagstones glow softly with scattered water beads and tiny golden lamp reflections. Clear pools along the recessed seams catch every stray glint of warm amber from the borders. You stand unhurried on the damp slate, taking in the quiet stillness around your boots.
 [PAUSE|1.5]
 [044|NARRATOR_TARGET_es|0.78] Las gotas brillan en el suelo.
 [PAUSE|1.5]
 [044|NARRATOR_NATIVE_en_translate|0.85] The drops shine on the ground.
 [PAUSE|2.0]
+[IMAGE|04] First-person night view of green plants close to the lens, no people
 [045|NARRATOR_NATIVE_en|0.85] Reaching toward a low stone shelf beside the maidenhair ferns, you test the gentle mist. You hold one open palm face-up just outside the shelter of a broad canopy branch. Within moments, three or four warm, featherlight raindrops settle gently against the center of your palm. Holding still lets you feel each tiny cool touch separately on your skin.
 [PAUSE|1.5]
 [046|NARRATOR_NATIVE_en|0.85] Drying your damp fingers lightly along your soft cotton sleeve, you resume walking down the path. The peaceful western bend curves slowly onward beneath deeper shadows. Ahead, the surrounding trees arch closer together again to form a sheltered green tunnel. Warm amber bulbs illuminate it from underneath while rain taps softly on high leaves above.
 [PAUSE|1.5]
-[047|NARRATOR_NATIVE_en|0.85] Inside the dense emerald tunnel, the humid air grows noticeably still, rich, and pleasantly warm. Broad banana-like foliage arches smoothly far above your head from wall to wall. Those wide leaves catch falling mist and guide water neatly down smooth stalks into dark soil. Layers of soft green growth slow every falling drop between dome and floor.
+[047|NARRATOR_NATIVE_en|0.85] Inside the dense emerald tunnel, the humid air grows noticeably still, rich, and pleasantly warm. Broad banana-like foliage arches smoothly far above your head from wall to wall. Those wide leaves catch drifting mist and guide water neatly down smooth stalks into dark soil. Layers of thick green growth slow every single drop between dome and floor.
 [PAUSE|1.5]
 [048|NARRATOR_NATIVE_en|0.85] Passing a massive variegated monstera rising beside a curved support post, you pause briefly. One broad leaf extends horizontally beside your elbow like a sculpted green bowl. Its waxy surface holds a small, shimmering pool of clear rainwater cleanly without spilling a bead. The quiet balance of that single leaf mirrors the calm settling inside your chest.
 [PAUSE|1.5]
@@ -163,7 +167,7 @@
 [PAUSE|1.5]
 [052|NARRATOR_NATIVE_en|0.85] Standing near the center of the mist-veiled clearing, you sense the quiet life of the biosphere. Everything around you works together cleanly in effortless nighttime balance. Green leaves absorb trace gases, roots drink slow filtered rain, and fresh oxygen fills the dome. You belong naturally inside that gentle silent exchange just by breathing slowly here.
 [PAUSE|1.5]
-[053|NARRATOR_NATIVE_en|0.85] Letting your shoulders drop another fraction lower, you exhale slowly and softly into the damp night air. Your warm breath blends seamlessly into the pale mist drifting slowly across wet gravel stones. Every branch, moss tuft, and wet leaf around the quiet clearing rests in midnight harmony. The entire suspended conservatory settles peacefully toward deep rest.
+[053|NARRATOR_NATIVE_en|0.85] Letting your shoulders drop another fraction lower, you exhale slowly and softly into the damp night air. Your warm breath blends seamlessly into the pale mist drifting slowly across wet gravel stones. Every branch, moss tuft, and wet leaf around the quiet clearing rests in midnight harmony. Only the gentle murmur of falling water moves through the still night air.
 [PAUSE|1.5]
 [053|NARRATOR_TARGET_es|0.78] Todo el jardín respira despacio.
 [PAUSE|1.5]
@@ -173,6 +177,7 @@
 [PAUSE|1.5]
 
 ## BLOCK: ACT_4_THE_WARM_LAMP_AND_MIST
+[IMAGE|05] First-person night view of a warm lamp among the leaves, no people
 [055|NARRATOR_NATIVE_en|0.82] Stepping clear of the dense camellia border, you arrive in a quiet sheltered nook. Wide spreading limbs of a mature ficus tree arch overhead like a dark roof. Suspended cleanly from one thick horizontal branch hangs a warm frosted glass lantern inside dark matte brass. Its mild amber glow spills gently down through wet leaves, turning every droplet golden.
 [PAUSE|1.5]
 [056|NARRATOR_NATIVE_en|0.82] Standing calmly beneath the wide dry umbrella of the ancient ficus crown, you feel protected from the rain. Heavy droplets still drum lightly on the uppermost branches high overhead in the mist. Down here, only stray mist reaches the warm cedar wooden bench tucked beside the trunk. Soft golden light paints gentle shadows across moss-covered roots nearby.
@@ -182,7 +187,8 @@
 [057|NARRATOR_TARGET_es|0.75] Una lámpara tibia brilla allí. Su luz toca las hojas.
 [PAUSE|1.5]
 [057|NARRATOR_NATIVE_en_translate|0.82] A warm lamp shines there. Its light touches the leaves.
-[PAUSE|2.5]
+[PAUSE|2.0]
+[IMAGE|06] First-person night view of mist above wet soil, no people
 [058|NARRATOR_NATIVE_en|0.82] Around the base of the wide ficus trunk lie raised beds filled with rich dark compost. Rough slate curbs border the fine wet soil cleanly along the walkway edge. Because gentle geothermal coils warm the root zone slightly from beneath, delicate ribbons of pale vapor rise peacefully. Soft mist curls slowly around low ferns like morning fog on a hillside.
 [PAUSE|1.5]
 [059|NARRATOR_NATIVE_en|0.82] Stepping close to the slate curb, you bend comfortably forward to watch the pale mist. Thin vapor lifts silently off the wet dark earth right before your eyes. A warm loamy root scent, sweet and faintly cedar-spiced, rises gently to meet your face. Watching soft mist form out of damp soil feels ancient, familiar, and endlessly calming.
@@ -194,7 +200,7 @@
 [061|NARRATOR_TARGET_es|0.75] La tierra negra está húmeda. Sube una niebla ligera.
 [PAUSE|1.5]
 [061|NARRATOR_NATIVE_en_translate|0.82] The black earth is damp. A light mist rises.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [062|NARRATOR_NATIVE_en|0.82] Standing upright again at an unhurried pace, you look out past the lantern beam. Warm soil fog blends completely with the gentle rain mist falling past outer ficus branches. From knee level down, the dark stone floor rests inside a soft silver-gold haze drifting along the curbs. Every rough rock corner softens gently beneath that calm nocturnal veil.
 [PAUSE|1.5]
 [063|NARRATOR_NATIVE_en|0.82] Taking a slow turn toward the wooden bench beside the lantern tree, you pause to brush your sleeve. Cool rainwater mist slips lightly off the soft fabric without leaving damp spots. A clean cedar awning built neatly into the retaining wall keeps the broad bench planks completely dry. Thick cushions covered in muted sage-gray linen invite you to sit and rest.
@@ -206,7 +212,7 @@
 [065|NARRATOR_TARGET_es|0.75] El aire huele a lluvia limpia. También huele a musgo verde.
 [PAUSE|1.5]
 [065|NARRATOR_NATIVE_en_translate|0.82] The air smells like clean rain. It also smells like green moss.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [066|NARRATOR_NATIVE_en|0.82] From your cozy dry perch under the hanging lantern, you look back toward the upper grove. Distant misting lines high along the curved glass canopy drop their steady, unhurried rain. Fine water droplets glow faintly amber as they cross the edge of the lantern's warm circle. Moments later, they vanish quietly into the damp undergrowth below without any clocks counting minutes.
 [PAUSE|1.5]
 [067|NARRATOR_NATIVE_en|0.82] Raising your eyes slightly past the swaying ficus tips, you follow the grand conservatory arch. Slim titanium ribs sweep gracefully across the darkened glass dome far overhead. They hold back empty vacuum while cradling this quiet living oasis comfortably inside. Along the smooth curve of the upper panes, thin raindrops gather slowly and slide down out of sight.
@@ -216,7 +222,7 @@
 [068|NARRATOR_TARGET_es|0.75] El techo alto curva arriba. Las gotas caen sin prisa.
 [PAUSE|1.5]
 [068|NARRATOR_NATIVE_en_translate|0.82] The high roof curves above. The drops fall without hurry.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [069|NARRATOR_NATIVE_en|0.82] Letting your gaze drop lazily back down toward eye level, you notice the wide ficus trunk. A slender rainwater rivulet winds quietly down the grooved gray bark right beside the bench. The clear bead hesitates at a mossy knot and collects a tiny companion drop. Together they glide smoothly onward into the dark root bed below at the pace of sleep.
 [PAUSE|1.5]
 [070|NARRATOR_NATIVE_en|0.82] Around the far side of the wide trunk, pale mist lingers softly among dark ferns. Overhead, the artificial rain eases gradually into an even softer, whisper-light drizzle. Only occasional heavy drops fall from the outermost leaves onto wet mulch with gentle wooden plops. Your neck and jaw relax completely against the smooth cedar backrest behind your shoulders.
@@ -226,21 +232,22 @@
 [071|NARRATOR_TARGET_es|0.75] Una gota baja por el tronco. El árbol queda quieto.
 [PAUSE|1.5]
 [071|NARRATOR_NATIVE_en_translate|0.82] A drop goes down the trunk. The tree stays still.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [072|NARRATOR_NATIVE_en|0.82] Pushing gently off the cozy dry bench after several peaceful minutes, you stand up unhurriedly. You turn toward the outer perimeter gallery just past the misty green ferns. Beyond the last row of damp palms waits the curved panoramic glass wall of the orbital station. It opens wide onto deep space and the silent blue planet turning slowly beneath you.
 [PAUSE|1.5]
 
 ## BLOCK: ACT_5_THE_OUTER_GLASS
+[IMAGE|07] First-person night view of Earth-dark space beyond the outer glass, no people
 [073|NARRATOR_NATIVE_en|0.82] Stepping out from under the ficus branches, you follow a narrow timber boardwalk toward the void. Lush green planters step down neatly along the quiet outer edge of the biosphere. They meet a low brass handrail running parallel to the towering exterior viewport. Soft mist clings lightly along the bottom glass seal while rain patters steadily behind your back.
 [PAUSE|1.5]
 [074|NARRATOR_NATIVE_en|0.82] Resting both forearms comfortably along the cool smooth rail, you look through thick double-layered composite glass. Behind your relaxed shoulders, warm humid foliage breathes quietly through the soft midnight shower. Right ahead of your gaze stretches boundless velvet darkness studded with crisp motionless silver stars. Standing between living forest and infinite sky feels remarkably peaceful and whole.
 [PAUSE|1.5]
 [075|NARRATOR_NATIVE_en|0.82] From this quiet observation edge, you sense how gently the entire orbital station drifts forward. It glides in effortless circular motion high above the darkened atmosphere below. Zero engine rumble touches the wooden floorboards beneath your boots, and zero vibration trembles through the tall panes. Outside the warm biosphere walls, timeless night stretches cleanly in every direction.
 [PAUSE|1.5]
-[075|NARRATOR_TARGET_es|0.75] La estación flota en la noche. El espacio espera fuera.
+[075|NARRATOR_TARGET_es|0.75] La estación flota en la noche. El espacio espera afuera.
 [PAUSE|1.5]
 [075|NARRATOR_NATIVE_en_translate|0.82] The station floats in the night. Space waits outside.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [076|NARRATOR_NATIVE_en|0.82] Looking downward past the lower rim of the curved glass, your eyes meet a grand shadow. The immense dark curve of Earth sleeps silently miles below the station keel. Across its nighttime hemisphere, faint silver moonlight dusts high ocean cloud banks with pale pearl and indigo. Distant coastal city clusters shine no brighter than tiny warm embers in dark ash.
 [PAUSE|1.5]
 [077|NARRATOR_NATIVE_en|0.82] Tracing the gentle luminous arc of the horizon far off to the left, you pause quietly. A hairline ribbon of pale blue air glows cleanly against pitch-black space. That fragile sapphire halo curves seamlessly around the dark globe without flickering or breaking. Watching a whole planet rest quietly in midnight shadow loosens every lingering knot in your shoulders.
@@ -252,19 +259,19 @@
 [079|NARRATOR_TARGET_es|0.75] La Tierra oscura gira lejos. Su luz azul es suave.
 [PAUSE|1.5]
 [079|NARRATOR_NATIVE_en_translate|0.82] The dark Earth turns far away. Its blue light is soft.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [080|NARRATOR_NATIVE_en|0.82] Along the inner face of the huge curved viewport, fine mist settles silently from the shower. Tiny translucent pearls cling lightly against the warm reinforced glass right before your eyes. Through those soft wet droplets, distant pinpoints of starlight blur into gentle halos of silver and blue. Even the sharp cold beauty of deep space softens into sleepy warmth inside.
 [PAUSE|1.5]
-[081|NARRATOR_NATIVE_en|0.82] Stepping slightly sideways along the dry cedar boardwalk, you pass a broad wooden garden planter. Sweet-scented white night-blooming jasmine clings gracefully beside the low smooth brass rail. Delicate star-shaped petals glisten wetly against dark green leaves, releasing a soft whisper of honeyed fragrance in the rain. That floral sweetness inside against empty vacuum outside feels quietly miraculous.
+[081|NARRATOR_NATIVE_en|0.82] Stepping slightly sideways along the dry cedar boardwalk, you pass a broad wooden garden planter. Sweet-scented white night-blooming jasmine clings gracefully beside the low smooth brass rail. Delicate star-shaped petals glisten wetly along dark green stems, releasing a soft whisper of honeyed fragrance in the rain. That gentle floral scent inside the dome contrasts calmly with empty night sky beyond the glass.
 [PAUSE|1.5]
 [082|NARRATOR_NATIVE_en|0.82] Touching the inner glass surface gently with two fingers just beside the jasmine leaves, you test it. The reinforced composite pane feels comfortably mild and dry against your bare skin. Not a hint of orbital frost creeps through the insulated barrier separating living plants from cold space. Warmth, moisture, and gentle breath stay safely tucked inside this green crescent.
 [PAUSE|1.5]
 [083|NARRATOR_NATIVE_en|0.82] Looking back over your shoulder for a quiet moment, you take in the dim rain-washed conservatory. It feels remarkable how quietly this sheltered garden sanctuary thrives high above the sleeping planet. Deep roots, warm air, and soft falling water sustain every single leaf in solitude. Everything harsh stays cleanly outside the strong curved window behind your arm.
 [PAUSE|1.5]
-[083|NARRATOR_TARGET_es|0.75] El jardín tibio guarda la vida. Nada entra desde fuera.
+[083|NARRATOR_TARGET_es|0.75] El jardín tibio guarda la vida. Nada entra desde afuera.
 [PAUSE|1.5]
 [083|NARRATOR_NATIVE_en_translate|0.82] The warm garden keeps life. Nothing enters from outside.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [084|NARRATOR_NATIVE_en|0.82] Turning your eyes gently upward toward higher panes of the curved dome, you see clear night. Thousands of crisp stars hang motionless above the thin blue horizon line outside. Faint starlight filters down through wet palm fronds and mixes with warm amber garden path lamps. Both cosmic darkness and earthly rain share this quiet room in easy harmony.
 [PAUSE|1.5]
 [085|NARRATOR_NATIVE_en|0.82] Somewhere behind you near the middle of the misty grove, a small water splash echoes softly. One full leaf has finally tipped its clear rainwater basin onto the stones below. Immediately afterward, the steady soft patter resumes its even lullaby across hundreds of damp green blades. Inside the enclosed dome, gentle rain and quiet starlight rest side by side.
@@ -274,17 +281,17 @@
 [086|NARRATOR_TARGET_es|0.75] Las estrellas brillan en silencio. La lluvia suena dentro.
 [PAUSE|1.5]
 [086|NARRATOR_NATIVE_en_translate|0.82] The stars shine in silence. The rain sounds inside.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [087|NARRATOR_NATIVE_en|0.82] Following the quiet cedar boardwalk a few unhurried paces farther, you reach a curve. Nestled against the outer window waits a sheltered glass-and-timber alcove facing the dark planet. A broad pergola roof woven from oiled cedar slats extends cleanly from the canopy to block falling droplets. Inside sits a deep reclined lounge chair waiting silently for night rest.
 [PAUSE|1.5]
 [088|NARRATOR_NATIVE_en|0.82] Stepping beneath the dry cedar pergola, you hear the midnight shower change softly overhead. Raindrops tap against wooden slats right above your head like gentle rain on an attic roof. Thick woven cushions in warm moss green rest along the wide reclined seat frame. A folded wool throw drapes cleanly over the arm, inviting you to stay until morning.
 [PAUSE|1.5]
-[089|NARRATOR_NATIVE_en|0.82] Reaching out calmly with your right hand, you pause beside the lounge alcove entrance. Your palm glides slowly down the smooth oiled cedar post supporting the pergola roof. Its dry, warm grain feels remarkably comforting after touching damp leaves and cool misted glass. Familiar wooden warmth greets your tired fingers right before you settle down for sleep.
+[089|NARRATOR_NATIVE_en|0.82] Reaching out calmly with your right hand, you pause beside the quiet lounge alcove entrance. Your palm glides slowly down the smooth oiled cedar post supporting the pergola roof. Its dry, warm grain feels remarkably comforting after touching damp leaves and cool misted glass. Familiar wooden warmth greets your tired fingers right before you settle down for sleep.
 [PAUSE|1.5]
 [089|NARRATOR_TARGET_es|0.75] Tu mano toca la madera seca. El calor se siente bien.
 [PAUSE|1.5]
 [089|NARRATOR_NATIVE_en_translate|0.82] Your hand touches the dry wood. The warmth feels good.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [090|NARRATOR_NATIVE_en|0.82] Beside the wide wooden lounge frame sits a low slate side table in soft shadow. It holds a small covered stoneware carafe and a folded cotton pillow scented with dried lavender. Just past the dry edge of the pergola platform, damp ferns lean softly into warm lamp light. Pale mist drifts lazily over wet stones as you step beside the welcoming seat.
 [PAUSE|1.5]
 
@@ -293,12 +300,12 @@
 [PAUSE|1.5]
 [092|NARRATOR_NATIVE_en|0.82] Letting your spine flatten comfortably back against the supportive angled cushion, you settle deeper. You tuck the soft lavender-scented pillow neatly beneath the curve of your neck. No hard wooden edge presses anywhere against your shoulders, elbows, or tired calves. The deep seat cradles your whole body evenly, taking away physical weight from your legs.
 [PAUSE|1.5]
-[093|NARRATOR_NATIVE_en|0.82] Shifting slightly once until your hips rest perfectly centered inside the wide frame, you pause. A long, effortless sigh leaves your chest into the warm garden air around you. Deep yielding cushions support your back from shoulder blades down to ankles without stiffness or tension. Everything about this quiet perch feels built solely for deep nocturnal rest.
+[093|NARRATOR_NATIVE_en|0.82] Shifting slightly once until your hips rest perfectly centered inside the wide frame, you pause. A long, effortless sigh leaves your chest into the warm garden air around you. Yielding wool cushions support your back from shoulder blades down to ankles without stiffness or tension. This quiet timber perch seems shaped entirely for unhurried midnight ease.
 [PAUSE|1.5]
 [093|NARRATOR_TARGET_es|0.75] La silla es blanda y profunda. El cuerpo descansa aquí.
 [PAUSE|1.5]
 [093|NARRATOR_NATIVE_en_translate|0.82] The chair is soft and deep. The body rests here.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [094|NARRATOR_NATIVE_en|0.82] Reaching calmly across to the armrest with one relaxed hand, you lift the folded throw. You shake open the slate-blue wool blend blanket and draw it smoothly across your waist. Light, breathable fibers settle evenly down over your shins and tuck neatly around your feet. Despite its featherlight touch, cozy warmth gathers almost immediately underneath the soft woven cloth.
 [PAUSE|1.5]
 [095|NARRATOR_NATIVE_en|0.82] Folding both open palms loosely over your stomach above the blanket, you notice your breathing. Your chest rises and falls gently in an unhurried midnight rhythm beneath your hands. Warm humid greenhouse air carries subtle hints of damp jasmine, wet stone, and sweet cedar past your nose. Nothing sharp or restless remains anywhere inside the sheltered wooden alcove.
@@ -308,27 +315,27 @@
 [096|NARRATOR_TARGET_es|0.75] Una manta ligera cubre tus piernas. El aire es dulce.
 [PAUSE|1.5]
 [096|NARRATOR_NATIVE_en_translate|0.82] A light blanket covers your legs. The air is sweet.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [097|NARRATOR_NATIVE_en|0.82] Out just beyond the dry timber rim of your pergola shelter, the steady shower continues. Midnight rain holds a gentle, quiet conversation with every glossy leaf in the garden. Thousands of soft droplets patter across broad philodendrons, slide down bamboo stalks, and trickle through dark pebbles. All those small water sounds weave together into one smooth, unbroken lullaby.
 [PAUSE|1.5]
 [098|NARRATOR_NATIVE_en|0.82] Listening passively without trying to locate any single falling drop, you let your thoughts soften. Busy daytime ideas melt easily inside that broad, even curtain of steady falling rain noise. Like soft winter snow or distant ocean surf, gentle rainfall fills every silent corner kindly. Your jaw unclenches completely, leaving your lips softly parted and relaxed.
 [PAUSE|1.5]
-[099|NARRATOR_NATIVE_en|0.82] Watching pale silver water droplets trace gentle paths past the dry pergola rail, you stay still. Glistening foliage catches tiny stray glints of light just inches outside your shelter. Rainwater washes cleanly along wide leaves and glides smoothly down dark mossy channels toward deep roots. That patient natural cycle carries on smoothly without asking anything of you.
+[099|NARRATOR_NATIVE_en|0.82] Watching pale silver water droplets trace gentle paths past the dry pergola rail, you stay still. Glistening foliage catches tiny stray glints of light just inches outside your shelter. Rainwater washes cleanly along wide leaves and glides evenly down dark mossy channels toward deep roots. Cool mist beads softly along the cedar rail beside your fingers in the dim light.
 [PAUSE|1.5]
 [099|NARRATOR_TARGET_es|0.75] La lluvia cae sobre las hojas. El agua corre despacio.
 [PAUSE|1.5]
 [099|NARRATOR_NATIVE_en_translate|0.82] The rain falls on the leaves. The water runs slowly.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [100|NARRATOR_NATIVE_en|0.82] Back beneath the wide ficus tree along the winding stone path, the lighting begins shifting. The orbital station's automated night clock nudges every biosphere lamp smoothly down toward deep sleep levels. Over thirty unhurried seconds, the frosted brass lantern fades to a tiny warm ember glow. Soft amber pools along wet flagstones soften into gentle dusk across the moss.
 [PAUSE|1.5]
 [101|NARRATOR_NATIVE_en|0.82] As the warm garden fixtures dim quietly down to midnight hush, new light takes over. Pale silver starlight and faint blue reflection from the sleeping planet fill the glass dome effortlessly. Broad leaves and fern silhouettes soften into layered charcoal and deep indigo shadows against the starry window. Only gentle watery reflections shimmer dimly along wet pebbles near the path.
 [PAUSE|1.5]
-[102|NARRATOR_NATIVE_en|0.82] Watching the distant brass lantern ember settle to its lowest soft glow, you feel deeply peaceful. Heavy eyelids begin sinking pleasantly halfway down across your calm, softened gaze. Soft blue shadow stretches quietly across wet moss beds, stone curbs, and tall dark trunks filling the conservatory. Every bright corner yields naturally to dark, soothing nighttime stillness.
+[102|NARRATOR_NATIVE_en|0.82] Watching the distant brass lantern ember settle to its lowest soft glow, you feel deeply peaceful. Heavy eyelids begin sinking pleasantly halfway down across your calm, softened gaze. Soft blue shadow stretches quietly across wet moss beds, stone curbs, and tall dark trunks filling the conservatory. Cool twilight tones replace the warm amber glow along the winding garden path.
 [PAUSE|1.5]
 [102|NARRATOR_TARGET_es|0.75] La lámpara baja su luz tibia. La sombra llena el jardín.
 [PAUSE|1.5]
 [102|NARRATOR_NATIVE_en_translate|0.82] The lamp lowers its warm light. The shadow fills the garden.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [103|NARRATOR_NATIVE_en|0.82] Letting your visual focus soften across the darkened canopy, you stop watching individual points. Neither pale water droplets nor distant stars ask your eyes to stay sharp any longer. Every limb from your toes up to your calves, knees, and shoulders feels wonderfully heavy. Soft wool warmth and damp evening freshness keep perfect balance around your resting body.
 [PAUSE|1.5]
 [104|NARRATOR_NATIVE_en|0.82] Through your gently lowered eyelashes, wet leaves blur smoothly into soft velvet darkness. Quiet silver starlight laces the edges of the curved window right beside your reclined chair. Beneath the steady murmur of warm rain on leaves, the station stays silent through the night cycle. Nobody walks the walkways, and no console signals anywhere inside the sleeping dome.
@@ -338,20 +345,21 @@
 [105|NARRATOR_TARGET_es|0.75] Tu respiración sigue el agua. Los ojos pesan un poco.
 [PAUSE|1.5]
 [105|NARRATOR_NATIVE_en_translate|0.82] Your breathing follows the water. Your eyes feel a little heavy.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [106|NARRATOR_NATIVE_en|0.82] Allowing your eyelids to close softly all the way down, you drift inward calmly. You remain wrapped inside the soothing acoustic cocoon of warm rain tapping patiently on foliage. Mild scents of wet moss, green leaves, and dry cedar linger gently around your resting face. Nothing inside the quiet biosphere or the vast cosmos requires another thought tonight.
 [PAUSE|1.5]
 [107|NARRATOR_NATIVE_en|0.82] Sinking even deeper into the soft lavender-scented pillow and moss-green cushions, you let go completely. The gentle rain overhead softens gradually from steady patter into a delicate, misty evening whisper. Cozy warmth gathers peacefully around your ankles, wrists, and shoulders beneath the soft wool throw. Every lingering memory of daytime noise dissolves smoothly into falling drops.
 [PAUSE|1.5]
-[108|NARRATOR_NATIVE_en|0.82] Resting completely still inside the sheltered wooden alcove, you settle into total quiet tonight. Distant stars turn silently past the curved dome while warm rain cradles the sleeping trees outside. Wet leaves, soft mist, and quiet darkness keep steady watch around your deep chair until morning. Everything inside this suspended garden rests in gentle, unbroken serenity.
+[108|NARRATOR_NATIVE_en|0.82] Resting completely still inside the sheltered wooden alcove, you settle into total quiet tonight. Distant stars turn silently past the curved dome while warm rain cradles the sleeping trees outside. Wet leaves, soft mist, and quiet darkness keep steady watch around your deep chair until morning. Good night, and let the steady hush of warm rain carry you effortlessly until morning.
 [PAUSE|1.5]
 [108|NARRATOR_TARGET_es|0.75] Hay paz bajo los árboles. La noche guarda el jardín.
 [PAUSE|1.5]
 [108|NARRATOR_NATIVE_en_translate|0.82] There is peace under the trees. The night keeps the garden.
-[PAUSE|2.5]
+[PAUSE|2.0]
 
 
 ## BLOCK: RECALL_1
+[IMAGE|01] First-person night view of night rain on leaves inside a glass garden, no people
 [109|NARRATOR_NATIVE_en|0.80] You pause on the threshold mat before the glass door of the garden. Warm yellow floor light marks metal and slate. Misty green leaves glow inside.
 [PAUSE|2.0]
 [109|NARRATOR_TARGET_es|0.75] Paras en el umbral ante la puerta de cristal del jardín. Una luz amarilla cálida marca el metal en el suelo. También marca la piedra. Hojas verdes con niebla brillan dentro.
@@ -360,9 +368,9 @@
 [PAUSE|4.0]
 [110|NARRATOR_NATIVE_en|0.80] Your right fingers touch the smooth dark sensor beside the frame. No chime breaks the midnight silence. The curved glass door slides quietly into the wall.
 [PAUSE|2.0]
-[110|NARRATOR_TARGET_es|0.75] Tus dedos derechos tocan el punto liso y oscuro junto al marco. Ninguna señal rompe el silencio de medianoche. La puerta curva de cristal entra despacio. Se abre en la pared.
+[110|NARRATOR_TARGET_es|0.75] Tus dedos derechos tocan el punto liso y oscuro junto al marco. Ninguna señal rompe el silencio de medianoche. La puerta curva de cristal se mueve despacio. Entra en la pared.
 [PAUSE|2.0]
-[110|NARRATOR_TARGET_es_repeat|0.70] Tus dedos derechos tocan el punto liso y oscuro junto al marco. Ninguna señal rompe el silencio de medianoche. La puerta curva de cristal entra despacio. Se abre en la pared.
+[110|NARRATOR_TARGET_es_repeat|0.70] Tus dedos derechos tocan el punto liso y oscuro junto al marco. Ninguna señal rompe el silencio de medianoche. La puerta curva de cristal se mueve despacio. Entra en la pared.
 [PAUSE|4.0]
 [111|NARRATOR_NATIVE_en|0.80] Before you step inside, a warm humid breeze drifts out toward your face. It feels much softer than dry metal halls. You smell wet bark and green leaves.
 [PAUSE|2.0]
@@ -378,9 +386,9 @@
 [PAUSE|4.0]
 [113|NARRATOR_NATIVE_en|0.80] Behind your shoulders, the tall glass door closes quietly against the dark frame. Outer station noise fades completely behind the clear wall. Soft rain on leaves rises ahead.
 [PAUSE|2.0]
-[113|NARRATOR_TARGET_es|0.75] Detrás de tus hombros cierra en silencio la puerta alta de cristal. Queda firme en el marco oscuro. El ruido exterior se apaga tras la pared. Delante suena lluvia suave.
+[113|NARRATOR_TARGET_es|0.75] Detrás de tus hombros cierra en silencio la puerta alta de cristal. Se apaga el sonido exterior tras la pared. Delante sube la lluvia suave. Cae sobre hojas anchas.
 [PAUSE|2.0]
-[113|NARRATOR_TARGET_es_repeat|0.70] Detrás de tus hombros cierra en silencio la puerta alta de cristal. Queda firme en el marco oscuro. El ruido exterior se apaga tras la pared. Delante suena lluvia suave.
+[113|NARRATOR_TARGET_es_repeat|0.70] Detrás de tus hombros cierra en silencio la puerta alta de cristal. Se apaga el sonido exterior tras la pared. Delante sube la lluvia suave. Cae sobre hojas anchas.
 [PAUSE|4.0]
 [114|NARRATOR_NATIVE_en|0.80] Standing still on the dark stone floor, your eyes adjust slowly to dim light. Small ground lamps glow softly beside the path. High branches rest in green shadow.
 [PAUSE|2.0]
@@ -438,17 +446,17 @@
 [PAUSE|4.0]
 [123|NARRATOR_NATIVE_en|0.80] Along the left edge, wide leaves catch clear pools of rainwater before tipping gracefully downward. Silver water pours onto wet pebbles underneath. That quiet movement repeats across the beds.
 [PAUSE|2.0]
-[123|NARRATOR_TARGET_es|0.75] En el borde izquierdo, hojas anchas juntan agua clara de lluvia. Bajan despacio hacia abajo. Agua de plata cae sobre piedras pequeñas debajo. Ese movimiento tranquilo sigue por la zona.
+[123|NARRATOR_TARGET_es|0.75] En el borde izquierdo, hojas anchas juntan agua clara de lluvia. Cada hoja baja despacio con el peso. Agua de plata cae sobre piedras pequeñas debajo. Ese movimiento tranquilo sigue por el borde.
 [PAUSE|2.0]
-[123|NARRATOR_TARGET_es_repeat|0.70] En el borde izquierdo, hojas anchas juntan agua clara de lluvia. Bajan despacio hacia abajo. Agua de plata cae sobre piedras pequeñas debajo. Ese movimiento tranquilo sigue por la zona.
+[123|NARRATOR_TARGET_es_repeat|0.70] En el borde izquierdo, hojas anchas juntan agua clara de lluvia. Cada hoja baja despacio con el peso. Agua de plata cae sobre piedras pequeñas debajo. Ese movimiento tranquilo sigue por el borde.
 [PAUSE|4.0]
 [124|NARRATOR_NATIVE_en|0.80] Warm amber path lamps color the wet plants beside your knees in deep green tones. Every shade looks mild, muted, and restful to tired eyes. Wet gravel gleams softly.
 [PAUSE|2.0]
-[124|NARRATOR_TARGET_es|0.75] Lámparas cálidas de camino pintan de verde oscuro las plantas mojadas. Están junto a tus rodillas. Cada tono se ve suave para tus ojos. La grava mojada brilla despacio.
+[124|NARRATOR_TARGET_es|0.75] Lámparas cálidas de camino pintan de verde oscuro las plantas mojadas. Están junto a tus rodillas. Cada tono se ve suave para tus ojos. La grava mojada brilla suave.
 [PAUSE|2.0]
-[124|NARRATOR_TARGET_es_repeat|0.70] Lámparas cálidas de camino pintan de verde oscuro las plantas mojadas. Están junto a tus rodillas. Cada tono se ve suave para tus ojos. La grava mojada brilla despacio.
+[124|NARRATOR_TARGET_es_repeat|0.70] Lámparas cálidas de camino pintan de verde oscuro las plantas mojadas. Están junto a tus rodillas. Cada tono se ve suave para tus ojos. La grava mojada brilla suave.
 [PAUSE|4.0]
-[125|NARRATOR_NATIVE_en|0.80] Leaning toward wet ferns and small trees, you notice how rich the wet plants look in gold light. Clear water rims soften every edge. The leaves have a green color.
+[125|NARRATOR_NATIVE_en|0.80] Leaning toward wet ferns and small trees, you notice how rich the wet plants look in gold light. Clear water rims soften every edge. The leaves are green.
 [PAUSE|2.0]
 [125|NARRATOR_TARGET_es|0.75] Te inclinas hacia helechos mojados y árboles pequeños. Ves qué vivas lucen las plantas bajo la luz dorada. Bordes claros de agua suavizan cada forma. Las hojas son de color verde.
 [PAUSE|2.0]
@@ -460,6 +468,7 @@
 [PAUSE|2.0]
 [126|NARRATOR_TARGET_es_repeat|0.70] Caminas con calma por el camino mojado. Entras al centro del jardín. Troncos altos suben desde tierra con musgo hacia el techo curvo. Ramas con hojas cubren todo arriba.
 [PAUSE|4.0]
+[IMAGE|02] First-person night view of trees under a curved station roof, no people
 [127|NARRATOR_NATIVE_en|0.80] Beneath tall central trees, the steady rain sounds deeper across wood and broad foliage. Drops strike high branches first and drift gently downward. Your quiet steps blend into water.
 [PAUSE|2.0]
 [127|NARRATOR_TARGET_es|0.75] Estás bajo los árboles altos del centro. La lluvia suena más profunda sobre madera y hojas. Las gotas tocan ramas altas primero y bajan despacio. Tus pasos entran en el agua.
@@ -468,9 +477,9 @@
 [PAUSE|4.0]
 [128|NARRATOR_NATIVE_en|0.80] Looking up through wide fig leaves and palms, you see curved arches across the high roof. Soft mist hides dark metal lines in shadow. Sheltering branches rise above the path.
 [PAUSE|2.0]
-[128|NARRATOR_TARGET_es|0.75] Miras arriba entre hojas anchas y palmas. Ves arcos curvos por el techo alto. Una niebla suave tapa líneas oscuras de metal en sombra. Ramas amigas cubren el camino.
+[128|NARRATOR_TARGET_es|0.75] Miras arriba entre hojas anchas y palmas. Ves arcos curvos por el techo alto. Una niebla suave tapa líneas oscuras de metal en sombra. Ramas altas cubren el camino.
 [PAUSE|2.0]
-[128|NARRATOR_TARGET_es_repeat|0.70] Miras arriba entre hojas anchas y palmas. Ves arcos curvos por el techo alto. Una niebla suave tapa líneas oscuras de metal en sombra. Ramas amigas cubren el camino.
+[128|NARRATOR_TARGET_es_repeat|0.70] Miras arriba entre hojas anchas y palmas. Ves arcos curvos por el techo alto. Una niebla suave tapa líneas oscuras de metal en sombra. Ramas altas cubren el camino.
 [PAUSE|4.0]
 [129|NARRATOR_NATIVE_en|0.80] Beside the path stands an old low olive tree with a twisted gray trunk. Narrow silver-green leaves shine under wet night rain. Warm ground light traces rough lines in bark.
 [PAUSE|2.0]
@@ -516,15 +525,15 @@
 [PAUSE|4.0]
 [136|NARRATOR_NATIVE_en|0.80] Beyond the bridge opens a sunken ring of tall ferns spread like green umbrellas. You find a dry pocket underneath while rain taps above. Still air inside feels sweet.
 [PAUSE|2.0]
-[136|NARRATOR_TARGET_es|0.75] Tras el puente abre un círculo de helechos altos como paraguas verdes. Encuentras un lugar seco debajo. La lluvia toca suave arriba. El aire quieto dentro se siente muy dulce.
+[136|NARRATOR_TARGET_es|0.75] Tras el puente se abre un círculo de helechos altos como paraguas verdes. Encuentras un lugar seco debajo. La lluvia toca suave arriba. El aire quieto dentro se siente muy dulce.
 [PAUSE|2.0]
-[136|NARRATOR_TARGET_es_repeat|0.70] Tras el puente abre un círculo de helechos altos como paraguas verdes. Encuentras un lugar seco debajo. La lluvia toca suave arriba. El aire quieto dentro se siente muy dulce.
+[136|NARRATOR_TARGET_es_repeat|0.70] Tras el puente se abre un círculo de helechos altos como paraguas verdes. Encuentras un lugar seco debajo. La lluvia toca suave arriba. El aire quieto dentro se siente muy dulce.
 [PAUSE|4.0]
 [137|NARRATOR_NATIVE_en|0.80] Lifting your gaze toward distant glass panes, you see faint mist on the cool outer curve. Inside the grove, air stays warm against your face. Rainy garden feels safe.
 [PAUSE|2.0]
-[137|NARRATOR_TARGET_es|0.75] Subes la vista hacia el cristal lejano. Ves niebla fina en la curva fresca fuera. Dentro entre árboles, el aire sigue tibio en tu cara. El jardín bajo lluvia da calma.
+[137|NARRATOR_TARGET_es|0.75] Subes la vista hacia el cristal lejano. Ves niebla fina en la curva exterior. Dentro entre árboles, el aire sigue tibio en tu cara. El jardín bajo lluvia se siente seguro.
 [PAUSE|2.0]
-[137|NARRATOR_TARGET_es_repeat|0.70] Subes la vista hacia el cristal lejano. Ves niebla fina en la curva fresca fuera. Dentro entre árboles, el aire sigue tibio en tu cara. El jardín bajo lluvia da calma.
+[137|NARRATOR_TARGET_es_repeat|0.70] Subes la vista hacia el cristal lejano. Ves niebla fina en la curva exterior. Dentro entre árboles, el aire sigue tibio en tu cara. El jardín bajo lluvia se siente seguro.
 [PAUSE|4.0]
 [138|NARRATOR_NATIVE_en|0.80] Walking down two slate steps off the bridge, you pass beside a calm reflection pool. Falling raindrops draw soft circles across dark water. Golden lamp light shimmers quietly along edges.
 [PAUSE|2.0]
@@ -570,6 +579,7 @@
 [PAUSE|4.0]
 
 ## BLOCK: RECALL_2
+[IMAGE|03] First-person night view of water on a path, no people
 [145|NARRATOR_NATIVE_en|0.80] The side path narrows to single gray stones set inside thick green moss. Bright greenery rises softly around your shoes without mud. Walking feels even quieter here.
 [PAUSE|2.0]
 [145|NARRATOR_TARGET_es|0.75] El camino estrecho tiene piedras grises. Están sobre musgo verde espeso. El verde sube suave junto a tus zapatos sin barro. Caminar aquí se siente aún más tranquilo.
@@ -618,6 +628,7 @@
 [PAUSE|2.0]
 [152|NARRATOR_TARGET_es_repeat|0.70] Paras junto a la base mojada. Miras las piedras oscuras con gotas brillantes. Poca agua en las líneas toma luz tibia de oro. Las gotas brillan en el suelo.
 [PAUSE|4.0]
+[IMAGE|04] First-person night view of green plants close to the lens, no people
 [153|NARRATOR_NATIVE_en|0.80] You hold one open palm face-up beside the ferns just outside branch shelter. Three warm drops land gently in your hand. Holding still lets you feel each soft touch.
 [PAUSE|2.0]
 [153|NARRATOR_TARGET_es|0.75] Abres una mano hacia arriba junto a los helechos. Estás fuera de las ramas. Tres gotas tibias caen suave en tu palma. Quedas quieto y sientes cada toque ligero.
@@ -650,9 +661,9 @@
 [PAUSE|4.0]
 [158|NARRATOR_NATIVE_en|0.80] The wet stone track widens around a small clearing of damp river stones and bushes. Glossy dark leaves shelter pale closed flower buds waiting quietly for morning light.
 [PAUSE|2.0]
-[158|NARRATOR_TARGET_es|0.75] El camino de piedra abre en un espacio claro. Hay piedras húmedas de río y plantas bajas. Hojas oscuras guardan flores cerradas y pálidas. Esperan tranquilas la luz de la mañana.
+[158|NARRATOR_TARGET_es|0.75] El camino de piedra se abre en un espacio claro. Hay piedras húmedas de río y plantas bajas. Hojas oscuras guardan flores cerradas y pálidas. Esperan tranquilas la luz de la mañana.
 [PAUSE|2.0]
-[158|NARRATOR_TARGET_es_repeat|0.70] El camino de piedra abre en un espacio claro. Hay piedras húmedas de río y plantas bajas. Hojas oscuras guardan flores cerradas y pálidas. Esperan tranquilas la luz de la mañana.
+[158|NARRATOR_TARGET_es_repeat|0.70] El camino de piedra se abre en un espacio claro. Hay piedras húmedas de río y plantas bajas. Hojas oscuras guardan flores cerradas y pálidas. Esperan tranquilas la luz de la mañana.
 [PAUSE|4.0]
 [159|NARRATOR_NATIVE_en|0.80] Across the open gravel, pale mist lifts gently where warm coils heat wet dark soil. Thin vapor drifts ankle-high around smooth stones. Soft air feels silky on your wrists.
 [PAUSE|2.0]
@@ -674,10 +685,11 @@
 [PAUSE|4.0]
 [162|NARRATOR_NATIVE_en|0.80] Ahead past the bushes, warm golden light shines through an opening under overhanging branches. A sheltered glass lamp hangs beneath a wide tree. You walk toward that cozy glow.
 [PAUSE|2.0]
-[162|NARRATOR_TARGET_es|0.75] Delante de los arbustos brilla una luz cálida de oro. Pasa entre ramas altas. Una lámpara de cristal protegida cuelga bajo un árbol ancho. Caminas tranquilo hacia esa luz amiga.
+[162|NARRATOR_TARGET_es|0.75] Delante de los arbustos brilla una luz cálida de oro. Pasa entre ramas altas. Una lámpara de cristal protegida cuelga bajo un árbol ancho. Caminas tranquilo hacia esa luz cálida.
 [PAUSE|2.0]
-[162|NARRATOR_TARGET_es_repeat|0.70] Delante de los arbustos brilla una luz cálida de oro. Pasa entre ramas altas. Una lámpara de cristal protegida cuelga bajo un árbol ancho. Caminas tranquilo hacia esa luz amiga.
+[162|NARRATOR_TARGET_es_repeat|0.70] Delante de los arbustos brilla una luz cálida de oro. Pasa entre ramas altas. Una lámpara de cristal protegida cuelga bajo un árbol ancho. Caminas tranquilo hacia esa luz cálida.
 [PAUSE|4.0]
+[IMAGE|05] First-person night view of a warm lamp among the leaves, no people
 [163|NARRATOR_NATIVE_en|0.80] Stepping past the bushes, you enter a quiet corner under a wide ficus tree. A warm frosted lamp inside dark brass hangs from a thick branch. Wet leaves turn golden.
 [PAUSE|2.0]
 [163|NARRATOR_TARGET_es|0.75] Sales del borde verde y entras a un rincón quieto. Estás bajo un árbol ancho. Una lámpara tibia cuelga de una rama gruesa. Su luz vuelve doradas las hojas mojadas.
@@ -696,6 +708,7 @@
 [PAUSE|2.0]
 [165|NARRATOR_TARGET_es_repeat|0.70] Miras arriba hacia ramas con luz y ves brillo cálido en hojas húmedas. Ningún brillo fuerte molesta tus ojos calmos. Una lámpara tibia brilla allí. Su luz toca las hojas.
 [PAUSE|4.0]
+[IMAGE|06] First-person night view of mist above wet soil, no people
 [166|NARRATOR_NATIVE_en|0.80] Around the wide tree trunk, dark wet soil fills raised garden beds bordered by slate curbs. Warm coils underneath lift delicate pale mist into cool night rain around low ferns.
 [PAUSE|2.0]
 [166|NARRATOR_TARGET_es|0.75] Junto al tronco ancho hay tierra negra y húmeda. Tiene bordes claros de piedra. Calor suave debajo sube niebla pálida hacia la lluvia nocturna. Rodea helechos bajos.
@@ -722,9 +735,9 @@
 [PAUSE|4.0]
 [170|NARRATOR_NATIVE_en|0.80] Standing slowly upright, you notice warm fog blending smoothly with gentle rain outside the branches. Soft mist cushions the dark stone floor below your knees and softens sharp edges.
 [PAUSE|2.0]
-[170|NARRATOR_TARGET_es|0.75] Subes despacio de pie. Ves niebla tibia unirse con la lluvia fuera de ramas. Vapor suave cubre el suelo oscuro de piedra bajo tus rodillas. Suaviza bordes duros.
+[170|NARRATOR_TARGET_es|0.75] Te pones de pie despacio. Ves niebla tibia unirse con la lluvia fuera de las ramas. Vapor suave cubre el suelo oscuro de piedra bajo tus rodillas. Suaviza bordes duros.
 [PAUSE|2.0]
-[170|NARRATOR_TARGET_es_repeat|0.70] Subes despacio de pie. Ves niebla tibia unirse con la lluvia fuera de ramas. Vapor suave cubre el suelo oscuro de piedra bajo tus rodillas. Suaviza bordes duros.
+[170|NARRATOR_TARGET_es_repeat|0.70] Te pones de pie despacio. Ves niebla tibia unirse con la lluvia fuera de las ramas. Vapor suave cubre el suelo oscuro de piedra bajo tus rodillas. Suaviza bordes duros.
 [PAUSE|4.0]
 [171|NARRATOR_NATIVE_en|0.80] Turning toward the wooden bench beside the lamp tree, you brush mist lightly off your coat sleeve. A wooden roof keeps the cedar planks completely dry. Soft cushions invite rest.
 [PAUSE|2.0]
@@ -776,18 +789,19 @@
 [PAUSE|4.0]
 [179|NARRATOR_NATIVE_en|0.80] Keeping your eyes fixed on wet bark beside the amber light, you watch one glistening droplet glide downward on the motionless tree. A drop goes down the trunk. The tree stays still.
 [PAUSE|2.0]
-[179|NARRATOR_TARGET_es|0.75] Miras tranquilo la corteza mojada junto a la luz cálida. Una gota brillante baja despacio por el gran árbol quieto. Una gota baja por el tronco. El árbol queda quieto.
+[179|NARRATOR_TARGET_es|0.75] Miras tranquilo la corteza mojada junto a la luz cálida. Una gota brillante baja despacio por el gran árbol. La gota sigue por el tronco. El árbol queda quieto.
 [PAUSE|2.0]
-[179|NARRATOR_TARGET_es_repeat|0.70] Miras tranquilo la corteza mojada junto a la luz cálida. Una gota brillante baja despacio por el gran árbol quieto. Una gota baja por el tronco. El árbol queda quieto.
+[179|NARRATOR_TARGET_es_repeat|0.70] Miras tranquilo la corteza mojada junto a la luz cálida. Una gota brillante baja despacio por el gran árbol. La gota sigue por el tronco. El árbol queda quieto.
 [PAUSE|4.0]
 [180|NARRATOR_NATIVE_en|0.80] Pushing gently off the dry bench, you walk calmly toward the outer window gallery past misty ferns. Curved glass ahead opens wide onto deep space and the dark blue Earth below.
 [PAUSE|2.0]
-[180|NARRATOR_TARGET_es|0.75] Dejas despacio el banco seco. Caminas hacia la galería exterior tras los helechos con niebla. Delante abre el gran cristal curvo al espacio oscuro. Abajo espera la Tierra azul.
+[180|NARRATOR_TARGET_es|0.75] Dejas despacio el banco seco. Caminas hacia la galería exterior tras los helechos con niebla. Delante se abre el gran cristal curvo al espacio oscuro. Abajo espera la Tierra azul.
 [PAUSE|2.0]
-[180|NARRATOR_TARGET_es_repeat|0.70] Dejas despacio el banco seco. Caminas hacia la galería exterior tras los helechos con niebla. Delante abre el gran cristal curvo al espacio oscuro. Abajo espera la Tierra azul.
+[180|NARRATOR_TARGET_es_repeat|0.70] Dejas despacio el banco seco. Caminas hacia la galería exterior tras los helechos con niebla. Delante se abre el gran cristal curvo al espacio oscuro. Abajo espera la Tierra azul.
 [PAUSE|4.0]
 
 ## BLOCK: RECALL_3
+[IMAGE|07] First-person night view of Earth-dark space beyond the outer glass, no people
 [181|NARRATOR_NATIVE_en|0.80] You step onto a narrow wooden walkway at the outer glass edge overlooking space. Low planters meet a smooth rail while fine mist clings below and rain falls behind.
 [PAUSE|2.0]
 [181|NARRATOR_TARGET_es|0.75] Caminas por un paso estrecho de madera. Llegas al borde de cristal ante el espacio. Plantas bajas tocan una barra lisa. Niebla fina queda abajo. La lluvia cae detrás.
@@ -802,9 +816,9 @@
 [PAUSE|4.0]
 [183|NARRATOR_NATIVE_en|0.80] You feel the station glide effortlessly high above the atmosphere without engine sound or shaking. Timeless dark night stretches outside. The station floats while quiet space waits.
 [PAUSE|2.0]
-[183|NARRATOR_TARGET_es|0.75] Sientes la estación moverse muy alto. No hay ruido ni temblor. La noche oscura sigue sin fin fuera. La estación flota tranquila. El espacio quieto espera.
+[183|NARRATOR_TARGET_es|0.75] Sientes la estación moverse muy alto. No hay ruido ni temblor. La noche oscura sigue sin fin afuera. La estación flota en la noche. El espacio espera afuera.
 [PAUSE|2.0]
-[183|NARRATOR_TARGET_es_repeat|0.70] Sientes la estación moverse muy alto. No hay ruido ni temblor. La noche oscura sigue sin fin fuera. La estación flota tranquila. El espacio quieto espera.
+[183|NARRATOR_TARGET_es_repeat|0.70] Sientes la estación moverse muy alto. No hay ruido ni temblor. La noche oscura sigue sin fin afuera. La estación flota en la noche. El espacio espera afuera.
 [PAUSE|4.0]
 [184|NARRATOR_NATIVE_en|0.80] Looking down past the lower glass rim, you see the huge shadowed curve of sleeping Earth. Moonlight touches ocean clouds while distant lights gleam softly below.
 [PAUSE|2.0]
@@ -832,15 +846,15 @@
 [PAUSE|4.0]
 [188|NARRATOR_NATIVE_en|0.80] Fine mist from the night rain settles as tiny clear pearls along warm inner glass. Through those soft wet drops, distant stars blur into gentle circles of silver and blue.
 [PAUSE|2.0]
-[188|NARRATOR_TARGET_es|0.75] Niebla fina de la lluvia deja gotas claras. Quedan sobre el cristal tibio por dentro. Por esas gotas mojadas miras fuera. Estrellas lejanas forman círculos suaves de plata y azul.
+[188|NARRATOR_TARGET_es|0.75] Niebla fina de la lluvia deja gotas claras. Quedan sobre el cristal tibio por dentro. Por esas gotas mojadas miras afuera. Estrellas lejanas forman círculos suaves de plata y azul.
 [PAUSE|2.0]
-[188|NARRATOR_TARGET_es_repeat|0.70] Niebla fina de la lluvia deja gotas claras. Quedan sobre el cristal tibio por dentro. Por esas gotas mojadas miras fuera. Estrellas lejanas forman círculos suaves de plata y azul.
+[188|NARRATOR_TARGET_es_repeat|0.70] Niebla fina de la lluvia deja gotas claras. Quedan sobre el cristal tibio por dentro. Por esas gotas mojadas miras afuera. Estrellas lejanas forman círculos suaves de plata y azul.
 [PAUSE|4.0]
 [189|NARRATOR_NATIVE_en|0.80] Walking sideways along the dry boardwalk, you pass white night flowers clinging near the rail. Wet petals release sweet scent in warm rain beside empty dark space outside.
 [PAUSE|2.0]
-[189|NARRATOR_TARGET_es|0.75] Caminas a un lado por madera seca. Pasas junto a flores blancas cerca de la barra. Sus pétalos mojados dan olor dulce bajo lluvia tibia. Fuera espera el espacio vacío.
+[189|NARRATOR_TARGET_es|0.75] Caminas a un lado por madera seca. Pasas junto a flores blancas cerca de la barra. Sus pétalos mojados dan olor dulce bajo lluvia tibia. Afuera espera el espacio vacío.
 [PAUSE|2.0]
-[189|NARRATOR_TARGET_es_repeat|0.70] Caminas a un lado por madera seca. Pasas junto a flores blancas cerca de la barra. Sus pétalos mojados dan olor dulce bajo lluvia tibia. Fuera espera el espacio vacío.
+[189|NARRATOR_TARGET_es_repeat|0.70] Caminas a un lado por madera seca. Pasas junto a flores blancas cerca de la barra. Sus pétalos mojados dan olor dulce bajo lluvia tibia. Afuera espera el espacio vacío.
 [PAUSE|4.0]
 [190|NARRATOR_NATIVE_en|0.80] Two fingers touch the inner glass lightly right beside the white flowers. The strong window feels pleasantly warm on skin. Zero outside chill reaches this green garden.
 [PAUSE|2.0]
@@ -850,9 +864,9 @@
 [PAUSE|4.0]
 [191|NARRATOR_NATIVE_en|0.80] Looking back into the rainy garden, you notice how roots, warm air, and falling water sustain every leaf in peace. The warm garden keeps life calm inside.
 [PAUSE|2.0]
-[191|NARRATOR_TARGET_es|0.75] Miras atrás al jardín con lluvia. Raíces, aire tibio y agua cuidan cada hoja en paz. El jardín tibio guarda la vida dentro. Todo respira en calma.
+[191|NARRATOR_TARGET_es|0.75] Miras atrás al jardín con lluvia. Raíces, aire tibio y agua cuidan cada hoja en paz. El jardín tibio guarda la vida. Nada entra desde afuera.
 [PAUSE|2.0]
-[191|NARRATOR_TARGET_es_repeat|0.70] Miras atrás al jardín con lluvia. Raíces, aire tibio y agua cuidan cada hoja en paz. El jardín tibio guarda la vida dentro. Todo respira en calma.
+[191|NARRATOR_TARGET_es_repeat|0.70] Miras atrás al jardín con lluvia. Raíces, aire tibio y agua cuidan cada hoja en paz. El jardín tibio guarda la vida. Nada entra desde afuera.
 [PAUSE|4.0]
 [192|NARRATOR_NATIVE_en|0.80] Turning your gaze toward high dome glass, you see thousands of stars motionless above the blue line. Faint starlight filters down through wet palms to meet warm path lamps.
 [PAUSE|2.0]
@@ -910,9 +924,9 @@
 [PAUSE|4.0]
 [201|NARRATOR_NATIVE_en|0.80] Shifting once until your hips rest centered, you exhale an effortless sigh into warm garden air. Soft cushions support your whole frame. The deep chair lets your body rest here.
 [PAUSE|2.0]
-[201|NARRATOR_TARGET_es|0.75] Acomodas tu cuerpo en el centro. Sueltas aire en el jardín tibio. Cojines blandos sostienen todo tu peso sin fuerza. La silla profunda deja descansar el cuerpo aquí.
+[201|NARRATOR_TARGET_es|0.75] Acomodas tu cuerpo en el centro. Sueltas aire en el jardín tibio. Cojines blandos sostienen todo tu peso sin fuerza. La silla es blanda y profunda. El cuerpo descansa aquí.
 [PAUSE|2.0]
-[201|NARRATOR_TARGET_es_repeat|0.70] Acomodas tu cuerpo en el centro. Sueltas aire en el jardín tibio. Cojines blandos sostienen todo tu peso sin fuerza. La silla profunda deja descansar el cuerpo aquí.
+[201|NARRATOR_TARGET_es_repeat|0.70] Acomodas tu cuerpo en el centro. Sueltas aire en el jardín tibio. Cojines blandos sostienen todo tu peso sin fuerza. La silla es blanda y profunda. El cuerpo descansa aquí.
 [PAUSE|4.0]
 [202|NARRATOR_NATIVE_en|0.80] You unfold the blue wool blanket from the armrest and draw it smoothly across your waist and feet. Light breathable cloth gathers cozy warmth around your legs almost immediately.
 [PAUSE|2.0]
@@ -940,9 +954,9 @@
 [PAUSE|4.0]
 [206|NARRATOR_NATIVE_en|0.80] Listening passively without seeking any single drop, you feel busy thoughts soften inside the rain sound. Steady rainfall fills every corner kindly while your jaw relaxes completely.
 [PAUSE|2.0]
-[206|NARRATOR_TARGET_es|0.75] Escuchas sin buscar una gota sola. Sientes tus ideas calmarse dentro de la lluvia. El agua constante llena cada rincón con calma. Mientras tanto, tu boca descansa muy suelta.
+[206|NARRATOR_TARGET_es|0.75] Escuchas sin buscar una gota sola. Sientes tus ideas calmarse dentro de la lluvia. El agua constante llena cada rincón con calma. Mientras tanto, tu cara descansa muy suelta.
 [PAUSE|2.0]
-[206|NARRATOR_TARGET_es_repeat|0.70] Escuchas sin buscar una gota sola. Sientes tus ideas calmarse dentro de la lluvia. El agua constante llena cada rincón con calma. Mientras tanto, tu boca descansa muy suelta.
+[206|NARRATOR_TARGET_es_repeat|0.70] Escuchas sin buscar una gota sola. Sientes tus ideas calmarse dentro de la lluvia. El agua constante llena cada rincón con calma. Mientras tanto, tu cara descansa muy suelta.
 [PAUSE|4.0]
 [207|NARRATOR_NATIVE_en|0.80] Watching pale droplets glide down glistening foliage past the dry rail, you sense the quiet rhythm of the garden. The rain falls on the leaves. The water runs slowly.
 [PAUSE|2.0]
@@ -952,9 +966,9 @@
 [PAUSE|4.0]
 [208|NARRATOR_NATIVE_en|0.80] Back beneath the wide ficus tree, automated night clocks lower the garden lamps gently toward sleep. The brass lantern fades smoothly to a tiny warm ember glow over wet moss.
 [PAUSE|2.0]
-[208|NARRATOR_TARGET_es|0.75] Atrás bajo el árbol ancho cambia la luz. El reloj nocturno baja suave las lámparas del jardín. La luz cálida queda pequeña como una brasa. Brilla tibia sobre el musgo mojado.
+[208|NARRATOR_TARGET_es|0.75] Atrás bajo el árbol ancho cambia la luz. El sistema de noche baja suave las lámparas del jardín. La luz cálida queda pequeña como una brasa. Brilla tibia sobre el musgo mojado.
 [PAUSE|2.0]
-[208|NARRATOR_TARGET_es_repeat|0.70] Atrás bajo el árbol ancho cambia la luz. El reloj nocturno baja suave las lámparas del jardín. La luz cálida queda pequeña como una brasa. Brilla tibia sobre el musgo mojado.
+[208|NARRATOR_TARGET_es_repeat|0.70] Atrás bajo el árbol ancho cambia la luz. El sistema de noche baja suave las lámparas del jardín. La luz cálida queda pequeña como una brasa. Brilla tibia sobre el musgo mojado.
 [PAUSE|4.0]
 [209|NARRATOR_NATIVE_en|0.80] As warm lamps fade into midnight hush, silver starlight and faint blue planet glow fill the dome. Wet leaves turn dark shadows while water shimmers dimly along stones.
 [PAUSE|2.0]
@@ -970,15 +984,15 @@
 [PAUSE|4.0]
 [211|NARRATOR_NATIVE_en|0.80] Your visual focus softens across the dark canopy without tracing single stars or water beads. Every limb feels heavy and supported inside warm wool and fresh night air.
 [PAUSE|2.0]
-[211|NARRATOR_TARGET_es|0.75] Tu vista descansa suave sobre ramas oscuras. No buscas estrellas ni gotas de agua. Cada parte del cuerpo pesa tranquila. Todo descansa bajo lana tibia y aire fresco de noche.
+[211|NARRATOR_TARGET_es|0.75] Tu vista descansa suave sobre ramas oscuras. No buscas estrellas ni gotas de agua. Cada parte del cuerpo pesa tranquila. La lana tibia y el aire fresco cuidan tu cuerpo.
 [PAUSE|2.0]
-[211|NARRATOR_TARGET_es_repeat|0.70] Tu vista descansa suave sobre ramas oscuras. No buscas estrellas ni gotas de agua. Cada parte del cuerpo pesa tranquila. Todo descansa bajo lana tibia y aire fresco de noche.
+[211|NARRATOR_TARGET_es_repeat|0.70] Tu vista descansa suave sobre ramas oscuras. No buscas estrellas ni gotas de agua. Cada parte del cuerpo pesa tranquila. La lana tibia y el aire fresco cuidan tu cuerpo.
 [PAUSE|4.0]
 [212|NARRATOR_NATIVE_en|0.80] Through lowered eyelashes, wet leaves blur smoothly into soft darkness laced with silver starlight. The station stays silent beneath steady rain while no footsteps cross paths inside.
 [PAUSE|2.0]
-[212|NARRATOR_TARGET_es|0.75] Entre pestañas bajas, las hojas mojadas cambian a oscuridad suave. Llega luz de plata desde fuera. La estación queda en silencio bajo lluvia firme. Ningún paso cruza los caminos dentro.
+[212|NARRATOR_TARGET_es|0.75] Entre pestañas bajas, las hojas mojadas cambian a oscuridad suave. Llega luz de plata desde afuera. La estación queda en silencio bajo lluvia firme. Ningún paso cruza los caminos dentro.
 [PAUSE|2.0]
-[212|NARRATOR_TARGET_es_repeat|0.70] Entre pestañas bajas, las hojas mojadas cambian a oscuridad suave. Llega luz de plata desde fuera. La estación queda en silencio bajo lluvia firme. Ningún paso cruza los caminos dentro.
+[212|NARRATOR_TARGET_es_repeat|0.70] Entre pestañas bajas, las hojas mojadas cambian a oscuridad suave. Llega luz de plata desde afuera. La estación queda en silencio bajo lluvia firme. Ningún paso cruza los caminos dentro.
 [PAUSE|4.0]
 [213|NARRATOR_NATIVE_en|0.80] Holding zero plans for tomorrow, you match quiet breaths to the slow water stream. Clean mild air enters softly and leaves gently. Your breathing follows water while your eyes feel heavy.
 [PAUSE|2.0]
@@ -988,9 +1002,9 @@
 [PAUSE|4.0]
 [214|NARRATOR_NATIVE_en|0.80] Allowing eyelids to close softly all the way down, you stay wrapped inside warm rain tapping patiently on leaves. Mild scents of moss, foliage, and wood linger gently around you.
 [PAUSE|2.0]
-[214|NARRATOR_TARGET_es|0.75] Dejas cerrar del todo los párpados. Quedas bajo el sonido tibio de lluvia en hojas. Olores suaves de musgo, verde y madera quedan cerca. Todo alrededor está en paz.
+[214|NARRATOR_TARGET_es|0.75] Cierras del todo los párpados con calma. Quedas bajo el sonido tibio de lluvia en hojas. Olores suaves de musgo, verde y madera quedan cerca. Nada pide otro pensamiento esta noche.
 [PAUSE|2.0]
-[214|NARRATOR_TARGET_es_repeat|0.70] Dejas cerrar del todo los párpados. Quedas bajo el sonido tibio de lluvia en hojas. Olores suaves de musgo, verde y madera quedan cerca. Todo alrededor está en paz.
+[214|NARRATOR_TARGET_es_repeat|0.70] Cierras del todo los párpados con calma. Quedas bajo el sonido tibio de lluvia en hojas. Olores suaves de musgo, verde y madera quedan cerca. Nada pide otro pensamiento esta noche.
 [PAUSE|4.0]
 [215|NARRATOR_NATIVE_en|0.80] Sinking deeper into the lavender pillow and green cushions, you hear rain soften into misty whisper. Cozy warmth gathers around your feet, hands, and shoulders beneath the blanket.
 [PAUSE|2.0]
@@ -998,15 +1012,244 @@
 [PAUSE|2.0]
 [215|NARRATOR_TARGET_es_repeat|0.70] Hundes la cabeza en la almohada y los cojines verdes. Oyes la lluvia bajar a susurro de niebla. Un calor suave cuida tus pies y manos. Abriga tus hombros bajo la manta.
 [PAUSE|4.0]
-[216|NARRATOR_NATIVE_en|0.80] Resting motionless while stars turn silently past the dome and warm rain cradles sleeping trees, you drift into deep calm. There is peace under the trees. The night keeps the garden.
+[216|NARRATOR_NATIVE_en|0.80] Resting motionless while stars turn silently past the dome and warm rain cradles sleeping trees, you drift into deep rest until morning. There is peace under the trees. The night keeps the garden.
 [PAUSE|2.0]
-[216|NARRATOR_TARGET_es|0.75] Descansas quieto mientras giran estrellas tras el cristal. La lluvia cuida árboles dormidos. Entras en calma profunda. Hay paz bajo los árboles. La noche guarda el jardín.
+[216|NARRATOR_TARGET_es|0.75] Descansas quieto mientras giran estrellas tras el cristal. La lluvia cuida árboles dormidos. Entras en descanso hasta la mañana. Hay paz bajo los árboles. La noche guarda el jardín.
 [PAUSE|2.0]
-[216|NARRATOR_TARGET_es_repeat|0.70] Descansas quieto mientras giran estrellas tras el cristal. La lluvia cuida árboles dormidos. Entras en calma profunda. Hay paz bajo los árboles. La noche guarda el jardín.
+[216|NARRATOR_TARGET_es_repeat|0.70] Descansas quieto mientras giran estrellas tras el cristal. La lluvia cuida árboles dormidos. Entras en descanso hasta la mañana. Hay paz bajo los árboles. La noche guarda el jardín.
 [PAUSE|4.0]
+
+## BLOCK: PLOT_TARGET_1
+[IMAGE|01] First-person night view of night rain on leaves inside a glass garden, no people
+[217|NARRATOR_TARGET_es|0.75] Sales del pasillo seco de metal y paras ante la puerta interior del jardín orbital. Una línea amarilla marca el suelo oscuro bajo tus zapatos. Más allá del cristal alto brillan hojas verdes entre niebla suave.
+[PAUSE|2.5]
+[218|NARRATOR_TARGET_es|0.75] Tocas con los dedos derechos el punto liso en el marco oscuro. Ninguna señal rompe el silencio de medianoche en la estación. La puerta curva de cristal entra despacio en la pared y abre paso al aire húmedo.
+[PAUSE|2.5]
+[219|NARRATOR_TARGET_es|0.75] Antes de cruzar el umbral bajo de metal, llega a tu cara una brisa tibia y viva. El pasillo detrás es seco y frío, pero este aire trae humedad limpia. Sientes el olor de corteza mojada y hojas verdes.
+[PAUSE|2.5]
+[220|NARRATOR_TARGET_es|0.75] Das un paso lento dentro del techo curvo y paras junto a la entrada abierta. El aire húmedo de noche rodea tus mangas y tus manos sueltas. El aire es tibio y húmedo, más blando que en el pasillo exterior.
+[PAUSE|2.5]
+[221|NARRATOR_TARGET_es|0.75] Detrás de tus hombros cierra en silencio la puerta alta de cristal en su marco. El sonido del pasillo exterior se apaga tras la pared cerrada. En su lugar sube el sonido suave de lluvia fina sobre hojas anchas.
+[PAUSE|2.5]
+[222|NARRATOR_TARGET_es|0.75] Quedas quieto sobre la piedra oscura durante una respiración lenta. Pequeñas luces bajo los bordes iluminan apenas la orilla del camino sin tocar tus ojos. Arriba, las copas verdes suben hacia la sombra profunda del jardín.
+[PAUSE|2.5]
+[223|NARRATOR_TARGET_es|0.75] Junto a la entrada curva hay vasijas bajas de barro con musgo verde y helechos de plata. Pequeñas gotas claras cuelgan de las puntas finas. Cada gota guarda un punto dorado de luz baja junto a las plantas mojadas.
+[PAUSE|2.5]
+[224|NARRATOR_TARGET_es|0.75] Miras más allá de los tallos de bambú y las palmas bajas hacia el centro del espacio amplio. Grandes arcos curvos sostienen arriba un bosque completo de noche sobre el planeta dormido. Este jardín vive bajo el cristal en calma.
+[PAUSE|2.5]
+[225|NARRATOR_TARGET_es|0.75] Dejas la estera seca y pisas la primera piedra gris y ancha del camino. La roca húmeda está fresca y plana bajo tus suelas suaves. La tierra oscura y las hojas densas apagan el sonido de cada paso tuyo.
+[PAUSE|2.5]
+[226|NARRATOR_TARGET_es|0.75] Caminas unos pasos lentos adelante bajo un arco de madera cubierto de plantas verdes. Las hojas anchas guardan humedad en los bordes y sueltan gotas sobre la tierra oscura. Tus hombros siguen secos bajo ese techo vivo.
+[PAUSE|2.5]
+[227|NARRATOR_TARGET_es|0.75] Junto a un muro bajo de piedra oscura paras cerca de una planta grande. Tus dedos izquierdos tocan una hoja ancha y lisa. La superficie fresca tiene gotas de agua limpia y deja una sensación suave en tu mano.
+[PAUSE|2.5]
+[228|NARRATOR_TARGET_es|0.75] Delante, el camino de piedra con niebla gira entre troncos altos y finos de corteza gris. Salidas ocultas en el techo sueltan la lluvia nocturna de esta hora tranquila. Desde aquí el agua suena como lluvia en bosque de verano.
+[PAUSE|2.5]
+[229|NARRATOR_TARGET_es|0.75] Paras junto a una base de piedra con musgo para escuchar mejor el agua. Miles de gotas tocan hojas anchas en el jardín oscuro y bajan por tallos verdes hacia la tierra. La lluvia cae muy suave, sin viento ni ruido fuerte.
+[PAUSE|2.5]
+[230|NARRATOR_TARGET_es|0.75] Sales de debajo del arco de madera hacia la niebla abierta y paras un momento. Pequeñas gotas tibias tocan tu frente y tus manos sin dar frío. Tu respiración baja sola al ritmo lento de la lluvia en las hojas.
+[PAUSE|2.5]
+[231|NARRATOR_TARGET_es|0.75] En el borde izquierdo del camino, hojas anchas guardan agua clara en el centro. Cuando el agua pesa bastante, cada hoja baja despacio la punta. Un hilo de plata cae sobre piedras pequeñas y la hoja sube otra vez.
+[PAUSE|2.5]
+[232|NARRATOR_TARGET_es|0.75] Lámparas cálidas escondidas en la piedra iluminan solo los bordes bajos del camino. Las plantas mojadas junto a tus rodillas muestran tonos suaves de verde oscuro. Incluso las piedras pequeñas entre la roca brillan apenas bajo esa luz tibia.
+[PAUSE|2.5]
+[233|NARRATOR_TARGET_es|0.75] Te inclinas un poco hacia un grupo de helechos húmedos y árboles pequeños de fruta. Un borde fino de agua clara rodea cada planta bajo la luz dorada. Las hojas son de color verde y cubren todo el sendero.
+[PAUSE|2.5]
+[234|NARRATOR_TARGET_es|0.75] Sigues caminando en calma por la curva de piedra mojada y dejas atrás la entrada estrecha. El camino se abre hacia los árboles grandes del centro del jardín. Troncos altos suben entre musgo y forman un techo verde sobre la lluvia.
+[PAUSE|2.5]
+[IMAGE|02] First-person night view of trees under a curved station roof, no people
+[235|NARRATOR_TARGET_es|0.75] Bajo los árboles altos del centro cambia el sonido de la lluvia artificial. Sobre la madera y las hojas densas el agua suena más honda y suave. Las gotas tocan primero las ramas altas y bajan en niebla fina.
+[PAUSE|2.5]
+[236|NARRATOR_TARGET_es|0.75] Miras hacia arriba entre ramas de hojas anchas y palmas altas. Los arcos oscuros de metal cruzan el techo alto por encima de las copas. Una niebla suave cubre las líneas del techo y deja solo altura y sombra verde.
+[PAUSE|2.5]
+[237|NARRATOR_TARGET_es|0.75] A la derecha del camino hay un olivo bajo con tronco gris y antiguo. Sus hojas finas de color plata y verde brillan limpias bajo la lluvia nocturna. Una luz tibia en el suelo marca las líneas suaves de la corteza.
+[PAUSE|2.5]
+[238|NARRATOR_TARGET_es|0.75] Paras junto a una zona ancha con musgo y te acercas a un tronco alto. Pones tu palma seca sobre la corteza mojada y firme. Un árbol alto crece aquí, mientras hilos finos de agua bajan despacio junto a tu dedo.
+[PAUSE|2.5]
+[239|NARRATOR_TARGET_es|0.75] Sueltas la mano de la corteza húmeda y respiras lento. El agua despierta el olor de madera tibia, hojas caídas, piedra mojada y musgo verde junto a tus pies. Cada entrada de aire llena tu pecho con calma sin frío.
+[PAUSE|2.5]
+[240|NARRATOR_TARGET_es|0.75] Pasadas las raíces del olivo hay un canal bajo de agua junto a la piedra del camino. Piedras oscuras de río cubren el fondo estrecho de lado a lado. Pequeñas ondas toman luz cálida cuando cae una gota desde arriba.
+[PAUSE|2.5]
+[241|NARRATOR_TARGET_es|0.75] Sigues con la vista el canal curvo de piedras oscuras adelante por el camino. El hilo claro de agua entra bajo un puente pequeño de madera. El suelo inclinado mueve el agua en silencio y en calma natural, sin motores.
+[PAUSE|2.5]
+[242|NARRATOR_TARGET_es|0.75] Subes al puente bajo de madera y sientes las tablas húmedas firmes bajo tus suelas. Líneas finas en la madera dan paso seguro mientras cruzas despacio. Miras por el borde bajo y ves el agua pasar sobre piedras negras abajo.
+[PAUSE|2.5]
+[243|NARRATOR_TARGET_es|0.75] Quedas quieto en medio del puente de madera mirando la orilla inclinada. Gotas claras bajan por rocas oscuras y vuelven negro brillante el borde de piedra. El agua moja la piedra y mantiene verdes todos los helechos y el musgo.
+[PAUSE|2.5]
+[244|NARRATOR_TARGET_es|0.75] Tras el puente se abre un círculo bajo de helechos altos con hojas anchas como paraguas verdes. Entras debajo de esas ramas y encuentras un lugar seco fuera del agua. Allí escuchas caer la lluvia suave justo sobre tu cabeza.
+[PAUSE|2.5]
+[245|NARRATOR_TARGET_es|0.75] Subes la mirada entre ramas lejanas hacia las placas curvas de cristal en lo alto. Una niebla fina toca la curva fría que separa el jardín del espacio. Dentro del bosque el aire sigue tibio y seguro en tu cara.
+[PAUSE|2.5]
+[246|NARRATOR_TARGET_es|0.75] Bajas dos pasos de piedra al salir del puente y llegas junto a un estanque bajo y quieto. El agua oscura descansa casi inmóvil en el suelo de piedra. Las gotas forman círculos suaves que desaparecen antes del borde de musgo.
+[PAUSE|2.5]
+[247|NARRATOR_TARGET_es|0.75] Junto al estanque hay un banco ancho y seco de piedra bajo hojas de palma. Tomas asiento un minuto y sueltas los hombros con calma. Con las manos sueltas escuchas el agua constante porque la noche trae mucha paz.
+[PAUSE|2.5]
+[248|NARRATOR_TARGET_es|0.75] Dejas el banco liso de piedra y sigues por la curva del camino. Arriba en el techo, la lluvia nocturna baja un poco su fuerza. Ahora caen gotas muy finas en el aire tibio sobre hojas grandes junto al borde.
+[PAUSE|2.5]
+[249|NARRATOR_TARGET_es|0.75] Delante suben tallos finos de bambú verde claro junto a una pared baja de caña oscura. El agua corre en gotas claras por las cañas bajo la luz tibia. Una brisa leve mueve apenas las puntas altas con un susurro suave.
+[PAUSE|2.5]
+[250|NARRATOR_TARGET_es|0.75] Miras abajo hacia las losas mojadas de piedra delante de tus zapatos. El agua fina refleja las lámparas cálidas como un vidrio oscuro y liso. Caminar despacio por cada piedra se siente tranquilo y muy firme en tus piernas.
+[PAUSE|2.5]
+[251|NARRATOR_TARGET_es|0.75] Paras un momento cerca de la pared de bambú y cierras los ojos tres respiraciones lentas. La lluvia toca las hojas a tu izquierda y el agua corre entre piedras detrás. El sonido calma la mente y suelta las ideas del día.
+[PAUSE|2.5]
+[252|NARRATOR_TARGET_es|0.75] Abres los ojos despacio y ves un sendero más estrecho que sale del camino principal. Piedras separadas siguen entre plantas bajas hacia la zona del oeste. Niebla suave rodea los helechos húmedos mientras sigues ese camino tranquilo.
+[PAUSE|2.5]
+
+## BLOCK: PLOT_TARGET_2
+[IMAGE|03] First-person night view of water on a path, no people
+[253|NARRATOR_TARGET_es|0.75] El camino estrecho cambia a piedras grises separadas sobre musgo verde espeso. El verde limpio sube suave alrededor de tus suelas sin barro. Caminar por estas piedras se siente más blando y silencioso que en el camino principal.
+[PAUSE|2.5]
+[254|NARRATOR_TARGET_es|0.75] A ambos lados del sendero con musgo crecen plantas anchas muy cerca de tus mangas. Las hojas pesadas por la lluvia bajan con gracia hacia la tierra oscura y brillan suaves. Cada planta cerca de ti luce limpia y fresca.
+[PAUSE|2.5]
+[255|NARRATOR_TARGET_es|0.75] Paras junto a hojas suaves de color rojo oscuro debajo y líneas verde claro arriba. Pequeñas perlas de niebla descansan en fila sobre cada curva bajo la luz baja. Mirar estos detalles del jardín aleja tus ideas del día.
+[PAUSE|2.5]
+[256|NARRATOR_TARGET_es|0.75] Vuelves a estar recto y sigues la curva húmeda del sendero adelante. Plantas altas con hojas grandes cubren flores blancas junto a los bordes. El agua clara brilla en huecos suaves de la piedra mientras el camino sigue entre plantas.
+[PAUSE|2.5]
+[257|NARRATOR_TARGET_es|0.75] En el borde estrecho de piedra hay pequeñas placas blancas medio ocultas bajo hierbas verdes. Tus zapatos rozan hojas pequeñas de olor dulce y fresco. Ese aroma limpio de hierbas de jardín queda en el aire por varios pasos.
+[PAUSE|2.5]
+[258|NARRATOR_TARGET_es|0.75] Delante descansa poca agua de lluvia sobre una losa lisa de piedra. Su cara oscura refleja la luz cálida de una lámpara escondida entre helechos. Pequeñas gotas hacen círculos suaves mientras pasas por el borde seco sin tocar el agua.
+[PAUSE|2.5]
+[259|NARRATOR_TARGET_es|0.75] Tras los helechos sube una pared baja de rocas con musgo húmedo por la niebla. Cortinas de plantas verdes cuelgan sobre la piedra mojada. Gotas claras juntan peso en cada punta fina y caen una a una sobre el suelo abajo.
+[PAUSE|2.5]
+[260|NARRATOR_TARGET_es|0.75] Paras al pie de la pared húmeda de roca y bajas la vista hacia el suelo. Las piedras oscuras guardan agua en líneas claras bajo reflejos dorados de las lámparas. Las gotas brillan en el suelo en silencio y en calma.
+[PAUSE|2.5]
+[IMAGE|04] First-person night view of green plants close to the lens, no people
+[261|NARRATOR_TARGET_es|0.75] Extiendes una palma abierta hacia arriba junto a una repisa baja fuera de las ramas altas. En pocos instantes caen tres o cuatro gotas tibias y ligeras en medio de tu mano. Quedas quieto para sentir cada toque fresco en tu piel.
+[PAUSE|2.5]
+[262|NARRATOR_TARGET_es|0.75] Secas despacio los dedos en tu manga suave de algodón y vuelves a caminar. La curva del oeste entra bajo sombras más hondas de los árboles. Delante, las copas se juntan arriba para formar un túnel verde bajo luz cálida.
+[PAUSE|2.5]
+[263|NARRATOR_TARGET_es|0.75] Dentro del túnel verde el aire húmedo queda quieto, limpio y agradable en tus hombros. Hojas muy anchas forman un techo de lado a lado sobre tu cabeza. Esas hojas toman la niebla y guían el agua por tallos lisos hacia la tierra.
+[PAUSE|2.5]
+[264|NARRATOR_TARGET_es|0.75] Pasas junto a una planta grande al lado de un poste curvo y paras un segundo. Una hoja ancha sale recta cerca de tu codo como un plato verde. Su superficie lisa guarda un pequeño charco de agua clara sin perder una gota.
+[PAUSE|2.5]
+[265|NARRATOR_TARGET_es|0.75] Te acercas un poco y ves el reflejo de una lámpara tibia dentro de esa agua sobre la hoja. Otra gota fina toca el agua y mueve apenas el centro. Aun así, una hoja grande guarda el agua con firmeza en la luz baja.
+[PAUSE|2.5]
+[266|NARRATOR_TARGET_es|0.75] Dejas atrás esa planta quieta y sigues el sendero de piedra que se abre adelante. Entras en un espacio claro con piedras húmedas de río y arbustos oscuros. Hojas brillantes rodean flores cerradas y pálidas que esperan tranquilas la mañana.
+[PAUSE|2.5]
+[267|NARRATOR_TARGET_es|0.75] Sobre las piedras claras del espacio abierto suben hilos suaves de niebla blanca. El calor suave bajo la tierra húmeda levanta vapor ligero. Velos finos pasan cerca de tus tobillos y giran despacio por los tallos oscuros en aire suave.
+[PAUSE|2.5]
+[268|NARRATOR_TARGET_es|0.75] Quedas en medio del espacio con niebla y sientes la vida tranquila del jardín orbital. Las hojas verdes limpian el aire mientras las raíces beben la lluvia filtrada. Tú formas parte de ese ritmo natural solo por respirar despacio aquí.
+[PAUSE|2.5]
+[269|NARRATOR_TARGET_es|0.75] Bajas un poco más los hombros y sueltas el aire con suavidad hacia la noche húmeda. Tu aliento tibio entra en la niebla pálida que flota sobre las piedras mojadas. Todo el jardín respira despacio en la quietud de medianoche.
+[PAUSE|2.5]
+[270|NARRATOR_TARGET_es|0.75] Justo delante de los arbustos brilla una luz cálida de miel entre las ramas bajas. Esa luz marca un paso abierto hacia la galería del cristal exterior. Viene de una lámpara colgada bajo un árbol ancho hacia donde caminas tranquilo.
+[PAUSE|2.5]
+[IMAGE|05] First-person night view of a warm lamp among the leaves, no people
+[271|NARRATOR_TARGET_es|0.75] Sales del borde verde y llegas a un rincón protegido y quieto bajo un gran árbol. Sus ramas anchas cubren todo arriba como un techo oscuro. De una rama gruesa cuelga una lámpara tibia de cristal suave que vuelve doradas las hojas mojadas.
+[PAUSE|2.5]
+[272|NARRATOR_TARGET_es|0.75] Quedas bajo el techo seco de hojas del árbol antiguo, protegido de las gotas fuertes. La lluvia sigue sonando muy arriba en la copa alta entre la niebla. Abajo solo llega vapor ligero al banco seco de madera junto al tronco.
+[PAUSE|2.5]
+[273|NARRATOR_TARGET_es|0.75] Miras arriba hacia las ramas iluminadas sobre tus hombros. Cientos de hojas brillantes cuelgan quietas alrededor de la lámpara de metal oscuro. Una lámpara tibia brilla allí y su luz toca las hojas sin ningún brillo duro para tus ojos.
+[PAUSE|2.5]
+[IMAGE|06] First-person night view of mist above wet soil, no people
+[274|NARRATOR_TARGET_es|0.75] Alrededor del tronco ancho hay camas altas de tierra negra con bordes de piedra gris. Un calor suave bajo las raíces levanta cintas finas de vapor pálido desde la tierra húmeda. La niebla gira despacio entre helechos bajos como bruma suave.
+[PAUSE|2.5]
+[275|NARRATOR_TARGET_es|0.75] Te acercas al borde de piedra y miras la niebla pálida subir en silencio de la tierra oscura. Un olor tibio y dulce a raíz húmeda y madera sube hasta tu cara. Ver esa niebla tranquila nacer del suelo calmo relaja la vista.
+[PAUSE|2.5]
+[276|NARRATOR_TARGET_es|0.75] Pequeñas gotas sobre el musgo oscuro reflejan la lámpara de arriba como puntos dorados. Cada perla guarda una chispa de luz tibia junto al borde de piedra. Cuando pasa la niebla suave sobre ellas, cada punto se vuelve un círculo difuso y desaparece.
+[PAUSE|2.5]
+[277|NARRATOR_TARGET_es|0.75] Apoyas una mano en el borde seco de piedra y miras abajo hacia la tierra. La tierra negra está húmeda junto a tus dedos y sube una niebla ligera en silencio. La humedad vuelve oscuro el suelo mientras tu mente queda quieta.
+[PAUSE|2.5]
+[278|NARRATOR_TARGET_es|0.75] Vuelves a estar recto sin prisa y miras más allá del círculo de la lámpara. El vapor tibio de la tierra entra en la niebla de lluvia fuera de las ramas. Desde tus rodillas abajo, el suelo de piedra descansa bajo un velo de plata y oro.
+[PAUSE|2.5]
+[279|NARRATOR_TARGET_es|0.75] Giras despacio hacia el banco de madera junto al árbol y sacudes apenas tu manga. La niebla fresca cae de la tela sin mojar el brazo. Un techo pequeño de madera guarda secas las tablas y unos cojines grises invitan al descanso.
+[PAUSE|2.5]
+[280|NARRATOR_TARGET_es|0.75] Te sientas suave en el cojín gris y seco y sueltas una respiración tranquila. El cojín blando recibe tu peso sin ruido ni dureza. Apoyas la espalda en la madera lisa y dejas las manos abiertas en las piernas bajo la luz tibia.
+[PAUSE|2.5]
+[281|NARRATOR_TARGET_es|0.75] Respiras profundo en el refugio seco bajo el árbol y sientes el aire puro del jardín. La lluvia lava todo el aire entre las plantas. El aire huele a lluvia limpia y también huele a musgo verde, corteza húmeda y piedra mojada.
+[PAUSE|2.5]
+[282|NARRATOR_TARGET_es|0.75] Desde tu asiento seco bajo la lámpara miras atrás hacia las copas altas del bosque. Las líneas del techo siguen soltando lluvia tranquila en la noche. Las gotas brillan apenas al cruzar la luz cálida y caen en silencio entre hojas oscuras.
+[PAUSE|2.5]
+[283|NARRATOR_TARGET_es|0.75] Subes la mirada sobre las puntas del árbol y sigues el arco grande del cristal. Líneas finas de metal cruzan la cúpula oscura que guarda este oasis verde ante el vacío. El techo alto curva arriba y las gotas caen sin prisa por el vidrio.
+[PAUSE|2.5]
+[284|NARRATOR_TARGET_es|0.75] Miras las placas curvas de cristal con niebla ligera por dentro. Los arcos altos rodean la lluvia nocturna con fuerza tranquila. Las gotas dibujan líneas lentas abajo por el cristal sin tocar la quietud que vive debajo de las hojas.
+[PAUSE|2.5]
+[285|NARRATOR_TARGET_es|0.75] Bajas la mirada a la altura de tus ojos y ves otra vez el tronco ancho del árbol. Un hilo claro de agua baja por las líneas grises de la corteza junto al banco. Se junta con otra gota pequeña y sigue tranquilo hacia las raíces oscuras.
+[PAUSE|2.5]
+[286|NARRATOR_TARGET_es|0.75] Al otro lado del tronco ancho queda niebla pálida entre helechos oscuros. Arriba la lluvia baja despacio hasta ser apenas un susurro fino en el aire. Solo caen gotas sueltas sobre el suelo húmedo mientras tu cuello y tu cara descansan en la madera.
+[PAUSE|2.5]
+[287|NARRATOR_TARGET_es|0.75] Miras tranquilo la corteza mojada al lado de la luz cálida. Una gota baja por el tronco desde una rama alta hasta el musgo. El árbol queda quieto toda la noche y su fuerza calma llena el rincón bajo la lámpara.
+[PAUSE|2.5]
+[288|NARRATOR_TARGET_es|0.75] Dejas despacio el banco seco tras varios minutos tranquilos y te pones de pie. Giras hacia la galería del borde exterior más allá de los helechos con niebla. Delante espera la gran pared curva de cristal ante el espacio y la Tierra azul.
+[PAUSE|2.5]
+
+## BLOCK: PLOT_TARGET_3
+[IMAGE|07] First-person night view of Earth-dark space beyond the outer glass, no people
+[289|NARRATOR_TARGET_es|0.75] Sales de debajo de las ramas y caminas por un paso estrecho de madera hacia el borde exterior. Plantas verdes bajan junto al camino hasta tocar una barra lisa de metal ante la ventana alta. Niebla fina queda abajo mientras la lluvia suena detrás.
+[PAUSE|2.5]
+[290|NARRATOR_TARGET_es|0.75] Apoyas ambos brazos sobre la barra fresca y miras por el cristal grueso y doble. Detrás de tus hombros las plantas tibias respiran bajo la lluvia suave. Delante se abre la oscuridad infinita con estrellas claras y quietas ante tus ojos.
+[PAUSE|2.5]
+[291|NARRATOR_TARGET_es|0.75] Desde este borde calmo sientes cómo avanza la estación espacial en silencio por la órbita alta. No tiembla nada en el suelo de madera ni en los cristales altos. La estación flota en la noche y el espacio espera afuera en calma sin fin.
+[PAUSE|2.5]
+[292|NARRATOR_TARGET_es|0.75] Miras abajo tras el borde inferior de la ventana curva hacia una gran sombra. El cuerpo oscuro de la Tierra duerme en silencio bajo la estación. La luna toca nubes sobre mares nocturnos y luces muy pequeñas de costa brillan apenas abajo.
+[PAUSE|2.5]
+[293|NARRATOR_TARGET_es|0.75] Sigues con la vista el arco luminoso del horizonte hacia la izquierda y paras un segundo. Una línea fina de aire azul pálido brilla limpia contra el cielo negro. Ver todo el planeta en sombra nocturna suelta los nudos de tus hombros.
+[PAUSE|2.5]
+[294|NARRATOR_TARGET_es|0.75] Sobre los mares oscuros abajo, la luz suave de la luna ilumina nubes calmas como plata fría. Ninguna tormenta cruza esa noche tranquila sobre el agua profunda. La grandeza oscura del planeta borra por completo cualquier preocupación del día.
+[PAUSE|2.5]
+[295|NARRATOR_TARGET_es|0.75] Apoyas los codos con calma en la barra lisa y dejas sueltos los hombros. La Tierra oscura gira lejos bajo la ventana y su luz azul es suave contra el cielo negro. Todo abajo luce distante, lento y sereno tras el cristal con niebla.
+[PAUSE|2.5]
+[296|NARRATOR_TARGET_es|0.75] Niebla fina de la lluvia nocturna deja gotas claras en la cara interior del cristal tibio. Por esas gotas mojadas miras afuera hacia el cielo profundo. Las estrellas lejanas forman círculos suaves de plata y azul sin ningún frío dentro.
+[PAUSE|2.5]
+[297|NARRATOR_TARGET_es|0.75] Caminas un poco de lado por la madera seca junto a un cajón ancho con flores blancas. Sus pétalos mojados brillan entre hojas oscuras cerca de la barra y dan un aroma dulce de miel bajo la lluvia. Afuera espera el cielo oscuro y vacío.
+[PAUSE|2.5]
+[298|NARRATOR_TARGET_es|0.75] Tocas suave el cristal interior con dos dedos justo al lado de las flores blancas. La ventana fuerte está tibia y seca en tu piel. Ningún frío del espacio entra por el cristal, porque el jardín tibio guarda bien su humedad y su aire.
+[PAUSE|2.5]
+[299|NARRATOR_TARGET_es|0.75] Miras atrás sobre tu hombro un momento hacia el jardín oscuro bajo lluvia suave. El jardín tibio guarda la vida muy arriba sobre el planeta dormido mientras raíces, aire y agua cuidan cada hoja. Nada entra desde afuera tras la ventana curva.
+[PAUSE|2.5]
+[300|NARRATOR_TARGET_es|0.75] Subes la mirada hacia los paneles altos del techo curvo y ves la noche abierta. Miles de estrellas claras están quietas sobre la línea azul del horizonte. Su luz suave baja entre palmas mojadas y se une con las lámparas cálidas del camino.
+[PAUSE|2.5]
+[301|NARRATOR_TARGET_es|0.75] Detrás de ti, en el centro de los árboles con niebla, suena un toque claro de agua. Una hoja llena suelta su pequeña reserva sobre las piedras abajo. Luego la lluvia vuelve enseguida a su canto igual sobre hojas verdes bajo las estrellas.
+[PAUSE|2.5]
+[302|NARRATOR_TARGET_es|0.75] Quedas quieto junto a la barra lisa y tu vista pasa sin prisa. Tus ojos van del cielo brillante delante al sonido de agua detrás. Las estrellas brillan en silencio allá arriba y la lluvia suena dentro entre las hojas húmedas.
+[PAUSE|2.5]
+[303|NARRATOR_TARGET_es|0.75] Sigues unos pasos más por la madera curva hasta llegar a un rincón protegido junto al cristal. Un techo ancho de madera cubre un espacio tranquilo frente al planeta oscuro. Dentro espera una silla profunda y reclinada para el descanso nocturno.
+[PAUSE|2.5]
+[304|NARRATOR_TARGET_es|0.75] Entras bajo el techo seco de madera y sientes cambiar arriba el sonido de la lluvia. Las gotas tocan suaves las tablas sobre tu cabeza como lluvia en un techo alto. Cojines verdes y una manta doblada de lana invitan a quedar hasta la mañana.
+[PAUSE|2.5]
+[305|NARRATOR_TARGET_es|0.75] Extiendes la mano derecha con calma y paras junto a la entrada del rincón. Tu mano toca la madera seca del poste liso que sostiene el techo. El calor se siente bien en tus dedos cansados después de tocar hojas mojadas y cristal frío.
+[PAUSE|2.5]
+[306|NARRATOR_TARGET_es|0.75] Junto a la silla ancha hay una mesa baja de piedra en sombra suave. Tiene una jarra pequeña de barro y una almohada de algodón con olor a lavanda. Fuera del borde seco, los helechos húmedos tocan la luz cálida y la niebla lenta.
+[PAUSE|2.5]
+[307|NARRATOR_TARGET_es|0.75] Bajas sin prisa sobre el cojín verde y ancho de la silla inclinada. Subes ambos pies al apoyo blando y apoyas los talones en tela suave. Desde este asiento inclinado llenan tu vista las copas con niebla y el cielo estrellado.
+[PAUSE|2.5]
+[308|NARRATOR_TARGET_es|0.75] Apoyas la espalda con comodidad contra el cojín inclinado y te acomodas más hondo. Pones la almohada suave de lavanda justo debajo de tu cuello. Ninguna madera dura toca tus hombros ni tus piernas porque el asiento quita todo el peso.
+[PAUSE|2.5]
+[309|NARRATOR_TARGET_es|0.75] Te mueves apenas una vez hasta quedar centrado y sueltas un suspiro largo al aire tibio. Cojines blandos sostienen todo tu cuerpo desde los hombros hasta los tobillos sin tensión. La silla es blanda y profunda, y el cuerpo descansa aquí.
+[PAUSE|2.5]
+[310|NARRATOR_TARGET_es|0.75] Alcanzas con calma la manta doblada en el brazo de la silla. Abres la manta azul de lana y la pasas suave sobre la cintura, las piernas y los pies. La tela ligera guarda pronto un calor cómodo sobre todo tu cuerpo quieto.
+[PAUSE|2.5]
+[311|NARRATOR_TARGET_es|0.75] Dejas ambas manos abiertas y sueltas sobre la manta y notas tu respiración lenta. El pecho sube y baja sin prisa bajo tus palmas en la medianoche. El aire húmedo del jardín trae olores suaves de flores, piedra mojada y madera dulce.
+[PAUSE|2.5]
+[312|NARRATOR_TARGET_es|0.75] Sientes el calor cómodo bajo la tela y tus codos bajan hacia los cojines laterales. Una manta ligera cubre tus piernas mientras el aire es dulce alrededor de tu cara. La comodidad suave te rodea de cabeza a pies sin ningún peso.
+[PAUSE|2.5]
+[313|NARRATOR_TARGET_es|0.75] Justo fuera del borde seco de madera sigue constante la lluvia nocturna. El agua mantiene un ritmo calmo con cada hoja brillante del jardín. Miles de gotas tocan plantas anchas, bajan por tallos de bambú y corren por piedras oscuras en una sola canción.
+[PAUSE|2.5]
+[314|NARRATOR_TARGET_es|0.75] Escuchas sin buscar una gota sola y dejas que tus ideas se vuelvan suaves. Los pensamientos del día se borran dentro del sonido parejo de la lluvia constante. Tu cara queda suelta y relajada mientras el agua llena cada rincón en paz.
+[PAUSE|2.5]
+[315|NARRATOR_TARGET_es|0.75] Miras quieto pasar gotas pálidas sobre hojas brillantes fuera de la barra seca. La lluvia cae sobre las hojas y el agua corre despacio hacia las raíces profundas. Mientras tanto, una niebla fina deja gotas suaves en la madera junto a tus dedos.
+[PAUSE|2.5]
+[316|NARRATOR_TARGET_es|0.75] Atrás, bajo el árbol ancho en el camino, la luz del jardín empieza a cambiar. El sistema nocturno de la estación baja suave todas las lámparas hacia el descanso. La lámpara de metal queda apenas como una brasa tibia sobre la piedra con musgo.
+[PAUSE|2.5]
+[317|NARRATOR_TARGET_es|0.75] Cuando bajan las luces tibias del jardín hasta el silencio de medianoche, queda otra claridad. Luz de plata de estrellas y brillo azul del planeta llenan el cristal curvo. Hojas y helechos pasan a sombras oscuras junto a reflejos suaves en el suelo.
+[PAUSE|2.5]
+[318|NARRATOR_TARGET_es|0.75] Miras bajar esa luz lejana hasta su brillo más tenue y sientes paz profunda. Tus párpados pesados caen a la mitad sobre tu mirada calma. La lámpara baja su luz tibia mientras la sombra llena el jardín, el musgo y los troncos altos.
+[PAUSE|2.5]
+[319|NARRATOR_TARGET_es|0.75] Sueltas la vista sobre el techo oscuro de hojas y dejas de mirar puntos sueltos. Ni las gotas ni las estrellas piden atención a tus ojos ahora. Cada parte del cuerpo pesa cómoda bajo la lana tibia y el aire fresco de la noche.
+[PAUSE|2.5]
+[320|NARRATOR_TARGET_es|0.75] Entre pestañas casi cerradas, las hojas mojadas se vuelven oscuridad suave con bordes de plata. La estación queda en completo silencio bajo el rumor constante de lluvia en hojas. Nadie camina por los senderos ni suena aviso alguno dentro del jardín dormido.
+[PAUSE|2.5]
+[321|NARRATOR_TARGET_es|0.75] Sin contar horas ni guardar planes para mañana, dejas tranquila tu respiración. Tu respiración sigue el agua suave y los ojos pesan un poco. Cada aire entra limpio y suave, queda un instante y sale despacio sin esfuerzo.
+[PAUSE|2.5]
+[322|NARRATOR_TARGET_es|0.75] Cierras del todo los párpados con calma y entras en el sonido suave de lluvia sobre hojas. Olores ligeros de musgo, hojas verdes y madera seca quedan cerca de tu cara. Nada en el jardín ni en el cielo pide otro pensamiento esta noche.
+[PAUSE|2.5]
+[323|NARRATOR_TARGET_es|0.75] Hundes más la cabeza en la almohada de lavanda y los cojines verdes hasta soltar todo peso. La lluvia sobre el techo baja poco a poco a un susurro fino de niebla. Un calor suave abraza tus pies, manos y hombros bajo la manta ligera.
+[PAUSE|2.5]
+[324|NARRATOR_TARGET_es|0.75] Descansas quieto en el rincón de madera mientras giran estrellas lejanas y la lluvia cuida los árboles. Hojas húmedas, niebla suave y oscuridad tranquila acompañan tu silla hasta el día. Buenas noches, hay paz bajo los árboles y la noche guarda el jardín hasta la mañana.
+[PAUSE|2.5]
 
 ## PLAYLIST_SEQUENCE
 PLAY: ACT_1_THE_HUMID_THRESHOLD, ACT_2_THE_RAIN_CANOPY, ACT_3_THE_WET_PATH (mode=full, repeat=1)
 PLAY: ACT_4_THE_WARM_LAMP_AND_MIST, ACT_5_THE_OUTER_GLASS, ACT_6_REST_UNDER_THE_RAIN (mode=full, repeat=1)
 PLAY: RECALL_1, RECALL_2, RECALL_3 (mode=full, repeat=1)
-PLAY: RECALL_1, RECALL_2, RECALL_3 (mode=target_only, speed_mult=0.85, extra_pause=5.0, repeat=1)
+PLAY: PLOT_TARGET_1, PLOT_TARGET_2, PLOT_TARGET_3 (mode=full, speed_mult=0.82, repeat=1)

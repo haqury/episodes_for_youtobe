@@ -6,11 +6,11 @@
 
 ## BLOCK: ACT_1_THE_LIMESTONE_PATH
 [000|NARRATOR_NATIVE_en|0.88] Let the weight of the day melt smoothly down from your shoulders and sink into the quiet floor beneath you. Unclench your jaw, let both hands rest loose and open, and allow your chest to rise and fall at its own natural pace. Everything that demanded your attention earlier has already closed for the night. Nothing out here asks for hurry, effort, or worry tonight.
-[PAUSE|3.5]
+[PAUSE|2.0]
 [000|NARRATOR_NATIVE_en_scene|0.88] Warm pre-dawn air settles gently across the ancient Yucatán forest, where white limestone paths lead calmly through damp ferns and tall cedar trees. Deep inside the earth ahead, a sacred cenote holds still jade water beneath open sky, and beside its upper terrace waits a low domed steam house warmed by quiet embers. A small amber glow moves softly over wet stone.
-[PAUSE|4.0]
+[PAUSE|2.0]
 [000|NARRATOR_NATIVE_en_lantern|0.88] Most of this quiet walk unfolds slowly in English so your thoughts can drift easily beside the water and warm stone. Now and then, a gentle Spanish phrase enters at an unhurried pace, followed right away by its plain English meaning. Nothing here requires study or memorization, so you can simply listen and settle comfortably toward rest.
-[PAUSE|3.5]
+[PAUSE|2.0]
 [IMAGE|01] First-person night view of a pale limestone path through dark Yucatan jungle ferns under a dim lantern glow, no people
 [001|NARRATOR_NATIVE_en|0.85] You step quietly onto the pale limestone causeway at the quiet edge of Chichén Itzá long before sunrise. Recent evening rain has left the white stone smooth, cool, and faintly gleaming beneath your modest clay lantern. Around both sides of the path, broad forest leaves stand motionless in the mild, humid night. Your footsteps fall softly as the wide trail welcomes you forward.
 [PAUSE|1.5]
@@ -188,7 +188,7 @@
 [057|NARRATOR_TARGET_es|0.75] El vapor llena la cúpula. Sientes un alivio sutil en el pecho.
 [PAUSE|1.5]
 [057|NARRATOR_NATIVE_en_translate|0.82] The steam fills the dome. You feel a subtle relief in your chest.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [058|NARRATOR_NATIVE_en|0.82] Across the curved stone floor, a thin pale ribbon of morning light slips cleanly beneath the woven doorway curtain. Tiny droplets of warm steam pass lazily through that soft beam and shine briefly like drifting silver dust. Beside the low hearth ring, the clay jar of cool herbal water waits patiently within reach. You sit in total stillness, watching the gentle mist turn lazily above your knees.
 [PAUSE|1.5]
 [059|NARRATOR_NATIVE_en|0.82] Fine beads of warm moisture gather quietly along your forearms and forehead like gentle morning dew. Unlike midday heat outdoors, this sheltered steam feels mild, cradling, and deeply restorative. Your back muscles soften against the warm cedar planks until your spine feels long and completely supported. Time stretches effortlessly inside the quiet limestone sanctuary without a single clock or bell.
@@ -198,7 +198,7 @@
 [060|NARRATOR_TARGET_es|0.75] La infusión huele a menta. La calidez envuelve tu espalda.
 [PAUSE|1.5]
 [060|NARRATOR_NATIVE_en_translate|0.82] The infusion smells of mint. Warmth wraps your back.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [061|NARRATOR_NATIVE_en|0.82] Setting the empty gourd gently beside your hip, you rest both forearms lightly along your thighs and close your eyes. Behind dark eyelids, the soft orange glow of the hearth stones softens into warm amber twilight. Sweet copal resin and crushed green herbs blend seamlessly in the quiet air around your cheeks. Each breath seems to reach a little deeper while asking even less effort than before.
 [PAUSE|1.5]
 [062|NARRATOR_NATIVE_en|0.82] High in the center of the stone dome, warm mist curls smoothly along the plaster and collects into silent drops. One drop slides down the curved wall and meets the clean floor without making more sound than a leaf falling on moss. Everything inside the round chamber follows that slow, circular motion. You rest at the quiet center, held safely by ancient stone and gentle warmth.
@@ -208,7 +208,7 @@
 [063|NARRATOR_TARGET_es|0.75] Afuera despierta el bosque. Adentro reina la quietud.
 [PAUSE|1.5]
 [063|NARRATOR_NATIVE_en_translate|0.82] Outside the forest wakes. Inside stillness reigns.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [064|NARRATOR_NATIVE_en|0.82] Raising one hand slowly toward the edge of the stone shelf, you touch a smooth, damp pebble resting beside the clay jar. The stone feels cool compared with the warm air around your wrist, reminding you cleanly of the deep cenote below. Resting your thumb lightly across its rounded face brings a quiet sense of balance. Cool water and warm stone belong peacefully to the same morning.
 [PAUSE|1.5]
 [065|NARRATOR_NATIVE_en|0.82] A gentle yawn rises naturally from deep inside your throat without effort or hurry. Letting your mouth relax softly afterward leaves your jaw and temples completely loose. Fine warm moisture cools lightly across your skin wherever fresh doorway air drifts gently across the floor. Your breathing stays slow, deep, and rhythmic as the second wave of herbal steam begins to thin.
@@ -218,7 +218,7 @@
 [066|NARRATOR_TARGET_es|0.75] El vapor se vuelve suave. La piedra guarda un calor dulce.
 [PAUSE|1.5]
 [066|NARRATOR_NATIVE_en_translate|0.82] The steam becomes gentle. The stone keeps a sweet warmth.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [067|NARRATOR_NATIVE_en|0.82] Dipping two fingers lightly into the cool mint water inside the clay pitcher, you brush a refreshing trace across your collarbone and wrists. That brief cool touch against warm skin feels remarkably clean, gentle, and soothing. Your pulse ticks evenly at your wrist, unhurried as dripping water inside the cenote grotto. Every thought of yesterday's errands drifts easily away into the soft steam.
 [PAUSE|1.5]
 [068|NARRATOR_NATIVE_en|0.82] Sitting tall for a gentle moment on the smooth cedar bench, you roll both shoulders forward once and let them sink peacefully back. Warm plastered limestone catches your shoulder blades like a calm, steady hand supporting your weight. All along your spine, mild warmth meets complete stillness. Only thin wisps of fragrant mist still drift slowly past the glowing hearth ring.
@@ -228,7 +228,7 @@
 [069|NARRATOR_TARGET_es|0.75] La bruma desaparece despacio. Entra una luz pálida por el umbral.
 [PAUSE|1.5]
 [069|NARRATOR_NATIVE_en_translate|0.82] The mist disappears slowly. A pale light enters through the threshold.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [070|NARRATOR_NATIVE_en|0.82] Lifting the dry white cotton wrap resting neatly beside you on the cedar bench, you drape its clean folds lightly across your shoulders. The woven fabric absorbs the mild moisture on your skin immediately, leaving you warm, fresh, and comfortably dry. Resting your hands inside the soft cloth feels simple, cozy, and deeply grounding. You remain seated calmly for three more unhurried breaths.
 [PAUSE|1.5]
 [071|NARRATOR_NATIVE_en|0.82] Looking back once around the curved limestone chamber, you take in the dark quiet stones, the cedar bench, and the small clay jar. Every element inside this ancient sanctuary gave its quiet gift without noise or haste. Cool water, glowing rock, and wild forest leaves worked gently together in silent order. Now soft morning light waits just beyond the woven curtain.
@@ -238,7 +238,7 @@
 [072|NARRATOR_TARGET_es|0.75] Sales del baño de piedra. La mañana es fresca y clara.
 [PAUSE|1.5]
 [072|NARRATOR_NATIVE_en_translate|0.82] You leave the stone bath. The morning is cool and clear.
-[PAUSE|2.5]
+[PAUSE|2.0]
 
 ## BLOCK: ACT_5_THE_HERBAL_STEAM
 [073|NARRATOR_NATIVE_en|0.82] Standing calmly beside the low stone doorway in your clean cotton wrap, you feel cool dawn air brush lightly over your warm skin. After the cozy stillness of the steam vault, every morning scent in the clearing feels remarkably crisp and alive. Wet cedar bark, crushed limestone, and wild mint mingle gently around the terrace. Not a single cloud hides the soft pearl-colored sky above the treetops.
@@ -250,7 +250,7 @@
 [075|NARRATOR_TARGET_es|0.75] El rocío brilla en las hojas. Todo está tranquilo y puro.
 [PAUSE|1.5]
 [075|NARRATOR_NATIVE_en_translate|0.82] The dew shines on the leaves. Everything is calm and pure.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [IMAGE|07] First-person dawn view from a palm-thatched cedar porch with an earthen cup of herbal tea overlooking misty trees and the cenote rim, no people
 [076|NARRATOR_NATIVE_en|0.82] Stepping onto the dry cedar porch, you lower yourself smoothly onto the wide cotton mat facing the misty rim of the cenote. Soft woven fibers cushion your hips and ankles immediately without any stiffness. Folding your legs comfortably beneath the light cotton wrap, you lift the small wooden lid from the earthen cup beside you. Thin warm vapor curls gently upward from dark golden herbal tea.
 [PAUSE|1.5]
@@ -261,7 +261,7 @@
 [078|NARRATOR_TARGET_es|0.75] Contemplas la bruma blanca. Bebes un sorbo tibio y dulce.
 [PAUSE|1.5]
 [078|NARRATOR_NATIVE_en_translate|0.82] You gaze at the white mist. You drink a warm and sweet sip.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [079|NARRATOR_NATIVE_en|0.82] Far off beyond the tall sapodilla canopy, the rising sun sends one gentle amber beam slanted cleanly across the wet treetops. Below that golden rim, the forest floor and cenote hollow stay draped in mild blue shadow. Two quiet doves glide silently across the open sky above the trees without making a sound. Watching their smooth flight makes your eyelids feel pleasantly heavy and relaxed.
 [PAUSE|1.5]
 [080|NARRATOR_NATIVE_en|0.82] Taking another unhurried sip of warm spiced tea, you notice how calm and still your breathing remains from moment to moment. There is no rush to finish the cup or rise from the soft cotton mat. Mild herbal warmth spreads slowly outward from your stomach toward your fingers and toes. Above the stone bathhouse behind you, the last faint thread of white steam fades cleanly into clear air.
@@ -271,7 +271,7 @@
 [081|NARRATOR_TARGET_es|0.75] Apoyas la espalda en la madera. La vista es hermosa y tranquila.
 [PAUSE|1.5]
 [081|NARRATOR_NATIVE_en_translate|0.82] You rest your back on the wood. The view is beautiful and calm.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [082|NARRATOR_NATIVE_en|0.82] Down in the sheltered hollow of the cenote, you imagine the jade green pool resting completely still beneath its drifting veil of mist. Thirteen steps, fifteen upper treads, and smooth mossy limestone hold that secret spring undisturbed below the earth. Even without looking over the edge, you feel its cool, quiet depth holding steady beneath the forest floor. Every step you walked tonight rests peacefully inside memory.
 [PAUSE|1.5]
 [083|NARRATOR_NATIVE_en|0.82] A gentle morning breeze drifts lazily under the palm thatch, lifting one corner of your cotton wrap by half an inch before settling down. It carries the clean scent of damp stone, sweet resin, and warming forest leaves. Your skin feels remarkably fresh, light, and relaxed after the warm bath and cool mountain-fresh water. Nothing on your body feels tense, heavy, or hurried.
@@ -281,7 +281,7 @@
 [084|NARRATOR_TARGET_es|0.75] El resplandor dorado crece suave. Sientes una calma profunda.
 [PAUSE|1.5]
 [084|NARRATOR_NATIVE_en_translate|0.82] The golden glow grows gently. You feel a deep calm.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [085|NARRATOR_NATIVE_en|0.82] Slowly sliding your legs straight out along the wide cotton mat, you let both heels rest side by side on clean woven cloth. Your ankles roll slightly outward in complete relaxation, free of sandals or weight. Both hands settle loosely along your sides, fingertips touching warm dry cotton. Every joint from neck to toes softens naturally into the supportive mat beneath you.
 [PAUSE|1.5]
 [086|NARRATOR_NATIVE_en|0.82] Listening calmly with half-closed eyes, you catch the softest murmur of water dripping somewhere deep inside the cenote grotto. Each small note rises gently through the morning mist and dissolves smoothly into the quiet forest air. Beside the thatched roof post, a distant cricket gives one last soft chirp before resting for the day. Silence settles evenly across stone, leaf, and water.
@@ -291,7 +291,7 @@
 [087|NARRATOR_TARGET_es|0.75] Recuerdas el agua fría y el vapor tibio. Todo está en armonía.
 [PAUSE|1.5]
 [087|NARRATOR_NATIVE_en_translate|0.82] You remember the cold water and the warm steam. Everything is in harmony.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [088|NARRATOR_NATIVE_en|0.82] Drawing the light cotton wrap slightly higher across your chest, you rest your cheek peacefully against the cool linen pillow. Warmth from the stone bath still lingers mildly inside your limbs while crisp morning air cools your forehead gently. That balanced feeling holds you suspended between calm wakefulness and easy rest. Every muscle stays quiet, heavy, and completely at ease.
 [PAUSE|1.5]
 [089|NARRATOR_NATIVE_en|0.82] Faint golden light filters warmly through the edge of the woven palm roof, painting soft amber lines across the cedar planks. You let your eyes stay gently closed, holding only the soft afterimage of mist, jade stone, and warm rising steam. Outside, the ancient white limestone road lies empty and peaceful under morning trees. Inside your sheltered porch, deep rest unfolds naturally.
@@ -301,7 +301,7 @@
 [090|NARRATOR_TARGET_es|0.75] Cierras los ojos en paz. El descanso llega suave y hondo.
 [PAUSE|1.5]
 [090|NARRATOR_NATIVE_en_translate|0.82] You close your eyes in peace. Rest arrives gentle and deep.
-[PAUSE|2.5]
+[PAUSE|2.0]
 
 ## BLOCK: ACT_6_DAWN_REST_AND_STILLNESS
 [091|NARRATOR_NATIVE_en|0.82] Beneath the quiet palm thatch, morning stillness deepens smoothly until even the faintest forest breeze settles flat across the leaves. Your body rests heavy and warm along the clean cotton mat, supported cleanly from heels to shoulders. Through closed eyelids, soft dawn light looks only like a gentle amber veil without sharp edges. Every sound from the Yucatán clearing softens into distant calm.
@@ -313,7 +313,7 @@
 [093|NARRATOR_TARGET_es|0.75] El estanque sigue quieto. Tu aliento fluye lento y tranquilo.
 [PAUSE|1.5]
 [093|NARRATOR_NATIVE_en_translate|0.82] The pool remains still. Your breath flows slow and calm.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [094|NARRATOR_NATIVE_en|0.82] Beside your quiet mat, the round stone dome of the steam house grows gradually cool and silent under the growing morning sun. White ash rests softly over sleeping hearth rocks while faint mint scent lingers along the curved threshold. Everything inside the sanctuary stays tidy, dry, and undisturbed. You rest cleanly outside in mild shade, wrapped safely in soft woven cotton.
 [PAUSE|1.5]
 [095|NARRATOR_NATIVE_en|0.82] Far overhead through tall cedar crowns, golden morning clouds drift too slowly to notice any motion at all. Down on the sheltered stone porch, shadow stays cool, mild, and extraordinarily restful against your skin. A faint trace of sweet honey and cinnamon lingers peacefully at the edge of your taste from the clay bowl. Your open palms rest lightly along the woven mat as quiet morning settles cleanly.
@@ -323,7 +323,7 @@
 [096|NARRATOR_TARGET_es|0.75] Olvidas toda prisa. Solo queda la calma de la mañana.
 [PAUSE|1.5]
 [096|NARRATOR_NATIVE_en_translate|0.82] You forget all hurry. Only the calm of morning remains.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [097|NARRATOR_NATIVE_en|0.82] Along the curved border of the Sacred Cenote, hanging fig roots stay completely motionless above the clear jade surface. Morning mist thins quietly into pale transparent ribbons that lift cleanly above the mossy stone rim and vanish. Nothing ripples the dark green depth waiting calmly below the forest floor. Your heartbeat matches that deep, unbroken stillness without a single hurried pulse.
 [PAUSE|1.5]
 [098|NARRATOR_NATIVE_en|0.82] Resting your cheek a little deeper against the cool linen pillow, you feel your breathing grow quieter and nearly effortless. Each inhale enters like cool forest air. Each exhale leaves like soft warm vapor fading into morning light. Your ribs barely need to lift as calm sleep draws smoothly closer. Every limb rests comfortably anchored along the dry cedar porch.
@@ -333,7 +333,7 @@
 [099|NARRATOR_TARGET_es|0.75] El santuario está en silencio. Tu cuerpo descansa sin peso.
 [PAUSE|1.5]
 [099|NARRATOR_NATIVE_en_translate|0.82] The sanctuary is in silence. Your body rests without weight.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [100|NARRATOR_NATIVE_en|0.82] Soft morning warmth touches only the outer edge of the thatched roof, leaving your shaded mat pleasantly cool and still. A faint, sweet trace of copal resin drifts peacefully past once more and melts cleanly away. Both knees, calves, and ankles stay completely loose and heavy along the woven cloth. There is nowhere left to climb, pour, or explore tonight.
 [PAUSE|1.5]
 [101|NARRATOR_NATIVE_en|0.82] In the quiet half-dream of early dawn, the cool green cenote and the warm stone bath seem to blend into one peaceful place. Cool clarity washes away fatigue while gentle warmth wraps softly around your spine and shoulders. Both gifts remain calmly inside you long after stepping away from the hearth. You float lightly inside that restful stillness as morning deepens outside.
@@ -343,7 +343,7 @@
 [102|NARRATOR_TARGET_es|0.75] Todo parece eterno y sereno. Respiras en profunda paz.
 [PAUSE|1.5]
 [102|NARRATOR_NATIVE_en_translate|0.82] Everything seems eternal and serene. You breathe in deep peace.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [103|NARRATOR_NATIVE_en|0.82] Your fingers stay completely still along the soft folds of the white cotton wrap, relaxed down to the tips. Warmth lingers gently around your chest while cool, fresh morning air keeps your brow calm and clear. Beneath the thatched roof, nothing disturbs the steady, soothing hush of the forest terrace. Your breath moves smoothly on its own without your needing to guide it.
 [PAUSE|1.5]
 [104|NARRATOR_NATIVE_en|0.82] High above the trees, the bright dawn sky holds soft blue stillness above the hidden cenote and silent steam house. Down on the dry cedar platform, you stay sheltered in mild shade, warm from stone and refreshed by clear water. All the images of the path, stairs, jade pool, and fragrant mist soften gently into quiet sleep. Nothing remains undone anywhere around you.
@@ -353,7 +353,7 @@
 [105|NARRATOR_TARGET_es|0.75] La mente queda tranquila. Duermes bajo el cielo suave.
 [PAUSE|1.5]
 [105|NARRATOR_NATIVE_en_translate|0.82] The mind becomes calm. You sleep beneath the gentle sky.
-[PAUSE|2.5]
+[PAUSE|2.0]
 [106|NARRATOR_NATIVE_en|0.82] Soft cotton, warm cedar planks, and mild morning shadow cradle your resting body with quiet, dependable ease. Far below the mossy rim, the Sacred Cenote stays dark, cool, and glassy inside ancient limestone walls. Beside the terrace, the round stone bathhouse sleeps quietly beneath its fading wisps of mint steam. Everything across the sanctuary shares one unbroken rhythm of rest.
 [PAUSE|1.5]
 [107|NARRATOR_NATIVE_en|0.82] Breathing slows once more until each gentle exhale feels long, soft, and completely unforced. No stray sound rises from the white path, the tall trees, or the still underground spring. Your eyelids rest light and calm across dark peace, undisturbed by light or thought. Sleep settles smoothly over the ancient stones and gently around you.
@@ -363,7 +363,7 @@
 [108|NARRATOR_TARGET_es|0.75] Reina el silencio en el santuario. Descansas en paz profunda.
 [PAUSE|1.5]
 [108|NARRATOR_NATIVE_en_translate|0.82] Silence reigns in the sanctuary. You rest in deep peace.
-[PAUSE|2.5]
+[PAUSE|2.0]
 
 ## BLOCK: RECALL_1
 [IMAGE|01] First-person night view of a pale limestone path through dark Yucatan jungle ferns under a dim lantern glow, no people

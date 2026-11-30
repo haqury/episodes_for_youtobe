@@ -10,7 +10,7 @@
 
 ### Description
 
-Orbital Greenhouse in Night Rain. Мягкий искусственный дождь по листьям. A quiet night for simple Spanish.
+Orbital Greenhouse in Night Rain. Soft midnight rain on broad leaves inside a quiet orbital garden for learning simple Spanish while resting.
 
 ### Tags
 
