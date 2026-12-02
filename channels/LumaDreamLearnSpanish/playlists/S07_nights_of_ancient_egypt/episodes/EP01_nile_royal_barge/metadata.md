@@ -18,12 +18,19 @@ ancient egypt sleep story, history for sleep, the nile royal barge, learn spanis
 
 ### Thumbnail brief
 
-- Visual: First-person night view from the carved cedar deck of a royal Egyptian barge looking past glowing alabaster oil bowls and the linen sail toward a sandstone temple on the moonlit Nile.
-- Top header line (gold uppercase with thin gold divider line beneath, matching channel template): `LEARN SPANISH WHILE YOU SLEEP`
-- Thumbnail questions directly beneath the divider (1–2, large clean serif text in the dark upper-left sky zone):
+- Top header line on all 3 A/B variants (gold uppercase with thin gold divider line beneath, matching channel template): `LEARN SPANISH WHILE YOU SLEEP`
+- **Option 1 (`thumbnail.jpg`) — Royal Deck & Sail:** First-person night view from the carved cedar deck looking past glowing alabaster oil bowls and the linen sail toward a sandstone temple on the moonlit Nile.
   1. `ZERO IRON NAILS – HOW?`
   2. `HOW DID THEY SAIL UPSTREAM?`
-  *(Both answered in the first 15–30 minutes: `004` northern wind vs. Nile current, `010`–`011` Byblos cedar joined with wooden pegs and swelling flax rope.)*
+  *(Answered in `ACT_1`: `004` northern wind vs. Nile current, `011` wooden pegs and swelling flax cordage.)*
+- **Option 2 (`thumbnail_v2.jpg`) — Nilometer Quay & Cedar Hull:** Night Karnak sandstone quay beside stepped Nilometer water marks, papyrus, oil lamp, and rope-lashed cedar hull.
+  1. `16 CUBITS OR FAMINE?`
+  2. `800 MILES FOR CEDAR – WHY?`
+  *(Answered in `ACT_1`: `006` 16 vs. 12 cubits on the Nilometer, `010` cedar hauled 800 miles from Byblos.)*
+- **Option 3 (`thumbnail_v3.jpg`) — Temple Pylons & Starry Sky:** View from the barge rail across the Nile toward 100-foot sandstone temple pylons, sphinxes, and glowing bronze oil bowls beneath bright stars.
+  1. `36 STARS = 1 NIGHT CLOCK?`
+  2. `134 COLUMNS IN DARKNESS?`
+  *(Answered in `ACT_3`–`ACT_4`: `051` 36 decan star groups, `057` hypostyle hall of 134 unlit lotus columns.)*
 
 ## Russian Metadata
 
