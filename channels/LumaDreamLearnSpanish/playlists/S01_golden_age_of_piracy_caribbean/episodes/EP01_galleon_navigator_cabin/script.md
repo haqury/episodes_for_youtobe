@@ -14,7 +14,11 @@
 [IMAGE|01] First-person night view through an open oak cabin door with an iron latch into a warm candlelit wooden ship cabin, no people
 [001|NARRATOR_NATIVE_en|0.85] You stand on the aft quarterdeck planks of a seventeenth-century Spanish galleon gliding westward along the Caribbean treasure route. Overhead, clear southern stars shine calmly above the dark mizzen canvas. Ahead at the stern sits the open oak doorway of the navigator's cabin. Warm beeswax candlelight spills softly across the timber threshold into the night.
 [PAUSE|1.5]
-[IMAGE|01.1] From 01, subtle leftward shift on the dark quarterdeck planks revealing the hooded binnacle glow and a distant lone helmsman silhouette seen from behind beside the open candlelit oak cabin doorway
+[IMAGE|01.1] From 01
+KEEP: open oak cabin doorway, forged-iron latch, raised timber coaming, warm candlelit wooden cabin interior with floorboards and side table, dark quarterdeck planks, same oil painting brushwork and candlelight, no text
+CAMERA: pan left 6%
+ADD: hooded wooden binnacle glow and one distant night helmsman silhouette seen from behind at the whipstaff
+WHERE: far left open quarterdeck edge beyond the doorway timber frame, never covering the open oak door, iron latch, or lit cabin interior
 [002|NARRATOR_NATIVE_en|0.85] A few paces to your left beside the hooded binnacle box, a lone night helmsman stands calmly seen from behind. Both hands rest steadily on the polished oak whipstaff guiding the deep rudder below. Not a word crosses the open deck as steady trade air holds the sails full. The tropical night wraps the whole vessel in quiet balance.
 [PAUSE|1.5]
 [002|NARRATOR_TARGET_es|0.78] La noche es tranquila y suave.
@@ -23,7 +27,11 @@
 [PAUSE|1.5]
 [003|NARRATOR_NATIVE_en|0.85] Built from seasoned oak and tropical cedar over one hundred feet from stem to stern, the wide galleon carries hundreds of tons effortlessly over long swells. Heavy tarred hemp shrouds hum softly in the warm breeze without slapping the masts. Clean salt water washes gently along the lower hull planks. Walking down the deck feels solid and unhurried.
 [PAUSE|1.5]
-[IMAGE|01.2] From 01.1, two slow steps closer to the open oak cabin doorway, bringing the raised timber coaming, heavy forged-iron latch, crisp floorboards, and warm candlelit corner of a side table inside into sharper focus
+[IMAGE|01.2] From 01
+KEEP: open oak cabin doorway, forged-iron latch, raised timber coaming, warm beeswax candlelit cabin floorboards, side table corner, dark deck planks, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 14%
+ADD: none
+WHERE: none
 [004|NARRATOR_NATIVE_en|0.85] Drawing two slow steps closer to the open oak doorway, you notice the raised timber coaming built to keep deck spray outside. Through the doorway frame, warm amber glow reveals crisp floorboards, a corner berth, and the corner of a side table. A heavy forged-iron latch rests easily against the thick wooden panel. The quiet cabin waits inside.
 [PAUSE|1.5]
 [005|NARRATOR_NATIVE_en|0.85] Pausing beside coiled hemp halyards and a strapped oak water cask near the doorway, you feel how mild the evening breeze remains out here. Warm ocean air dries any lingering salt dampness along the carved teak rails. Behind you, dark swells murmur evenly below the carved wooden stern gallery. Nothing rushes across open tropical water tonight.
@@ -32,13 +40,21 @@
 [PAUSE|1.5]
 [005|NARRATOR_NATIVE_en_translate|0.85] The wind of the sea is warm.
 [PAUSE|1.5]
-[IMAGE|01.3] From 01.2, close threshold view beside coiled hemp halyards and a strapped oak water cask with the cool iron latch within arm's reach and warm cedarwood interior opening indoors
+[IMAGE|01.3] From 01
+KEEP: open oak cabin doorway, forged-iron latch, raised timber coaming, warm candlelit wooden cabin interior, floorboards, side table corner, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 22%
+ADD: one neat coil of hemp halyard rope and a low strapped oak water cask
+WHERE: lower right outer deck planks right beside the doorway jamb, never blocking the threshold coaming, iron latch, or lit interior view
 [006|NARRATOR_NATIVE_en|0.85] Reaching out lightly, you rest one palm against the cool iron latch beside the oak doorway. Your leather boots step over the low timber threshold onto wide floorboards worn smooth by decades of quiet watches. Instantly, the sheltered air inside feels calmer than the open quarterdeck behind you. Dry cedarwood and warm beeswax welcome you cleanly indoors.
 [PAUSE|1.5]
 [IMAGE|02] First-person night view of a hanging brass lantern glowing over curved timber hull ribs, bookshelves, sea chart, and hourglass, no people
 [007|NARRATOR_NATIVE_en|0.85] Reaching back with one arm, you swing the heavy oak door inward on silent, well-oiled iron hinges until the latch clicks softly home. Turning inward, you raise your eyes to curved timber hull ribs arching gracefully overhead. Built-in bookshelves and tidy wooden lockers curve along the side walls. Above a side desk, a hanging brass lantern casts warm light.
 [PAUSE|1.5]
-[IMAGE|02.1] From 02, closed heavy vertical oak door behind with tidy cedar lockers holding rolled charts and coiled twine along the bulkhead under soft amber lantern glow
+[IMAGE|02.1] From 02
+KEEP: hanging brass lantern, curved timber hull ribs, built-in bookshelves, side desk with sea chart and hourglass, cedar paneling, same oil painting brushwork and candlelight, no text
+CAMERA: pan left 8%
+ADD: neat rolled paper charts and one small coil of thin twine resting on a lower locker ledge
+WHERE: far left lower cedar locker shelf below the bookshelves, never covering the hanging lantern, sea chart, hourglass, or hull ribs
 [008|NARRATOR_NATIVE_en|0.85] Resting two fingers lightly against the solid vertical planks of the closed door, you feel how neatly every timber joint seals out deck drafts. Far below the heavy flooring, deep Caribbean water glides continuously past the oak rudder. Thick seasoned planks hold gentle warmth inside the sheltered cabin. Outside noise stays completely separated from this quiet room.
 [PAUSE|1.5]
 [008|NARRATOR_TARGET_es|0.78] La puerta de madera está cerrada.
@@ -47,10 +63,18 @@
 [PAUSE|1.5]
 [009|NARRATOR_NATIVE_en|0.85] High above the deck ceiling, two clear, muffled strokes of the quarterdeck ship's bell chime softly across the night watch. A watchman up on deck has just turned the half-hour sandglass cleanly over without a single shouted word. Down here, neat rolled charts and coiled twine rest undisturbed along cedar lockers. That gentle bell marks calm human presence nearby.
 [PAUSE|1.5]
-[IMAGE|02.2] From 02.1, closer view along the curved starboard cedar hull ribs fastened with wooden treenails and a folded wool coat swaying half an inch on a brass peg
+[IMAGE|02.2] From 02
+KEEP: hanging brass lantern, curved starboard timber hull ribs with wooden treenails, bookshelves, side desk, sea chart, hourglass, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 10%
+ADD: one folded dark wool coat hanging gently on a small brass wall peg
+WHERE: right outer vertical rib edge beside the bookshelves, never covering the desk, sea chart, hourglass, or hanging lantern
 [010|NARRATOR_NATIVE_en|0.85] Brushing your knuckles lightly along the curved starboard hull ribs, you feel smooth dry grain fastened with wooden treenails rather than rusting iron bolts. Years of careful beeswax polishing give the cedar paneling a rich copper warmth. A folded wool coat sways half an inch on a brass peg. Dry paper, salt air, and honeyed wax mingle cleanly.
 [PAUSE|1.5]
-[IMAGE|02.3] From 02.2, upward tilt toward the four-sided brass lantern hanging from the center deck beam on a short iron chain, a steady beeswax teardrop flame casting soft honeyed shadows across ceiling planks
+[IMAGE|02.3] From 02
+KEEP: four-sided hanging brass lantern on its iron chain, steady beeswax flame, curved ceiling deck beam and hull ribs, bookshelves below, same oil painting brushwork and candlelight, no text
+CAMERA: tilt up 10%
+ADD: none
+WHERE: none
 [011|NARRATOR_NATIVE_en|0.85] At the center deck beam overhead, a four-sided brass lantern hangs from a curved bracket on a short iron chain. Inside thick beveled panes, a tall beeswax candle holds one calm teardrop flame. Protected from passing sea drafts by its brass frame, the candle burns steady and bright. Warm golden light spreads calmly down across the middle floor.
 [PAUSE|1.5]
 [011|NARRATOR_TARGET_es|0.78] La vela da una luz cálida.
@@ -68,10 +92,18 @@
 [PAUSE|1.5]
 [014|NARRATOR_NATIVE_en_translate|0.85] The table is large and steady.
 [PAUSE|1.5]
-[IMAGE|03.1] From 03, closer angled view of the beveled mahogany table rim studded with tiny flush brass nail heads and one cream vellum corner pinned flat beneath a turned brass weight
+[IMAGE|03.1] From 03
+KEEP: wide mahogany chart table, unrolled Caribbean sea chart, four brass corner weights, wooden parallel ruler, quill, dark paned stern windows behind, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 12%
+ADD: tiny flush brass nail heads spaced cleanly along the beveled mahogany edge
+WHERE: front beveled mahogany table rim nearest the viewer, never covering the unrolled chart, brass weights, ruler, quill, or stern windows
 [015|NARRATOR_NATIVE_en|0.85] Resting on all four corners of the cream parchment sheet sit small turned brass weights engraved with quiet lifting rings. In humid tropical cabin air, heavy goat-skin vellum and cotton rag paper curl tight unless pinned flat from corner to corner. You lift one dense cylinder in your palm for a breath. Setting it smoothly back flattens the clean parchment edge.
 [PAUSE|1.5]
-[IMAGE|03.2] From 03.1, leaning gently closer over fine sepia-ink coastlines of Cuba and Hispaniola, miniature fathom numerals, pale blue lagoon washes, and the hinged mahogany parallel ruler
+[IMAGE|03.2] From 03
+KEEP: wide mahogany table, unrolled Caribbean sea chart with sepia coastlines, four brass weights, hinged wooden parallel ruler, quill, stern windows, same oil painting brushwork and candlelight, no text
+CAMERA: tilt down 8%
+ADD: none
+WHERE: none
 [016|NARRATOR_NATIVE_en|0.85] Leaning gently closer, you trace fine sepia-ink coastlines curving around Cuba, Hispaniola, and the southern Tierra Firme shores. Neat miniature numerals note safe anchorage depths in fathoms beside coral banks. Pale blue watercolor washes separate quiet coastal lagoons from deep indigo ocean. Beside the chart rests a hinged mahogany parallel ruler worn pale along its smooth sliding edge.
 [PAUSE|1.5]
 [017|NARRATOR_NATIVE_en|0.85] Standing calmly beside the mahogany chart desk at the center of the floor, you notice how deep the stillness inside the cabin has grown. Even high yardarms and heavy rigging above sound distant and muffled through thick oak beams. Only a patient rustle of deep ocean glides past the planking beneath your boots. The candle flame stays completely steady.
@@ -80,7 +112,11 @@
 [PAUSE|1.5]
 [017|NARRATOR_NATIVE_en_translate|0.85] There is silence in the cabin.
 [PAUSE|1.5]
-[IMAGE|03.3] From 03.2, mahogany parallel ruler lifted slightly beside the lower-right parchment margin pointing toward the ornate painted compass rose and waiting carved oak navigator chair
+[IMAGE|03.3] From 03
+KEEP: wide mahogany table, unrolled sea chart, four brass weights, hinged mahogany parallel ruler, quill, dark paned stern windows, same oil painting brushwork and candlelight, no text
+CAMERA: pan right 8%
+ADD: carved oak back corner of the navigator chair beside the lower-right desk edge
+WHERE: far lower-right floor space beside the table corner, never covering the unrolled chart, compass rose margin, ruler, or stern windows
 [018|NARRATOR_NATIVE_en|0.85] Lifting one polished bar of the mahogany parallel ruler half an inch, you let it settle back against the wood with a soft dry tap. Shifting your eyes toward the lower right corner of the parchment, you spot an ornate painted compass rose. The carved leather navigator's seat waits right beside the table corner. Everything sits neatly ready for calm review.
 [PAUSE|1.5]
 
@@ -88,14 +124,22 @@
 [IMAGE|04] First-person night view of a painted compass rose on an open chart, brass dividers, candlestick, and a carved oak leather navigator chair, no people
 [019|NARRATOR_NATIVE_en|0.85] Focusing on the lower margin of the chart, you trace an ornate compass rose painted in faded crimson, slate blue, and warm gold leaf. Spanish sea charts divide the horizon into thirty-two fine wind lines radiating across the parchment like spokes of a wheel. Matching a ruler to one straight line lets pilots hold a steady compass bearing. Dark ink lines cross open paper calmly.
 [PAUSE|1.5]
-[IMAGE|04.1] From 04, stepping around the table corner and settling lower into the brass-tacked dark leather seat of the carved oak chair facing the open parchment edge
+[IMAGE|04.1] From 04
+KEEP: open sea chart with painted compass rose, curved brass dividers, tall candlestick, carved oak leather navigator chair with brass tacks, mahogany desk, same oil painting brushwork and candlelight, no text
+CAMERA: zoom out 8%
+ADD: none
+WHERE: none
 [020|NARRATOR_NATIVE_en|0.85] Stepping around the corner of the table, you draw back the heavy carved oak chair a few inches across smooth pine planks. Dark leather padded along its wide seat shines softly where brass tacks border the edge. You settle slowly onto the supple cushion and let your back rest against curved oak. Your forearms reach the table edge easily.
 [PAUSE|1.5]
 [020|NARRATOR_TARGET_es|0.78] La silla está cerca de la mesa.
 [PAUSE|1.5]
 [020|NARRATOR_NATIVE_en_translate|0.85] The chair is near the table.
 [PAUSE|1.5]
-[IMAGE|04.2] From 04.1, close seated desk view of the curved brass dividers resting beside a dark wax seal and tall beeswax candlestick along the mahogany chart border
+[IMAGE|04.2] From 04
+KEEP: open sea chart with painted compass rose, curved brass dividers, tall glowing beeswax candlestick, carved oak chair arm, mahogany desk surface, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 14%
+ADD: one small dark red wax seal resting flat beside the parchment margin
+WHERE: narrow strip of bare mahogany right beside the brass dividers, never covering the painted compass rose, candlestick, or carved chair
 [021|NARRATOR_NATIVE_en|0.85] Beside the painted wind rose rest curved brass dividers and a single tall candlestick casting amber light across the chart. With one smooth hinge, you walk the metal tips across miles of open parchment. Seventeenth-century galleons sailed without a working sea clock, because mechanical springs and pendulums jammed in humid swells. East-west longitude stayed a careful estimate by speed and time.
 [PAUSE|1.5]
 [022|NARRATOR_NATIVE_en|0.85] Setting the slender brass dividers cleanly beside a small dark wax seal on the mahogany border, you pause for a quiet breath. High above the ceiling beams on the open quarterdeck, a single slow boot-step shifts calmly near the aft rail as the midnight lookout changes station. Down inside the warm cabin, candlelight stays completely undisturbed. Calm shadows guard quiet ink and vellum.
@@ -106,13 +150,21 @@
 [PAUSE|1.5]
 [023|NARRATOR_NATIVE_en_translate|0.85] The old map is open.
 [PAUSE|1.5]
-[IMAGE|04.3] From 04.2, shifting gaze rightward past the painted coastlines of Cuba and Hispaniola toward gleaming oiled brass hinges, green cloth holders, and cedar boxes along the starboard rim
+[IMAGE|04.3] From 04
+KEEP: open sea chart, painted compass rose, brass dividers, candlestick, carved oak leather chair, mahogany table, same oil painting brushwork and candlelight, no text
+CAMERA: pan right 10%
+ADD: small closed cedarwood instrument case with oiled brass clasp and green cloth holder
+WHERE: far right starboard border of the tabletop past the chart edge, never covering the compass rose, dividers, candlestick, or chair
 [024|NARRATOR_NATIVE_en|0.85] Shifting your gaze smoothly past the unrolled chart edge toward your right elbow, you meet the gleam of polished working brass. Cedarwood boxes, oiled hinges, and green cloth holders sit neatly side by side along the starboard border. Warm candlelight catches curved rims without glaring into your eyes. Each sea instrument rests quietly within easy arm's reach.
 [PAUSE|1.5]
 [IMAGE|05] First-person night view of a brass gimbaled compass inside an open green-lined cedarwood box beside a warm lantern, no people
 [025|NARRATOR_NATIVE_en|0.85] Right beside your arm sits an open cedarwood box lined in deep green baize cloth beside a warm oil lantern. Inside hangs a round brass compass suspended between two nested metal rings pivoted at right angles. Those twin gimbal rings cancel both sideways roll and forward pitch across every wave. Even when the deck tilts smoothly, the painted card stays flat.
 [PAUSE|1.5]
-[IMAGE|05.1] From 05, closer downward look into the beveled crystal glass bowl of the brass compass where a silver-tipped needle holds steady beneath the golden fleur-de-lis
+[IMAGE|05.1] From 05
+KEEP: open green-baize-lined cedarwood box, brass gimbaled compass with beveled crystal glass and silver-tipped needle, warm oil lantern, mahogany tabletop, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 14%
+ADD: none
+WHERE: none
 [026|NARRATOR_NATIVE_en|0.85] Leaning closely over the beveled crystal glass, you watch the dark compass card float calm and level inside its brass bowl. A slender silver-tipped needle holds steady beneath the painted golden fleur-de-lis. Warm lantern glow slides slowly across the curved glass lid without shaking the pointer inside. The metal needle keeps true north watch across dark water.
 [PAUSE|1.5]
 [026|NARRATOR_TARGET_es|0.78] La brújula apunta al norte.
@@ -121,7 +173,11 @@
 [PAUSE|1.5]
 [027|NARRATOR_NATIVE_en|0.85] Experienced Spanish navigators watched this quiet glass dial closely every twilight, tracking tiny shifts between magnetic north and true Pole Star north. Across open Atlantic and Caribbean waters, magnetic declination crept smoothly several degrees east or west from cape to island. Correcting that slow drift kept every long ocean crossing orderly and safe. Today the needle sits dead steady.
 [PAUSE|1.5]
-[IMAGE|05.2] From 05.1, shifting gaze just behind the green-lined box to a compact mahogany chest with its flat wooden lid slid open, revealing coiled beeswaxed sounding line and a tallow-cupped lead weight
+[IMAGE|05.2] From 05
+KEEP: open green-lined cedarwood compass box, brass gimbaled compass, warm oil lantern, mahogany tabletop, same oil painting brushwork and candlelight, no text
+CAMERA: pan right 9%
+ADD: compact mahogany chest with flat sliding lid slightly ajar showing coiled beeswaxed hemp line and a small lead sounding weight
+WHERE: rear right mahogany table space behind the green-lined compass box, never covering the gimbaled compass, cedar box, or lantern
 [028|NARRATOR_NATIVE_en|0.85] Just behind the green-lined compass box rests a compact mahogany chest fitted with a flat wooden sliding lid. Inside lie neat coils of beeswaxed hemp sounding line and a slender lead weight cupped for tallow at its base. Pilots lowered that weight down into shallow coral passes to read depth and sandy seabed before dusk. Beeswax and cedar rise softly inside.
 [PAUSE|1.5]
 [029|NARRATOR_NATIVE_en|0.85] Sliding the flat wooden lid smoothly back into its grooved rim, you leave the waxed cordage coiled neatly in shelter. Your palm lingers for a calm second across the satin grain. No rough seam or loose splinter meets your fingertips anywhere along the lid. Closing the small box leaves the right side of the tabletop tidy and peaceful.
@@ -130,20 +186,32 @@
 [PAUSE|1.5]
 [029|NARRATOR_NATIVE_en_translate|0.85] The box is of smooth wood.
 [PAUSE|1.5]
-[IMAGE|05.3] From 05.2, mahogany chest lid slid smoothly closed again as gaze lifts calmly toward the dark horizontal planking of the starboard bulkhead with leather straps and aged brass
+[IMAGE|05.3] From 05
+KEEP: open green-lined cedarwood compass box, brass gimbaled compass, warm oil lantern, mahogany desk rim, same oil painting brushwork and candlelight, no text
+CAMERA: tilt up 10%
+ADD: none
+WHERE: none
 [030|NARRATOR_NATIVE_en|0.85] Lifting your eyes beyond the open cedar compass box and warm lantern flame, you turn calmly toward the starboard bulkhead beside the chart desk. Against the dark horizontal planking stand the cabin's instruments of time and starlight. Beeswax light washes gently across leather straps, turned oak posts, and dull aged brass. Every piece keeps silent watch along the wall.
 [PAUSE|1.5]
 [IMAGE|06] First-person night view of a tall oak and leather hourglass beside a hanging brass astrolabe on a wooden bulkhead, no people
 [031|NARRATOR_NATIVE_en|0.85] First beside a rolled chart rests a tall thirty-minute sandglass framed in turned oak pillars and riveted leather bands. Sea galleons turned these half-hour glasses forty-eight times each day, striking eight ship's bells per four-hour watch. Smaller thirty-minute tubes kept fine crushed eggshell or marble sand bone-dry instead of clogging in sea humidity. Every minute drops softly in oak and glass.
 [PAUSE|1.5]
-[IMAGE|06.1] From 06, closer view of the narrow glass waist inside turned oak pillars and riveted leather bands with a whisper-thin stream of pale sand falling silently into a soft cone below
+[IMAGE|06.1] From 06
+KEEP: tall oak and leather thirty-minute hourglass, narrow glass waist with pale falling sand, hanging pierced brass astrolabe, dark cedar bulkhead planking, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 12%
+ADD: none
+WHERE: none
 [032|NARRATOR_NATIVE_en|0.85] Watching the narrow glass waist inside its oak posts, you follow a whisper-thin stream of pale sand falling into a soft cone below. No ticking brass gear or noisy spring strikes anywhere inside the quiet room. Gravity pulls each grain steadily down through clean air while the vessel glides on. Silent falling sand measures calm minutes without hurry.
 [PAUSE|1.5]
 [032|NARRATOR_TARGET_es|0.78] El reloj de arena es silencioso.
 [PAUSE|1.5]
 [032|NARRATOR_NATIVE_en_translate|0.85] The hourglass is silent.
 [PAUSE|1.5]
-[IMAGE|06.2] From 06.1, shifting slightly to the heavy five-pound pierced cast-brass mariner's astrolabe hanging from a worn leather loop beside engraved degree markings and a triangular cedar quadrant
+[IMAGE|06.2] From 06
+KEEP: tall oak and leather hourglass, hanging pierced cast-brass mariner's astrolabe on leather loop, wooden bulkhead planking, same oil painting brushwork and candlelight, no text
+CAMERA: pan right 8%
+ADD: two small leather navigation manuals behind a low wooden shelf lip and a triangular cedar quadrant with brass plumb weight
+WHERE: lower right shelf space beneath the hanging astrolabe, never covering the hourglass or pierced brass astrolabe ring
 [033|NARRATOR_NATIVE_en|0.85] Beside the hourglass hangs a heavy cast-brass mariner's astrolabe suspended from a worn leather loop on the bulkhead. Solid shore discs would catch sea gales like a sail and swing wildly. Shipwrights cast this five-pound ring thick in solid brass with wide open cutouts. Wind blows straight through those holes while gravity holds the heavy instrument plumb on rolling decks.
 [PAUSE|1.5]
 [034|NARRATOR_NATIVE_en|0.85] Steadying the cool pierced ring lightly with two fingers, you trace fine degree numbers engraved neatly around its upper rim. Sighting noon sun or Polaris through twin pinholes along the turning pointer bar kept latitude within about one degree. Beside it sit leather navigation manuals behind a wooden lip. A triangular cedar quadrant with its plumb weight rests nearby.
@@ -154,7 +222,11 @@
 [PAUSE|1.5]
 [035|NARRATOR_NATIVE_en_translate|0.85] The metal is cold and clean.
 [PAUSE|1.5]
-[IMAGE|06.3] From 06.2, stepping calmly back from the warm antique brass sheen along the bulkhead toward the nearer corner of the mahogany table and dark wool mat in steady candlelight
+[IMAGE|06.3] From 06
+KEEP: tall oak and leather hourglass, hanging brass astrolabe, dark cedar bulkhead planking, same oil painting brushwork and candlelight, no text
+CAMERA: zoom out 12%
+ADD: dark woven wool mat corner at the nearer edge of the mahogany table
+WHERE: lower left foreground below the bulkhead shelf, never covering the hourglass or hanging astrolabe
 [036|NARRATOR_NATIVE_en|0.85] Stepping slightly back from the bulkhead shelf, you return smoothly to the nearer edge of the mahogany chart table. Directly before you wait the green soapstone inkwell, pale seabird quill, and thick leather-bound ship's logbook resting on a dark wool mat. Candlelight settles steadily over the simple writing tools. Quiet evening order welcomes you back to the desk.
 [PAUSE|1.5]
 
@@ -172,7 +244,11 @@
 [PAUSE|1.5]
 [040|NARRATOR_NATIVE_en|0.85] Just beyond the thick leather book sits a small round brass shaker filled with fine dry blotting sand. After every log entry, Spanish scribes dusted mineral grit lightly over damp walnut ink instead of waiting minutes with an open page. Leaning back, a small dry rag waits cleanly beside the pen knife. Simple shipboard habits kept every line crisp without smudges.
 [PAUSE|1.5]
-[IMAGE|07.1] From 07, closer look into the open circular well of the carved green soapstone inkwell mirroring a tiny lantern spark beside the pale seabird quill and round brass blotting-sand shaker
+[IMAGE|07.1] From 07
+KEEP: carved green soapstone inkwell with open pewter lid, white seabird quill in mahogany tray, thick leather ship logbook, dark woven wool mat, mahogany desk, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 10%
+ADD: one small round brass blotting-sand shaker and a folded clean linen wiping cloth
+WHERE: upper right corner of the dark wool mat beyond the leather logbook, never covering the soapstone inkwell, white quill, or logbook
 [041|NARRATOR_NATIVE_en|0.85] Lifting the pale quill lightly between thumb and forefinger for one quiet breath, you check its clean dry tip wiped neatly earlier with linen. Setting the feather gently back into the grooved tray makes no click or whisper across the cabin. Its pale curved vane settles comfortably in golden light. Every writing tool stays balanced and unhurried within easy reach.
 [PAUSE|1.5]
 [041|NARRATOR_TARGET_es|0.78] La pluma es blanca y suave.
@@ -189,7 +265,11 @@
 [PAUSE|1.5]
 [044|NARRATOR_NATIVE_en_translate|0.85] The book is open here.
 [PAUSE|1.5]
-[IMAGE|07.2] From 07.1, thick calfskin ship's logbook unlatched and opened flat across the dark wool mat showing neat sepia date columns, Friday's entry, and a tiny sepia coastal island sketch
+[IMAGE|07.2] From 07
+KEEP: green soapstone inkwell, white seabird quill in wooden tray, brown leather ship logbook covers and stitched spine, dark wool mat, mahogany desk, same oil painting brushwork and candlelight, no text
+CAMERA: tilt down 6%
+ADD: open cream rag-paper pages inside the leather covers showing neat sepia columns and a tiny coastal island sketch
+WHERE: open center between the brown leather logbook covers on the dark wool mat, never covering the soapstone inkwell or white quill tray
 [045|NARRATOR_NATIVE_en|0.85] At the top corner of the lined left sheet, neat brown handwriting records Friday's evening watch and calm ocean state. Every wind direction sits aligned neatly beneath the month and heading. One tiny dried dot of walnut ink sits harmlessly at the bottom corner like a grain of dark sand. Clear, orderly dates make weeks at sea feel gentle and predictable.
 [PAUSE|1.5]
 [046|NARRATOR_NATIVE_en|0.85] Just beneath Friday's calm entry sits a tiny three-line sepia sketch showing two low island hills sighted earlier before twilight. A brief cursive note beside the coastline drawing marks smooth swells and a clear western horizon. Nothing in the ship's logbook asks for another drop of ink tonight. Quiet order along the dated column leaves your thoughts untroubled and steady.
@@ -212,7 +292,11 @@
 [PAUSE|1.5]
 [051|NARRATOR_NATIVE_en|0.85] Before standing up, you draw both heavy calfskin covers smoothly together over the unwritten sheet with a soft muffled paper sigh. Pressing the twin brass clasps neatly into their catches secures the thick logbook for the night. Next, you align its brown leather spine parallel with the mahogany parallel ruler. Only the open Caribbean chart remains pinned beneath brass weights.
 [PAUSE|1.5]
-[IMAGE|07.3] From 07.2, logbook covers drawn together and brass clasps latched shut beside the closed pewter inkwell cap, stepping back from the tucked oak chair toward the dark paned stern windows
+[IMAGE|07.3] From 07
+KEEP: green soapstone inkwell with closed pewter lid, white seabird quill in wooden tray, closed clasped leather logbook on dark wool mat, mahogany desk, same oil painting brushwork and candlelight, no text
+CAMERA: zoom out 14%
+ADD: tucked carved oak chair edge beside the desk and dim paned stern windows in the distant background
+WHERE: upper background beyond the far mahogany desk edge, never covering the inkwell, quill, logbook, or dark wool mat
 [052|NARRATOR_NATIVE_en|0.85] Sliding your calves back an inch, you push the carved oak chair quietly away from the mahogany edge and rise calmly to your feet. Your legs feel rested and balanced on wide, smooth pine planks. Looking back once, the heavy oak chair stays tucked right beside the glowing chart table. Ahead wait the slanted glass windows framing open ocean night.
 [PAUSE|1.5]
 [053|NARRATOR_NATIVE_en|0.85] Standing tall between the glowing mahogany table and the dark stern windows, you take one unhurried look back across the tidy instruments. Inkwell, quill, closed logbook, and gimbaled compass rest silently under amber candle light. Nothing asks you to adjust a dial or plot another line tonight. Only four quiet paces separate your boots from fresh open ocean air.
@@ -244,7 +328,11 @@
 [PAUSE|1.5]
 [059|NARRATOR_NATIVE_en_translate|0.82] The wind is warm and gentle.
 [PAUSE|1.5]
-[IMAGE|08.1] From 08, closer framing at the open central casement with the rounded chamfered oak sill smooth in the foreground and wavy hand-blown side glass reflecting faint amber desk candle glints
+[IMAGE|08.1] From 08
+KEEP: five slanted oak-framed stern windows, open central glass casement with forged-brass hook, wavy crown glass panes, chamfered oak window sill, starry Caribbean night sea, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 10%
+ADD: subtle warm amber candle reflections softly gleaming along the wavy hand-blown side panes
+WHERE: closed side glass panes left and right of the open central window, never blocking the open central starry sea view or oak sill
 [060|NARRATOR_NATIVE_en|0.82] Glancing gently to left and right of the open central frame, you notice thick carved oak rails curving around the ship's stern transom. Each hand-blown crown glass pane beside your elbows holds faint ripples and tiny warm amber reflections from the desk candles behind you. Outside the curved timber border stretches uninterrupted sea sky. Nothing breaks the spacious night.
 [PAUSE|1.5]
 [061|NARRATOR_NATIVE_en|0.82] You close your eyes for a few slow heartbeats just to feel that mild tropical air gliding past your temples and jaw. Behind your back, the sheltered cabin remains warm and calm around rolled charts and the closed logbook. Smooth trade-wind swells glide evenly beneath the heavy oak keel. Your own breathing slows automatically to match that wide rhythm.
@@ -259,7 +347,11 @@
 [PAUSE|1.5]
 [064|NARRATOR_NATIVE_en|0.82] Just behind your calves runs the low wooden bench locker built across the aft wall under the slanted panes. Smooth pine deck planks feel completely level beneath your worn leather boots. Resting comfortably with unlocked knees takes almost zero muscle tension. Inside the cabin to your left, small desk lanterns keep gentle yellow company beside the compass chest.
 [PAUSE|1.5]
-[IMAGE|08.2] From 08.1, faint golden lantern glow brushing weathered wood grain along the outer oak sill while bright stars shimmer clearly across the open night air and closed leaded panes
+[IMAGE|08.2] From 08
+KEEP: slanted paned stern windows, open central casement, smooth chamfered oak sill, wavy side glass panes, starry Caribbean sea, same oil painting brushwork and candlelight, no text
+CAMERA: pan left 6%
+ADD: edge of the low oak bench locker beneath the stern sill and faint golden lantern glow along the outer sill grain
+WHERE: lower foreground edge below the chamfered oak sill, never covering the open casement, side glass panes, or starry horizon
 [065|NARRATOR_NATIVE_en|0.82] Where the ceiling lantern inside swings a subtle half-inch with the gentle roll, pale gold light slips lightly past the oak sill into open dark air. It brushes tiny weathered wood grain along the outer transom. Then that faint golden beam fades completely into dark ocean. Meanwhile, a mild breeze continues flowing steadily across your face.
 [PAUSE|1.5]
 [065|NARRATOR_TARGET_es|0.75] La brisa fresca toca tu cara.
@@ -278,7 +370,11 @@
 [PAUSE|1.5]
 [069|NARRATOR_NATIVE_en|0.82] Out beyond the wooden stern rail, midnight sea air feels remarkably clear, dry, and mild across your skin. No thick coastal fog drifts low across the swells and no rocky shoal lies anywhere along this deep Caribbean passage. Only miles of open ocean separate the galleon from distant island shores. Deep wide water leaves every horizon calm and spacious.
 [PAUSE|1.5]
-[IMAGE|08.3] From 08.2, leaning slightly farther and tilting gaze downward over the rounded oak sill past the carved wooden transom rail toward dark sliding ocean water and pale trailing foam below
+[IMAGE|08.3] From 08
+KEEP: open central stern window casement, wide rounded oak sill, carved outer stern rail, dark starry sea outside, same oil painting brushwork and candlelight, no text
+CAMERA: tilt down 12%
+ADD: first faint ribbon of pale ocean foam gliding below the carved stern transom
+WHERE: lower center water area below the outer oak transom rail, never covering the open window frame, oak sill, or upper stars
 [070|NARRATOR_NATIVE_en|0.82] With your arms resting slack across the broad oak sill, your shoulders sink half an inch lower beneath the mild sea breeze. Any lingering tightness along the back of your neck melts smoothly away into cool midnight air. Gradually, your eyes tilt downward past the curved wooden transom rail toward dark water sliding behind the rudder. Pale white foam catches your eye below.
 [PAUSE|1.5]
 [071|NARRATOR_NATIVE_en|0.82] Leaning an inch farther over the smooth oak sill, you watch dark water separate cleanly beneath the stern gallery and fold back together astern. Soft pale bubbles hiss evenly as the heavy timber glides onward through the sea. Every ripple moves smoothly into darkness without breaking loudly. Down below the gallery, ocean water sounds soft, steady, and endlessly soothing.
@@ -304,7 +400,11 @@
 [PAUSE|1.5]
 [076|NARRATOR_NATIVE_en|0.82] Beyond the trailing white foam, the broad Caribbean stretches out in long, dark swells that catch faint silver edges from the overhead starlight. No distant merchant sail crosses the open water tonight. No rocky island silhouette breaks the smooth curve of the horizon. Only vast, untroubled ocean lies around the galleon beneath the quiet tropical dark.
 [PAUSE|1.5]
-[IMAGE|09.1] From 09, closer downward look just behind the heavy oak rudder post where dark swirling eddies glow softly with drifting blue-green sea luminescence and low silent crests
+[IMAGE|09.1] From 09
+KEEP: carved wooden stern gallery rail, dark obsidian ocean water, twin pale foam wake ribbons, blue-green sea luminescence flecks, same oil painting brushwork and night light, no text
+CAMERA: zoom in 12%
+ADD: subtle warm golden reflections from the cabin lantern touching the nearest dark wave crests
+WHERE: narrow strip of dark water directly below the carved stern rail, never covering the widening pale foam ribbons or glowing blue-green sparks
 [077|NARRATOR_NATIVE_en|0.82] Leaning slightly farther over the smooth oak sill, you watch a low wave crest curl silently beneath the stern gallery and slip away astern. Its soft hiss blends cleanly with the steady murmur along the lower planking. Together they create a deep, rhythmic hush below the window. Watching the dark surface rise and fall feels effortlessly soothing to tired eyes.
 [PAUSE|1.5]
 [077|NARRATOR_TARGET_es|0.75] Las olas pasan despacio abajo.
@@ -323,7 +423,11 @@
 [PAUSE|1.5]
 [081|NARRATOR_NATIVE_en|0.82] Below the dark trailing water, you sense the heavy oak keel cutting forward smoothly without effort or resistance. Deep tropical swells pass smoothly underneath the planking and lift the stern half a foot in silence. A moment later, the hull settles cleanly down into the next broad trough. The ship glides onward as steadily as a sleeping bird.
 [PAUSE|1.5]
-[IMAGE|09.2] From 09.1, wider view slightly farther astern watching the two pale ribbons of ocean foam widen, soften, and dissolve into dark obsidian swells under silver starlight
+[IMAGE|09.2] From 09
+KEEP: carved wooden stern gallery edge, dark ocean swells, widening twin pale foam wake trails, subtle blue-green sea luminescence, same oil painting brushwork and night light, no text
+CAMERA: zoom out 10%
+ADD: none
+WHERE: none
 [082|NARRATOR_NATIVE_en|0.82] Closing your eyes just halfway while leaning over the sill, you listen solely to the steady rush along the lower strakes. Water slips cleanly past seasoned timber with a low, even shushing sound that never breaks or jars. That gentle ocean voice sounds warm, tireless, and reassuringly old. You feel completely safe listening to the sea carry the ship.
 [PAUSE|1.5]
 [083|NARRATOR_NATIVE_en|0.82] Opening your eyes down toward the rudder post again, you spot one more soft curl of blue-green sea luminescence drifting past. It glows dimly beneath the dark surface for two quiet heartbeats and slips astern. Out here far from harbor walls, the dark sea holds its own gentle lanterns. The dark ocean feels extraordinarily calm tonight.
@@ -344,7 +448,11 @@
 [PAUSE|1.5]
 [087|NARRATOR_NATIVE_en|0.82] Letting your eyelids grow slightly heavier above the sill, you watch silver starlight shimmer dimly across dark passing swells. Nothing asks you to count the waves or focus sharply on any single ripple. Your eyes soften naturally, taking in the broad dark motion as one wide, gentle picture. Looking out at slow water eases the last tension behind your brow.
 [PAUSE|1.5]
-[IMAGE|09.3] From 09.2, raising gaze gradually outward across broad, unhurried midnight swells toward the thin silver line where flat indigo water meets the cloudless southern horizon
+[IMAGE|09.3] From 09
+KEEP: carved stern gallery balustrade, dark trailing wake below, broad indigo ocean swells under starlight, same oil painting brushwork and night light, no text
+CAMERA: tilt up 14%
+ADD: thin silver ocean horizon line meeting a cloudless dark starry southern sky
+WHERE: upper third of the sky and sea boundary far beyond the wake, never covering the lower carved stern rail or trailing foam
 [088|NARRATOR_NATIVE_en|0.82] Gradually raising your eyes upward from the swirling foam below, you follow the broad dark surface outward mile after quiet mile. Near the ship, starlight breaks into soft moving flecks across the ripples. Farther out, the water looks flat, dark, and motionless beneath the southern night sky. Your gaze moves calmly across the ocean toward the distant edge.
 [PAUSE|1.5]
 [089|NARRATOR_NATIVE_en|0.82] Letting your gaze lift gradually from the dark wake toward the distant horizon, you find the thin silver line where ocean meets night. No clouds hang low over the water tonight. The whole sweep of the southern sky stays clear from east to west. Your eyes rest easily on that wide, unbroken distance without needing to focus closely.
@@ -370,7 +478,11 @@
 [PAUSE|1.5]
 [094|NARRATOR_NATIVE_en|0.82] Picking out one bright, steady point of light just above the starboard rail, you watch it rise half an inch above the horizon line as the hull dips gently. A moment later, it settles back down behind the edge of a taut hemp rope. The star holds completely steady and patient in the dark air. Its pale reflection glints briefly on a cresting swell far astern.
 [PAUSE|1.5]
-[IMAGE|10.1] From 10, tilting higher above the dark mizzen shrouds and taut hemp rigging onto steady bright southern star clusters and the soft glowing band of the Milky Way overhead
+[IMAGE|10.1] From 10
+KEEP: stern window frame, dark ship mizzen rigging and shrouds, calm dark ocean horizon, Milky Way starry night sky, same oil painting brushwork and night light, no text
+CAMERA: tilt up 10%
+ADD: none
+WHERE: none
 [095|NARRATOR_NATIVE_en|0.82] Around that brightest point, clusters of softer white and pale gold lights sprinkle thickly across the dark band of the Milky Way. None of them flicker harshly in the calm tropical air. They shine evenly like distant lanterns hanging high above a quiet harbor. Each star shines silently across the calm night vault above your head.
 [PAUSE|1.5]
 [095|NARRATOR_TARGET_es|0.75] Cada estrella brilla en silencio. El cielo está en calma.
@@ -387,7 +499,11 @@
 [PAUSE|1.5]
 [098|NARRATOR_NATIVE_en_translate|0.82] The table is in silence.
 [PAUSE|1.5]
-[IMAGE|10.2] From 10.1, central stern glass casement latched shut again, turning calmly back toward the shadowed mahogany desk with closed leather logbook, shut inkwell, and open compass face
+[IMAGE|10.2] From 10
+KEEP: stern window frame, dark ship rigging outside, calm ocean horizon, Milky Way starry sky, same oil painting brushwork and candlelight, no text
+CAMERA: pan left 10%
+ADD: small forged-brass window latch engaged shut and faint warm amber lantern glint on the inner oak window stile
+WHERE: inner left oak window frame and sill edge, never covering the stern window panes, dark rigging, or starry sky
 [099|NARRATOR_NATIVE_en|0.82] Standing beside the open logbook, you lift the heavy calfskin cover smoothly from the left edge and bring it over to meet the unwritten page. The dry rag-paper sheets settle together with a soft, muffled sigh. Reaching for the twin brass clasps, you press each small catch neatly into place. Soon the thick leather volume lies closed for the night.
 [PAUSE|1.5]
 [100|NARRATOR_NATIVE_en|0.82] You place the closed logbook squarely near the corner of the wool mat. Smoothly, you align its leather spine with the edge of the mahogany ruler. Beside it, the pewter cap of the soapstone inkwell tilts shut with the faintest metallic click. Now only the pale sea chart remains open beneath its four round brass weights.
@@ -402,7 +518,11 @@
 [PAUSE|1.5]
 [103|NARRATOR_NATIVE_en|0.82] Inside the glass cage of the lantern, the tall beeswax candle has burned down nearly halfway through its midnight watch. A small pool of golden liquid wax glistens quietly around the base of the curved wick. Thin amber droplets have cooled cleanly along the side of the column. Each drop catches warm highlights whenever the flame shifts softly.
 [PAUSE|1.5]
-[IMAGE|10.3] From 10.2, looking up toward the trimmed beeswax candle inside the hanging brass lantern now burning half as bright, casting rich chestnut shadows across the table and starboard bulkhead
+[IMAGE|10.3] From 10
+KEEP: paned stern window frame, dark rigging outside, calm ocean horizon, Milky Way starry sky, shadowed cabin timber edge, same oil painting brushwork and dim candlelight, no text
+CAMERA: zoom out 12%
+ADD: soft dimmed honey-gold lantern glow grazing the upper interior oak beam
+WHERE: upper left interior oak frame margin, never covering the paned stern glass, dark rigging, ocean horizon, or Milky Way sky
 [104|NARRATOR_NATIVE_en|0.82] Reaching up to a small brass wheel beneath the lantern's frame, you trim the dark tip of the wick gently down with the built-in snuffer bar. Immediately, the flame shrinks to a smaller, steadier teardrop of deep honey gold. The light across the cabin softens by half. Every corner of the oak walls grows warmer and gentler on the eyes.
 [PAUSE|1.5]
 [104|NARRATOR_TARGET_es|0.75] La vela es pequeña ahora. Su luz es muy suave.
@@ -436,7 +556,11 @@
 [PAUSE|1.5]
 [112|NARRATOR_NATIVE_en|0.80] Stepping onto the low pine rail beside the recessed bunk, you unlace both heavy leather boots slowly and slip them off one by one. Setting both boots neatly underneath the lower edge keeps the floorboards open and clear. Smooth pine boards feel cool and pleasant beneath your stockinged feet. Taking off your outer wool coat and hanging it on a brass peg lightens your shoulders.
 [PAUSE|1.5]
-[IMAGE|11.1] From 11, closer bedside view with the woven linen curtain slid wider on wooden rings, revealing the smooth oak leeboard along the horsehair mattress, crisp white sheet, and curved cedar hull planks
+[IMAGE|11.1] From 11
+KEEP: built-in wooden berth alcove, woven linen curtain on wooden rings, crisp white pillow, folded navy blanket, unlit brass sconce, curved cedar planking, same oil painting brushwork and dim candlelight, no text
+CAMERA: zoom in 10%
+ADD: smooth low oak leeboard rail along the mattress rim and two neatly placed leather boots beneath the bunk
+WHERE: outer lower bed edge and dark pine floor directly below the berth rail, never covering the white pillow, folded blanket, curtain, or sconce
 [113|NARRATOR_NATIVE_en|0.80] Lowering yourself softly onto the middle edge of the built-in wooden berth, you feel the horsehair mattress yield slightly without sagging. A smooth oak leeboard runs along the outer rim to keep blankets tucked cleanly whenever the ship leans. Dry cedar planks line the curved hull beside the pillow. Their clean wood scent fills the quiet sheltered recess.
 [PAUSE|1.5]
 [113|NARRATOR_TARGET_es|0.75] La cama es estrecha y cómoda. La madera huele bien.
@@ -457,7 +581,11 @@
 [PAUSE|1.5]
 [118|NARRATOR_NATIVE_en|0.80] With both knees unbent along the narrow berth, you notice how smoothly your ankles and heels sink down into the firm horsehair bed. Years of voyages have molded the woven stuffing evenly without lumps or hollows. A subtle warmth rises from seasoned cedar boards curving softly just beyond your elbow. Every boundary around your body feels steady, quiet, and protective.
 [PAUSE|1.5]
-[IMAGE|11.2] From 11.1, lower reclined view along the crisp white linen sheet toward the neatly folded navy cotton blanket at the foot rail, while the unlit brass sconce catches one faint amber spark
+[IMAGE|11.2] From 11
+KEEP: built-in wooden berth alcove, white pillow, crisp linen sheet, folded navy cotton blanket at foot rail, unlit brass sconce, linen curtain, same oil painting brushwork and dim candlelight, no text
+CAMERA: tilt down 8%
+ADD: none
+WHERE: none
 [119|NARRATOR_NATIVE_en|0.80] From beneath the dark hull strakes, you feel the galleon gliding smoothly ahead through miles of calm, open Caribbean water. No anchor chain clanks and no harbor bell disturbs the broad swells rolling westward beneath the keel. Smooth timber moves forward effortlessly under steady trade winds. Inside the quiet berth, you travel calmly through midnight without lifting a finger.
 [PAUSE|1.5]
 [119|NARRATOR_TARGET_es|0.75] El barco avanza muy despacio.
@@ -474,7 +602,11 @@
 [PAUSE|1.5]
 [122|NARRATOR_NATIVE_en_translate|0.80] Your body rests in the bed.
 [PAUSE|2.0]
-[IMAGE|11.3] From 11.2, breathable navy cotton blanket drawn smoothly up to shoulder level and one side of the heavy linen curtain pulled partway across the bunk opening, framing a narrow twilight band of the cabin
+[IMAGE|11.3] From 11
+KEEP: built-in wooden berth alcove, white pillow, navy cotton blanket, unlit brass sconce, drawn linen curtain folds, curved cedar planks, same oil painting brushwork and dim candlelight, no text
+CAMERA: pan right 8%
+ADD: narrow twilight slice of the mahogany desk edge and distant dark stern glass visible beyond the parted curtain
+WHERE: far right outer edge beyond the linen curtain fold, never covering the berth pillow, blanket, leeboard, or brass sconce
 [123|NARRATOR_NATIVE_en|0.80] Pulling one side of the heavy hanging linen curtain slightly across the bunk opening filters the main cabin's light down to dusk. Only a narrow band of the mahogany table and darkened stern panes stays visible beyond the cloth fold. Harsh brightness cannot touch your eyes inside this curved timber niche. Soft woven linen frames a peaceful twilight pocket around your bed.
 [PAUSE|1.5]
 [124|NARRATOR_NATIVE_en|0.80] Resting your head deep into the feather pillow again, you let your elbows drop loose beside your ribs beneath the woven blanket. Warm cedar paneling right beside your shoulder stores comforting dry heat inside its curved planks. Outside the cloth fold, the entire cabin seems to exhale into midnight silence. Your eyelids lower naturally halfway across the quiet room.
@@ -512,7 +644,11 @@
 [PAUSE|1.5]
 [133|NARRATOR_NATIVE_en|0.80] Whenever a long midnight swell glides smoothly beneath the lower strakes, the curved cedar wall presses gently against your outer shoulder like a warm steady hand. A moment later, the broad wave rolls cleanly astern and levels the mattress back to center. That slow, predictable rocking slows every remaining daytime thought inside your head. Sea and wood carry your weight effortlessly.
 [PAUSE|1.5]
-[IMAGE|12.1] From 12, lower pillow-level view inside the linen drape where the dimmed brass lantern casts only a small circle of honey gold onto the chart rim while outer oak lockers sink into deep shade
+[IMAGE|12.1] From 12
+KEEP: linen berth curtain framing foreground, swaying dimmed brass lantern, mahogany chart table with rolled charts, paned stern windows with faint stars, same oil painting brushwork and dim candlelight, no text
+CAMERA: tilt down 6%
+ADD: soft stitched top hem of the folded navy cotton blanket in the lower foreground
+WHERE: bottom foreground rim inside the wooden berth, never covering the swaying brass lantern, mahogany chart table, or stern windows
 [134|NARRATOR_NATIVE_en|0.80] Solid seasoned oak timbers line the ship's thick hull inches beyond your pillow, holding decades of sunlit ocean crossings inside dense wood grain. Not a draft, damp seam, or loose plank rattles anywhere beside your bunk. Deep sturdy beams absorb every outer ripple into a faint, reassuring cradle. Beneath your resting spine, the wooden ship remains completely steady.
 [PAUSE|1.5]
 [134|NARRATOR_TARGET_es|0.75] La madera del barco es firme.
@@ -539,7 +675,11 @@
 [PAUSE|1.5]
 [140|NARRATOR_NATIVE_en_translate|0.80] The shadow covers the corner.
 [PAUSE|2.0]
-[IMAGE|12.2] From 12.1, heavier brown oak shadows creeping inward from curved hull ribs and doorway arch, leaving faint starlight across distant stern glass and a thin warm ribbon along the carved chair edge
+[IMAGE|12.2] From 12
+KEEP: linen berth curtain folds, swaying brass lantern, mahogany chart table, carved oak chair silhouette, dark paned stern windows, same oil painting brushwork and low candlelight, no text
+CAMERA: zoom out 6%
+ADD: none
+WHERE: none
 [141|NARRATOR_NATIVE_en|0.80] Allowing your jaw to loosen completely, you let your tongue drop away from the roof of your mouth in easy stillness. Tiny muscles around your temples and forehead smooth flat without effort. Your fingers rest motionless and open against the soft warm blanket edge. Inside the quiet timber berth, every part of your body feels safe to grow completely still.
 [PAUSE|1.5]
 [142|NARRATOR_NATIVE_en|0.80] From beneath the heavy cotton blanket, gentle ocean air filters cleanly through high cabin vents high above the floor. That mild tropical draft sweeps softly past the drawn linen drape without touching your warm shoulders inside the bed. Dry cedarwood and soft cotton guard your comfortable pocket of warmth. You rest undisturbed while the midnight watch sails smoothly ahead.
@@ -558,7 +698,11 @@
 [PAUSE|1.5]
 [146|NARRATOR_NATIVE_en|0.80] The hanging curtain beside your berth filters that amber light into a soft, diffused dusk over the pillow and folded blanket. Nothing bright touches your eyelids anymore. A faint ribbon of warm gold outlines the curved doorway arch and the carved oak chair beside the table. Soft shadows hold the outer lockers in gentle evening rest.
 [PAUSE|1.5]
-[IMAGE|12.3] From 12.2, deep night rest in the sheltered berth with the distant beeswax candle lowered to a quiet ember, near-complete midnight dusk across the chart table, and soft curtain folds blurred in stillness
+[IMAGE|12.3] From 12
+KEEP: linen berth curtain edges, hanging brass lantern with ember-low flame, shadowed mahogany chart table, darkened stern windows, same oil painting brushwork and midnight dusk, no text
+CAMERA: none
+ADD: none
+WHERE: none
 [147|NARRATOR_NATIVE_en|0.80] Letting your eyelids drop fully shut, you still see the gentle warmth of that distant candle glow fading softly behind them. Even the pale reflections across the stern glass have dimmed into peaceful shadow. Soft dusk deepens smoothly around the quiet alcove. Every sharp edge in the room dissolves into warm timber and gentle evening stillness.
 [PAUSE|1.5]
 [147|NARRATOR_TARGET_es|0.75] El brillo de la vela baja más. La sombra cubre la cabina.
@@ -624,7 +768,11 @@
 [PAUSE|2.0]
 [163|NARRATOR_TARGET_es_repeat|0.70] Estás en la cubierta trasera del barco español. Encima brillan estrellas claras del Caribe. Delante espera la puerta abierta de la cabina. Una luz tibia de vela sale sobre la madera.
 [PAUSE|4.0]
-[IMAGE|01.1] From 01, subtle leftward shift on the dark quarterdeck planks revealing the hooded binnacle glow and a distant lone helmsman silhouette seen from behind beside the open candlelit oak cabin doorway
+[IMAGE|01.1] From 01
+KEEP: open oak cabin doorway, forged-iron latch, raised timber coaming, warm candlelit wooden cabin interior with floorboards and side table, dark quarterdeck planks, same oil painting brushwork and candlelight, no text
+CAMERA: pan left 6%
+ADD: hooded wooden binnacle glow and one distant night helmsman silhouette seen from behind at the whipstaff
+WHERE: far left open quarterdeck edge beyond the doorway timber frame, never covering the open oak door, iron latch, or lit cabin interior
 [164|NARRATOR_NATIVE_en|0.80] A few paces aside beside the binnacle box, a quiet helmsman stands seen from behind with both steady hands. Warm trade air keeps the night calm.
 [PAUSE|2.0]
 [164|NARRATOR_TARGET_es|0.75] Cerca hay un hombre de guardia en calma. Sostiene el timón firme y de espaldas. El aire del mar sigue tibio y parejo. La noche es tranquila y suave.
@@ -637,7 +785,11 @@
 [PAUSE|2.0]
 [165|NARRATOR_TARGET_es_repeat|0.70] El barco grande de roble mide más de cien pies. Avanza despacio sobre olas largas y calmas. El viento tibio pasa por las cuerdas altas. El agua salada suena suave abajo.
 [PAUSE|4.0]
-[IMAGE|01.2] From 01.1, two slow steps closer to the open oak cabin doorway, bringing the raised timber coaming, heavy forged-iron latch, crisp floorboards, and warm candlelit corner of a side table inside into sharper focus
+[IMAGE|01.2] From 01
+KEEP: open oak cabin doorway, forged-iron latch, raised timber coaming, warm beeswax candlelit cabin floorboards, side table corner, dark deck planks, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 14%
+ADD: none
+WHERE: none
 [166|NARRATOR_NATIVE_en|0.80] Stepping slowly toward the open oak doorway, you see warm amber light across crisp floorboards and a corner berth. A heavy iron latch rests on the door.
 [PAUSE|2.0]
 [166|NARRATOR_TARGET_es|0.75] Caminas despacio hacia la puerta abierta de roble. La luz dorada cubre el suelo liso. Una cama tranquila espera al fondo. Hay un cierre pesado de hierro en la madera.
@@ -650,7 +802,11 @@
 [PAUSE|2.0]
 [167|NARRATOR_TARGET_es_repeat|0.70] Junto a las cuerdas hay un barril de madera. Pasa por aquí un aire tibio. Las olas suenan despacio abajo del barco. El viento del mar es cálido.
 [PAUSE|4.0]
-[IMAGE|01.3] From 01.2, close threshold view beside coiled hemp halyards and a strapped oak water cask with the cool iron latch within arm's reach and warm cedarwood interior opening indoors
+[IMAGE|01.3] From 01
+KEEP: open oak cabin doorway, forged-iron latch, raised timber coaming, warm candlelit wooden cabin interior, floorboards, side table corner, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 22%
+ADD: one neat coil of hemp halyard rope and a low strapped oak water cask
+WHERE: lower right outer deck planks right beside the doorway jamb, never blocking the threshold coaming, iron latch, or lit interior view
 [168|NARRATOR_NATIVE_en|0.80] Your hand rests lightly on the cool iron latch as you step over the smooth oak threshold. Inside, dry cedar and warm beeswax greet you gently.
 [PAUSE|2.0]
 [168|NARRATOR_TARGET_es|0.75] Tu mano toca el hierro fresco en la puerta. Pasas el umbral de roble sobre el suelo liso. El aire interior es muy calmo. Huele a cedro seco y cera.
@@ -664,7 +820,11 @@
 [PAUSE|2.0]
 [169|NARRATOR_TARGET_es_repeat|0.70] Cierras suave la puerta de roble sin ruido. Arriba suben vigas curvas de madera. Hay estantes ordenados en la pared. Una lámpara de metal da luz cálida.
 [PAUSE|4.0]
-[IMAGE|02.1] From 02, closed heavy vertical oak door behind with tidy cedar lockers holding rolled charts and coiled twine along the bulkhead under soft amber lantern glow
+[IMAGE|02.1] From 02
+KEEP: hanging brass lantern, curved timber hull ribs, built-in bookshelves, side desk with sea chart and hourglass, cedar paneling, same oil painting brushwork and candlelight, no text
+CAMERA: pan left 8%
+ADD: neat rolled paper charts and one small coil of thin twine resting on a lower locker ledge
+WHERE: far left lower cedar locker shelf below the bookshelves, never covering the hanging lantern, sea chart, hourglass, or hull ribs
 [170|NARRATOR_NATIVE_en|0.80] Your fingers touch the closed oak planks while deep Caribbean water glides steadily far below the rudder. Thick cabin timber holds mild warmth safely inside.
 [PAUSE|2.0]
 [170|NARRATOR_TARGET_es|0.75] Tus dedos tocan la madera firme detrás de ti. El agua honda pasa lejos abajo del timón. El cuarto guarda su calor suave. La puerta de madera está cerrada.
@@ -677,14 +837,22 @@
 [PAUSE|2.0]
 [171|NARRATOR_TARGET_es_repeat|0.70] Arriba suenan dos toques suaves de campana. Alguien de guardia gira el reloj de arena arriba. Ninguna voz suena por la cubierta. Abajo los mapas esperan en orden.
 [PAUSE|4.0]
-[IMAGE|02.2] From 02.1, closer view along the curved starboard cedar hull ribs fastened with wooden treenails and a folded wool coat swaying half an inch on a brass peg
+[IMAGE|02.2] From 02
+KEEP: hanging brass lantern, curved starboard timber hull ribs with wooden treenails, bookshelves, side desk, sea chart, hourglass, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 10%
+ADD: one folded dark wool coat hanging gently on a small brass wall peg
+WHERE: right outer vertical rib edge beside the bookshelves, never covering the desk, sea chart, hourglass, or hanging lantern
 [172|NARRATOR_NATIVE_en|0.80] Your knuckles brush smooth cedar hull ribs fastened cleanly with wooden pegs instead of iron. A folded wool coat sways gently beside warm waxed wood.
 [PAUSE|2.0]
 [172|NARRATOR_TARGET_es|0.75] Tus dedos rozan la madera curva del barco. Las tablas están unidas con piezas de roble. Un abrigo de lana se mueve muy despacio. Huele a cera y sal.
 [PAUSE|2.0]
 [172|NARRATOR_TARGET_es_repeat|0.70] Tus dedos rozan la madera curva del barco. Las tablas están unidas con piezas de roble. Un abrigo de lana se mueve muy despacio. Huele a cera y sal.
 [PAUSE|4.0]
-[IMAGE|02.3] From 02.2, upward tilt toward the four-sided brass lantern hanging from the center deck beam on a short iron chain, a steady beeswax teardrop flame casting soft honeyed shadows across ceiling planks
+[IMAGE|02.3] From 02
+KEEP: four-sided hanging brass lantern on its iron chain, steady beeswax flame, curved ceiling deck beam and hull ribs, bookshelves below, same oil painting brushwork and candlelight, no text
+CAMERA: tilt up 10%
+ADD: none
+WHERE: none
 [173|NARRATOR_NATIVE_en|0.80] At the center ceiling beam, a brass lantern hangs on a short chain around one tall beeswax flame. Steadily behind glass, the candle gives a warm light.
 [PAUSE|2.0]
 [173|NARRATOR_TARGET_es|0.75] Arriba cuelga una lámpara de metal en una cadena. Dentro de cuatro cristales arde una vela alta. La llama no tiembla en el cuarto. La vela da una luz cálida.
@@ -710,14 +878,22 @@
 [PAUSE|2.0]
 [176|NARRATOR_TARGET_es_repeat|0.70] Apoyas las manos en el borde liso. El barco sube suave sobre una ola larga. Nada resbala encima de la madera oscura. La mesa es grande y firme.
 [PAUSE|4.0]
-[IMAGE|03.1] From 03, closer angled view of the beveled mahogany table rim studded with tiny flush brass nail heads and one cream vellum corner pinned flat beneath a turned brass weight
+[IMAGE|03.1] From 03
+KEEP: wide mahogany chart table, unrolled Caribbean sea chart, four brass corner weights, wooden parallel ruler, quill, dark paned stern windows behind, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 12%
+ADD: tiny flush brass nail heads spaced cleanly along the beveled mahogany edge
+WHERE: front beveled mahogany table rim nearest the viewer, never covering the unrolled chart, brass weights, ruler, quill, or stern windows
 [177|NARRATOR_NATIVE_en|0.80] Four heavy brass weights pin the cream sea chart flat against damp tropical cabin air. You lift one smooth metal weight briefly and set it neatly back.
 [PAUSE|2.0]
 [177|NARRATOR_TARGET_es|0.75] Cuatro pesas redondas sujetan las esquinas del papel claro. Así el aire húmedo no curva el mapa. Levantas una pesa fría en la mano. Luego la dejas en su sitio.
 [PAUSE|2.0]
 [177|NARRATOR_TARGET_es_repeat|0.70] Cuatro pesas redondas sujetan las esquinas del papel claro. Así el aire húmedo no curva el mapa. Levantas una pesa fría en la mano. Luego la dejas en su sitio.
 [PAUSE|4.0]
-[IMAGE|03.2] From 03.1, leaning gently closer over fine sepia-ink coastlines of Cuba and Hispaniola, miniature fathom numerals, pale blue lagoon washes, and the hinged mahogany parallel ruler
+[IMAGE|03.2] From 03
+KEEP: wide mahogany table, unrolled Caribbean sea chart with sepia coastlines, four brass weights, hinged wooden parallel ruler, quill, stern windows, same oil painting brushwork and candlelight, no text
+CAMERA: tilt down 8%
+ADD: none
+WHERE: none
 [178|NARRATOR_NATIVE_en|0.80] You trace dark sepia coastlines of Cuba and neighboring islands marked with tiny fathom depth numbers. A hinged mahogany parallel ruler rests calmly beside the chart edge.
 [PAUSE|2.0]
 [178|NARRATOR_TARGET_es|0.75] Sigues costas finas en tinta oscura sobre Cuba y otras islas. Hay números pequeños de agua honda. Pintura azul clara marca la orilla. Al lado descansa una regla doble.
@@ -730,7 +906,11 @@
 [PAUSE|2.0]
 [179|NARRATOR_TARGET_es_repeat|0.70] De pie junto a la mesa iluminada, las velas altas suenan lejos. Las vigas gruesas cubren el ruido afuera. Solo pasa el agua tranquila. Hay silencio en la cabina.
 [PAUSE|4.0]
-[IMAGE|03.3] From 03.2, mahogany parallel ruler lifted slightly beside the lower-right parchment margin pointing toward the ornate painted compass rose and waiting carved oak navigator chair
+[IMAGE|03.3] From 03
+KEEP: wide mahogany table, unrolled sea chart, four brass weights, hinged mahogany parallel ruler, quill, dark paned stern windows, same oil painting brushwork and candlelight, no text
+CAMERA: pan right 8%
+ADD: carved oak back corner of the navigator chair beside the lower-right desk edge
+WHERE: far lower-right floor space beside the table corner, never covering the unrolled chart, compass rose margin, ruler, or stern windows
 [180|NARRATOR_NATIVE_en|0.80] You lower the mahogany parallel ruler gently back onto the desktop. Ahead on the lower chart waits a painted compass rose beside the carved oak chair.
 [PAUSE|2.0]
 [180|NARRATOR_TARGET_es|0.75] Bajas suave la regla de madera sobre la mesa oscura. Suena un toque seco y muy bajo. Delante ves una estrella pintada en el mapa. La silla espera al lado.
@@ -744,14 +924,22 @@
 [PAUSE|2.0]
 [181|NARRATOR_TARGET_es_repeat|0.70] Una estrella pintada en rojo, azul y oro abre el mapa. Treinta y dos líneas finas de viento salen por el papel. Unen el mar en calma. Así siguen un rumbo recto.
 [PAUSE|4.0]
-[IMAGE|04.1] From 04, stepping around the table corner and settling lower into the brass-tacked dark leather seat of the carved oak chair facing the open parchment edge
+[IMAGE|04.1] From 04
+KEEP: open sea chart with painted compass rose, curved brass dividers, tall candlestick, carved oak leather navigator chair with brass tacks, mahogany desk, same oil painting brushwork and candlelight, no text
+CAMERA: zoom out 8%
+ADD: none
+WHERE: none
 [182|NARRATOR_NATIVE_en|0.80] Drawing back the carved oak leather chair, you sit down smoothly on the supple seat. Your forearms reach comfortably because the chair is near the table.
 [PAUSE|2.0]
 [182|NARRATOR_TARGET_es|0.75] Corres atrás la silla tallada de roble. Te sientas con calma sobre el cuero oscuro y blando. Tu espalda descansa bien. La silla está cerca de la mesa.
 [PAUSE|2.0]
 [182|NARRATOR_TARGET_es_repeat|0.70] Corres atrás la silla tallada de roble. Te sientas con calma sobre el cuero oscuro y blando. Tu espalda descansa bien. La silla está cerca de la mesa.
 [PAUSE|4.0]
-[IMAGE|04.2] From 04.1, close seated desk view of the curved brass dividers resting beside a dark wax seal and tall beeswax candlestick along the mahogany chart border
+[IMAGE|04.2] From 04
+KEEP: open sea chart with painted compass rose, curved brass dividers, tall glowing beeswax candlestick, carved oak chair arm, mahogany desk surface, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 14%
+ADD: one small dark red wax seal resting flat beside the parchment margin
+WHERE: narrow strip of bare mahogany right beside the brass dividers, never covering the painted compass rose, candlestick, or carved chair
 [183|NARRATOR_NATIVE_en|0.80] Beside the tall candle, you walk curved brass dividers across the open sea chart. Without a reliable clock at sea, seventeenth-century ships estimated longitude from speed and distance.
 [PAUSE|2.0]
 [183|NARRATOR_TARGET_es|0.75] Mides distancias sobre el mapa con un compás curvo bajo la vela. En esta época no hay reloj seguro en el mar. Calculan el oeste por tiempo. Miden también el viento.
@@ -770,7 +958,11 @@
 [PAUSE|2.0]
 [185|NARRATOR_TARGET_es_repeat|0.70] Tus dedos siguen islas pintadas sobre el papel claro. Ves bahías seguras en tinta marrón. Bajo la luz dorada todo es claro. El mapa antiguo está abierto.
 [PAUSE|4.0]
-[IMAGE|04.3] From 04.2, shifting gaze rightward past the painted coastlines of Cuba and Hispaniola toward gleaming oiled brass hinges, green cloth holders, and cedar boxes along the starboard rim
+[IMAGE|04.3] From 04
+KEEP: open sea chart, painted compass rose, brass dividers, candlestick, carved oak leather chair, mahogany table, same oil painting brushwork and candlelight, no text
+CAMERA: pan right 10%
+ADD: small closed cedarwood instrument case with oiled brass clasp and green cloth holder
+WHERE: far right starboard border of the tabletop past the chart edge, never covering the compass rose, dividers, candlestick, or chair
 [186|NARRATOR_NATIVE_en|0.80] Your eyes move past the unrolled chart toward polished brass instruments near your right elbow. Cedarwood boxes and green cloth holders wait neatly within reach.
 [PAUSE|2.0]
 [186|NARRATOR_TARGET_es|0.75] Tu mirada pasa del mapa hacia la derecha de la mesa. Allí brillan piezas limpias de metal. Hay cajas de cedro y tela verde. Todo descansa en orden.
@@ -784,7 +976,11 @@
 [PAUSE|2.0]
 [187|NARRATOR_TARGET_es_repeat|0.70] Dentro de una caja verde cuelga una brújula redonda. Dos anillos de metal giran en calma. Quitan el movimiento de cada ola. El disco queda muy plano.
 [PAUSE|4.0]
-[IMAGE|05.1] From 05, closer downward look into the beveled crystal glass bowl of the brass compass where a silver-tipped needle holds steady beneath the golden fleur-de-lis
+[IMAGE|05.1] From 05
+KEEP: open green-baize-lined cedarwood box, brass gimbaled compass with beveled crystal glass and silver-tipped needle, warm oil lantern, mahogany tabletop, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 14%
+ADD: none
+WHERE: none
 [188|NARRATOR_NATIVE_en|0.80] Over the beveled crystal lid, you watch the silver needle hold steady under the golden north emblem as waves pass. Quietly, the compass points north.
 [PAUSE|2.0]
 [188|NARRATOR_TARGET_es|0.75] Miras el cristal grueso bajo la luz suave. La aguja fina de plata no tiembla. El barco avanza entre olas calmas. La brújula apunta al norte.
@@ -797,7 +993,11 @@
 [PAUSE|2.0]
 [189|NARRATOR_TARGET_es_repeat|0.70] Los pilotos observan cada tarde el norte del imán. Comparan ese punto con la estrella polar. Corrigen el rumbo con mucha calma. Así mantienen seguro el viaje largo.
 [PAUSE|4.0]
-[IMAGE|05.2] From 05.1, shifting gaze just behind the green-lined box to a compact mahogany chest with its flat wooden lid slid open, revealing coiled beeswaxed sounding line and a tallow-cupped lead weight
+[IMAGE|05.2] From 05
+KEEP: open green-lined cedarwood compass box, brass gimbaled compass, warm oil lantern, mahogany tabletop, same oil painting brushwork and candlelight, no text
+CAMERA: pan right 9%
+ADD: compact mahogany chest with flat sliding lid slightly ajar showing coiled beeswaxed hemp line and a small lead sounding weight
+WHERE: rear right mahogany table space behind the green-lined compass box, never covering the gimbaled compass, cedar box, or lantern
 [190|NARRATOR_NATIVE_en|0.80] Behind the compass box sits a compact mahogany chest holding coiled waxed sounding line and a lead depth weight. Mild beeswax and dry cedar scent rise inside.
 [PAUSE|2.0]
 [190|NARRATOR_TARGET_es|0.75] Detrás de la brújula hay otra caja plana. Guarda cuerdas con cera para medir el agua. Tiene una pesa de plomo adentro. Sube un olor a cedro.
@@ -810,7 +1010,11 @@
 [PAUSE|2.0]
 [191|NARRATOR_TARGET_es_repeat|0.70] Cierras despacio la tapa plana sobre las cuerdas. Apoyas la palma encima sin sentir astillas. La mesa queda ordenada y en calma. La caja es de madera suave.
 [PAUSE|4.0]
-[IMAGE|05.3] From 05.2, mahogany chest lid slid smoothly closed again as gaze lifts calmly toward the dark horizontal planking of the starboard bulkhead with leather straps and aged brass
+[IMAGE|05.3] From 05
+KEEP: open green-lined cedarwood compass box, brass gimbaled compass, warm oil lantern, mahogany desk rim, same oil painting brushwork and candlelight, no text
+CAMERA: tilt up 10%
+ADD: none
+WHERE: none
 [192|NARRATOR_NATIVE_en|0.80] Lifting your eyes beyond the warm lantern flame, you look toward the starboard bulkhead instruments of time and starlight. Amber glow washes over leather, oak, and old brass.
 [PAUSE|2.0]
 [192|NARRATOR_TARGET_es|0.75] Subes la vista más allá de la lámpara tibia. Miras los instrumentos junto a la pared derecha. La luz dorada toca el cuero y el roble. Todo espera en silencio.
@@ -824,14 +1028,22 @@
 [PAUSE|2.0]
 [193|NARRATOR_TARGET_es_repeat|0.70] Un reloj alto descansa entre madera y cuero. Mide treinta minutos sin ruedas ni ruido. Lo giran cuarenta y ocho veces al día. Así la arena seca corre bien.
 [PAUSE|4.0]
-[IMAGE|06.1] From 06, closer view of the narrow glass waist inside turned oak pillars and riveted leather bands with a whisper-thin stream of pale sand falling silently into a soft cone below
+[IMAGE|06.1] From 06
+KEEP: tall oak and leather thirty-minute hourglass, narrow glass waist with pale falling sand, hanging pierced brass astrolabe, dark cedar bulkhead planking, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 12%
+ADD: none
+WHERE: none
 [194|NARRATOR_NATIVE_en|0.80] Pale fine sand trickles steadily through the narrow glass waist into a soft lower cone. Without gears or ticking springs inside, the oak hourglass is silent.
 [PAUSE|2.0]
 [194|NARRATOR_TARGET_es|0.75] Un hilo fino de arena clara cae despacio. Forma un cono suave abajo del cristal. No hay ruedas ni golpes aquí. El reloj de arena es silencioso.
 [PAUSE|2.0]
 [194|NARRATOR_TARGET_es_repeat|0.70] Un hilo fino de arena clara cae despacio. Forma un cono suave abajo del cristal. No hay ruedas ni golpes aquí. El reloj de arena es silencioso.
 [PAUSE|4.0]
-[IMAGE|06.2] From 06.1, shifting slightly to the heavy five-pound pierced cast-brass mariner's astrolabe hanging from a worn leather loop beside engraved degree markings and a triangular cedar quadrant
+[IMAGE|06.2] From 06
+KEEP: tall oak and leather hourglass, hanging pierced cast-brass mariner's astrolabe on leather loop, wooden bulkhead planking, same oil painting brushwork and candlelight, no text
+CAMERA: pan right 8%
+ADD: two small leather navigation manuals behind a low wooden shelf lip and a triangular cedar quadrant with brass plumb weight
+WHERE: lower right shelf space beneath the hanging astrolabe, never covering the hourglass or pierced brass astrolabe ring
 [195|NARRATOR_NATIVE_en|0.80] Beside the sandglass hangs a heavy cast-brass mariner's astrolabe pierced with wide wind holes. Open cutouts let gusts pass cleanly through while heavy brass holds the ring plumb.
 [PAUSE|2.0]
 [195|NARRATOR_TARGET_es|0.75] Al lado cuelga un disco pesado de metal. Tiene huecos anchos para dejar pasar el viento. Así no oscila mucho sobre el mar. El peso lo mantiene recto.
@@ -850,7 +1062,11 @@
 [PAUSE|2.0]
 [197|NARRATOR_TARGET_es_repeat|0.70] El latón viejo brilla suave bajo la vela. Descansa quieto contra la pared tibia de cedro. Sueltas despacio el anillo grabado. El metal es frío y limpio.
 [PAUSE|4.0]
-[IMAGE|06.3] From 06.2, stepping calmly back from the warm antique brass sheen along the bulkhead toward the nearer corner of the mahogany table and dark wool mat in steady candlelight
+[IMAGE|06.3] From 06
+KEEP: tall oak and leather hourglass, hanging brass astrolabe, dark cedar bulkhead planking, same oil painting brushwork and candlelight, no text
+CAMERA: zoom out 12%
+ADD: dark woven wool mat corner at the nearer edge of the mahogany table
+WHERE: lower left foreground below the bulkhead shelf, never covering the hourglass or hanging astrolabe
 [198|NARRATOR_NATIVE_en|0.80] Returning to the near edge of the wide mahogany table, you see the green soapstone inkwell and white quill. Both rest beside the leather logbook on dark wool.
 [PAUSE|2.0]
 [198|NARRATOR_TARGET_es|0.75] Vuelves al frente de la mesa ancha. Allí espera un tintero de piedra verde. Al lado están la pluma y el libro grueso. Todo descansa en calma sobre la tela.
@@ -882,7 +1098,11 @@
 [PAUSE|2.0]
 [202|NARRATOR_TARGET_es_repeat|0.70] Al lado hay un bote pequeño de metal. Guarda arena fina para secar la tinta húmeda. Junto a él espera una tela seca. Todo muestra mucho orden.
 [PAUSE|4.0]
-[IMAGE|07.1] From 07, closer look into the open circular well of the carved green soapstone inkwell mirroring a tiny lantern spark beside the pale seabird quill and round brass blotting-sand shaker
+[IMAGE|07.1] From 07
+KEEP: carved green soapstone inkwell with open pewter lid, white seabird quill in mahogany tray, thick leather ship logbook, dark woven wool mat, mahogany desk, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 10%
+ADD: one small round brass blotting-sand shaker and a folded clean linen wiping cloth
+WHERE: upper right corner of the dark wool mat beyond the leather logbook, never covering the soapstone inkwell, white quill, or logbook
 [203|NARRATOR_NATIVE_en|0.80] You lift the light seabird quill briefly and set its clean dry nib silently back into the groove. In golden light, the quill is white and soft.
 [PAUSE|2.0]
 [203|NARRATOR_TARGET_es|0.75] Levantas la pluma seca por un instante. La dejas otra vez sin ruido en su bandeja. La punta está muy limpia ahora. La pluma es blanca y suave.
@@ -907,7 +1127,11 @@
 [PAUSE|2.0]
 [206|NARRATOR_TARGET_es_repeat|0.70] Tus dedos siguen filas limpias de tinta marrón. Ninguna mancha rompe el orden de los días. Las hojas quedan planas sobre la mesa. El libro está abierto aquí.
 [PAUSE|4.0]
-[IMAGE|07.2] From 07.1, thick calfskin ship's logbook unlatched and opened flat across the dark wool mat showing neat sepia date columns, Friday's entry, and a tiny sepia coastal island sketch
+[IMAGE|07.2] From 07
+KEEP: green soapstone inkwell, white seabird quill in wooden tray, brown leather ship logbook covers and stitched spine, dark wool mat, mahogany desk, same oil painting brushwork and candlelight, no text
+CAMERA: tilt down 6%
+ADD: open cream rag-paper pages inside the leather covers showing neat sepia columns and a tiny coastal island sketch
+WHERE: open center between the brown leather logbook covers on the dark wool mat, never covering the soapstone inkwell or white quill tray
 [207|NARRATOR_NATIVE_en|0.80] Near the top corner, neat brown handwriting records Friday's watch and steady wind direction beneath the month heading. Orderly dated notes make long sea weeks feel predictable.
 [PAUSE|2.0]
 [207|NARRATOR_TARGET_es|0.75] Arriba en la hoja hay letra clara. Anota el viernes y el viento parejo de la tarde. Todo queda escrito en orden y con cuidado. La página da calma.
@@ -950,7 +1174,11 @@
 [PAUSE|2.0]
 [213|NARRATOR_TARGET_es_repeat|0.70] Cierras suave las tapas de cuero sobre el papel seco. Ajustas los dos cierres de metal con calma. Dejas el libro junto a la regla. Solo el mapa queda abierto.
 [PAUSE|4.0]
-[IMAGE|07.3] From 07.2, logbook covers drawn together and brass clasps latched shut beside the closed pewter inkwell cap, stepping back from the tucked oak chair toward the dark paned stern windows
+[IMAGE|07.3] From 07
+KEEP: green soapstone inkwell with closed pewter lid, white seabird quill in wooden tray, closed clasped leather logbook on dark wool mat, mahogany desk, same oil painting brushwork and candlelight, no text
+CAMERA: zoom out 14%
+ADD: tucked carved oak chair edge beside the desk and dim paned stern windows in the distant background
+WHERE: upper background beyond the far mahogany desk edge, never covering the inkwell, quill, logbook, or dark wool mat
 [214|NARRATOR_NATIVE_en|0.80] You slide the heavy oak chair smoothly back and rise to steady feet on flat pine boards. Ahead, wide slanted stern windows frame dark tropical ocean night.
 [PAUSE|2.0]
 [214|NARRATOR_TARGET_es|0.75] Corres apenas la silla pesada de roble. Te pones de pie sin esfuerzo sobre las tablas. Todo queda en paz detrás de ti. Delante esperan los cristales oscuros.
@@ -1002,7 +1230,11 @@
 [PAUSE|2.0]
 [221|NARRATOR_TARGET_es_repeat|0.70] Descansas los codos sobre la madera suave. Tus hombros bajan sueltos sobre el borde. La brisa toca tus mangas con calma. El viento es cálido y suave.
 [PAUSE|4.0]
-[IMAGE|08.1] From 08, closer framing at the open central casement with the rounded chamfered oak sill smooth in the foreground and wavy hand-blown side glass reflecting faint amber desk candle glints
+[IMAGE|08.1] From 08
+KEEP: five slanted oak-framed stern windows, open central glass casement with forged-brass hook, wavy crown glass panes, chamfered oak window sill, starry Caribbean night sea, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 10%
+ADD: subtle warm amber candle reflections softly gleaming along the wavy hand-blown side panes
+WHERE: closed side glass panes left and right of the open central window, never blocking the open central starry sea view or oak sill
 [222|NARRATOR_NATIVE_en|0.80] Carved oak frames curve beside the open window, holding wavy glass panes lit faintly by desk candles inside. Uninterrupted dark sea night stretches calmly outside.
 [PAUSE|2.0]
 [222|NARRATOR_TARGET_es|0.75] Marcos tallados de roble rodean los lados del hueco abierto. Los vidrios guardan reflejos tibios de la vela. Afuera espera solo la noche. El mar es amplio.
@@ -1033,7 +1265,11 @@
 [PAUSE|2.0]
 [226|NARRATOR_TARGET_es_repeat|0.70] Detrás de tus piernas corre un banco bajo de madera. El suelo plano sostiene tus botas sin esfuerzo. A tu izquierda brillan las velas. La mesa descansa cerca.
 [PAUSE|4.0]
-[IMAGE|08.2] From 08.1, faint golden lantern glow brushing weathered wood grain along the outer oak sill while bright stars shimmer clearly across the open night air and closed leaded panes
+[IMAGE|08.2] From 08
+KEEP: slanted paned stern windows, open central casement, smooth chamfered oak sill, wavy side glass panes, starry Caribbean sea, same oil painting brushwork and candlelight, no text
+CAMERA: pan left 6%
+ADD: edge of the low oak bench locker beneath the stern sill and faint golden lantern glow along the outer sill grain
+WHERE: lower foreground edge below the chamfered oak sill, never covering the open casement, side glass panes, or starry horizon
 [227|NARRATOR_NATIVE_en|0.80] Amber cabin light spills lightly past the weathered oak sill before fading into midnight sea air. Soft and continuous, the cool breeze touches your face.
 [PAUSE|2.0]
 [227|NARRATOR_TARGET_es|0.75] Un poco de luz dorada sale por el borde. Toca la madera exterior y se pierde afuera. El viento sigue amable y parejo. La brisa fresca toca tu cara.
@@ -1064,7 +1300,11 @@
 [PAUSE|2.0]
 [231|NARRATOR_TARGET_es_repeat|0.70] Más allá de la madera el aire es claro y seco. No hay niebla ni humo sobre el mar. Tampoco hay islas o rocas cerca. Solo agua profunda rodea el barco.
 [PAUSE|4.0]
-[IMAGE|08.3] From 08.2, leaning slightly farther and tilting gaze downward over the rounded oak sill past the carved wooden transom rail toward dark sliding ocean water and pale trailing foam below
+[IMAGE|08.3] From 08
+KEEP: open central stern window casement, wide rounded oak sill, carved outer stern rail, dark starry sea outside, same oil painting brushwork and candlelight, no text
+CAMERA: tilt down 12%
+ADD: first faint ribbon of pale ocean foam gliding below the carved stern transom
+WHERE: lower center water area below the outer oak transom rail, never covering the open window frame, oak sill, or upper stars
 [232|NARRATOR_NATIVE_en|0.80] Your shoulders drop lower along the broad oak sill while neck stiffness dissolves into cool sea air. Slowly, your gaze tilts downward toward pale white foam astern.
 [PAUSE|2.0]
 [232|NARRATOR_TARGET_es|0.75] Tus hombros bajan más sobre el borde liso. Tu cuello suelta todo peso en la brisa fresca. Miras despacio hacia el agua oscura abajo. Empiezas a ver espuma blanca.
@@ -1108,7 +1348,11 @@
 [PAUSE|2.0]
 [238|NARRATOR_TARGET_es_repeat|0.70] Más allá de la espuma, las olas largas muestran un borde claro bajo las estrellas. Ninguna isla corta el fondo hoy. Tampoco hay barcos lejos. Solo el mar rodea el casco.
 [PAUSE|4.0]
-[IMAGE|09.1] From 09, closer downward look just behind the heavy oak rudder post where dark swirling eddies glow softly with drifting blue-green sea luminescence and low silent crests
+[IMAGE|09.1] From 09
+KEEP: carved wooden stern gallery rail, dark obsidian ocean water, twin pale foam wake ribbons, blue-green sea luminescence flecks, same oil painting brushwork and night light, no text
+CAMERA: zoom in 12%
+ADD: subtle warm golden reflections from the cabin lantern touching the nearest dark wave crests
+WHERE: narrow strip of dark water directly below the carved stern rail, never covering the widening pale foam ribbons or glowing blue-green sparks
 [239|NARRATOR_NATIVE_en|0.80] Leaning slightly over the oak sill, you watch a low wave curl silently below the stern. Its soft hiss joins the hull murmur while waves pass slowly below.
 [PAUSE|2.0]
 [239|NARRATOR_TARGET_es|0.75] Te inclinas un poco sobre la madera. Miras una ola baja pasar abajo en silencio. Su sonido suave acompaña el murmullo del casco. Las olas pasan despacio abajo.
@@ -1139,7 +1383,11 @@
 [PAUSE|2.0]
 [243|NARRATOR_TARGET_es_repeat|0.70] El barco avanza suave sobre el agua profunda sin ningún esfuerzo. Olas anchas suben la madera trasera. Luego la bajan en silencio. El casco sigue su camino calmo.
 [PAUSE|4.0]
-[IMAGE|09.2] From 09.1, wider view slightly farther astern watching the two pale ribbons of ocean foam widen, soften, and dissolve into dark obsidian swells under silver starlight
+[IMAGE|09.2] From 09
+KEEP: carved wooden stern gallery edge, dark ocean swells, widening twin pale foam wake trails, subtle blue-green sea luminescence, same oil painting brushwork and night light, no text
+CAMERA: zoom out 10%
+ADD: none
+WHERE: none
 [244|NARRATOR_NATIVE_en|0.80] Eyes half shut, you listen to water slipping evenly along lower hull planks. That gentle shushing voice stays smooth and reassuringly old without any sudden break.
 [PAUSE|2.0]
 [244|NARRATOR_TARGET_es|0.75] Con los ojos medio cerrados, escuchas el agua pasar junto a las tablas bajas. El sonido es bajo, suave y parejo. No hay ningún ruido brusco afuera. El mar suena firme y seguro.
@@ -1176,7 +1424,11 @@
 [PAUSE|2.0]
 [249|NARRATOR_TARGET_es_repeat|0.70] Tus párpados pesan un poco mirando la luz de las estrellas en el agua. Nada pide atención clara ni esfuerzo. La vista se suaviza sobre el mar oscuro. Tu frente descansa por completo.
 [PAUSE|4.0]
-[IMAGE|09.3] From 09.2, raising gaze gradually outward across broad, unhurried midnight swells toward the thin silver line where flat indigo water meets the cloudless southern horizon
+[IMAGE|09.3] From 09
+KEEP: carved stern gallery balustrade, dark trailing wake below, broad indigo ocean swells under starlight, same oil painting brushwork and night light, no text
+CAMERA: tilt up 14%
+ADD: thin silver ocean horizon line meeting a cloudless dark starry southern sky
+WHERE: upper third of the sky and sea boundary far beyond the wake, never covering the lower carved stern rail or trailing foam
 [250|NARRATOR_NATIVE_en|0.80] Lifting your gaze gradually from the pale foam below, you follow the broad dark ocean outward mile after quiet mile. Far away, the water looks flat and motionless.
 [PAUSE|2.0]
 [250|NARRATOR_TARGET_es|0.75] Subes la mirada desde la espuma hacia millas de mar abierto. Cerca del barco la luz brilla en puntos suaves. Lejos, el agua parece plana y quieta. Miras hacia el fondo oscuro.
@@ -1220,7 +1472,11 @@
 [PAUSE|2.0]
 [256|NARRATOR_TARGET_es_repeat|0.70] Una estrella clara sube un poco sobre el borde derecho. El barco baja muy suave. Luego la estrella vuelve detrás de una cuerda oscura. Su reflejo brilla en una ola.
 [PAUSE|4.0]
-[IMAGE|10.1] From 10, tilting higher above the dark mizzen shrouds and taut hemp rigging onto steady bright southern star clusters and the soft glowing band of the Milky Way overhead
+[IMAGE|10.1] From 10
+KEEP: stern window frame, dark ship mizzen rigging and shrouds, calm dark ocean horizon, Milky Way starry night sky, same oil painting brushwork and night light, no text
+CAMERA: tilt up 10%
+ADD: none
+WHERE: none
 [257|NARRATOR_NATIVE_en|0.80] Soft clusters of white and pale gold stars sprinkle thickly across the dark Milky Way like distant harbor lanterns. Each star shines in silence, and the sky is calm.
 [PAUSE|2.0]
 [257|NARRATOR_TARGET_es|0.75] Grupos suaves de estrellas blancas y doradas cubren la franja oscura. Brillan de forma pareja como luces de puerto. Cada estrella brilla en silencio. El cielo está en calma.
@@ -1245,7 +1501,11 @@
 [PAUSE|2.0]
 [260|NARRATOR_TARGET_es_repeat|0.70] Vuelves despacio hacia la mesa grande en el centro del cuarto. El aire cálido cubre tus hombros con suavidad. Todo espera tranquilo debajo. La mesa está en silencio.
 [PAUSE|4.0]
-[IMAGE|10.2] From 10.1, central stern glass casement latched shut again, turning calmly back toward the shadowed mahogany desk with closed leather logbook, shut inkwell, and open compass face
+[IMAGE|10.2] From 10
+KEEP: stern window frame, dark ship rigging outside, calm ocean horizon, Milky Way starry sky, same oil painting brushwork and candlelight, no text
+CAMERA: pan left 10%
+ADD: small forged-brass window latch engaged shut and faint warm amber lantern glint on the inner oak window stile
+WHERE: inner left oak window frame and sill edge, never covering the stern window panes, dark rigging, or starry sky
 [261|NARRATOR_NATIVE_en|0.80] Standing beside the open leather logbook, you draw the heavy calfskin cover smoothly across the clean sheet. Both brass clasps press neatly shut for the night.
 [PAUSE|2.0]
 [261|NARRATOR_TARGET_es|0.75] De pie junto al libro, cierras despacio la tapa gruesa de cuero. El papel descansa con un sonido suave. Tocas los dos cierres de metal. El libro queda bien cerrado.
@@ -1276,7 +1536,11 @@
 [PAUSE|2.0]
 [265|NARRATOR_TARGET_es_repeat|0.70] Dentro del cristal, la vela baja despacio en mitad de la noche. Cera líquida dorada rodea la mecha. Unas gotas frías descansan al lado. Están sobre la columna de cera.
 [PAUSE|4.0]
-[IMAGE|10.3] From 10.2, looking up toward the trimmed beeswax candle inside the hanging brass lantern now burning half as bright, casting rich chestnut shadows across the table and starboard bulkhead
+[IMAGE|10.3] From 10
+KEEP: paned stern window frame, dark rigging outside, calm ocean horizon, Milky Way starry sky, shadowed cabin timber edge, same oil painting brushwork and dim candlelight, no text
+CAMERA: zoom out 12%
+ADD: soft dimmed honey-gold lantern glow grazing the upper interior oak beam
+WHERE: upper left interior oak frame margin, never covering the paned stern glass, dark rigging, ocean horizon, or Milky Way sky
 [266|NARRATOR_NATIVE_en|0.80] You trim the dark wick slightly with the brass wheel under the frame until the flame shrinks to a honey teardrop. The candle is small now, and its light is soft.
 [PAUSE|2.0]
 [266|NARRATOR_TARGET_es|0.75] Ajustas la mecha oscura con la rueda pequeña de metal. La llama baja hasta formar una gota tranquila de luz. La vela es pequeña ahora. Su luz es muy suave.
@@ -1334,7 +1598,11 @@
 [PAUSE|2.0]
 [274|NARRATOR_TARGET_es_repeat|0.70] Sueltas tus botas de cuero junto al escalón bajo. Las dejas en orden debajo de la cama. El suelo liso está fresco bajo los pies. Cuelgas tu abrigo y quedas ligero.
 [PAUSE|4.0]
-[IMAGE|11.1] From 11, closer bedside view with the woven linen curtain slid wider on wooden rings, revealing the smooth oak leeboard along the horsehair mattress, crisp white sheet, and curved cedar hull planks
+[IMAGE|11.1] From 11
+KEEP: built-in wooden berth alcove, woven linen curtain on wooden rings, crisp white pillow, folded navy blanket, unlit brass sconce, curved cedar planking, same oil painting brushwork and dim candlelight, no text
+CAMERA: zoom in 10%
+ADD: smooth low oak leeboard rail along the mattress rim and two neatly placed leather boots beneath the bunk
+WHERE: outer lower bed edge and dark pine floor directly below the berth rail, never covering the white pillow, folded blanket, curtain, or sconce
 [275|NARRATOR_NATIVE_en|0.80] You sit gently on the narrow wooden bunk beside scented cedar planks lining the curved hull. The bed is narrow and comfortable, and the wood smells clean.
 [PAUSE|2.0]
 [275|NARRATOR_TARGET_es|0.75] Te sientas suave en el borde de la cama estrecha. Tablas de cedro cubren la pared curva. La cama es estrecha y cómoda. La madera huele bien.
@@ -1371,7 +1639,11 @@
 [PAUSE|2.0]
 [280|NARRATOR_TARGET_es_repeat|0.70] Tus piernas y pies quedan quietos en el colchón. Su relleno firme es parejo y cómodo. Al lado, las tablas de cedro guardan calor suave. Todo el rincón protege tu cuerpo.
 [PAUSE|4.0]
-[IMAGE|11.2] From 11.1, lower reclined view along the crisp white linen sheet toward the neatly folded navy cotton blanket at the foot rail, while the unlit brass sconce catches one faint amber spark
+[IMAGE|11.2] From 11
+KEEP: built-in wooden berth alcove, white pillow, crisp linen sheet, folded navy cotton blanket at foot rail, unlit brass sconce, linen curtain, same oil painting brushwork and dim candlelight, no text
+CAMERA: tilt down 8%
+ADD: none
+WHERE: none
 [281|NARRATOR_NATIVE_en|0.80] Broad southern swells guide the wooden hull smoothly westward without clanking chains or harbor bells. Inside the sheltered bunk, the ship moves forward very slowly.
 [PAUSE|2.0]
 [281|NARRATOR_TARGET_es|0.75] El mar lleva el casco de roble hacia el oeste. No hay ruidos duros ni cadenas aquí. Todo sigue tranquilo dentro de la litera. El barco avanza muy despacio.
@@ -1396,7 +1668,11 @@
 [PAUSE|2.0]
 [284|NARRATOR_TARGET_es_repeat|0.70] Tus manos reposan sobre la manta suave. Tu pecho sube y baja sin prisa ahora. Todo peso del día desaparece ya. Tu cuerpo descansa en la cama.
 [PAUSE|4.0]
-[IMAGE|11.3] From 11.2, breathable navy cotton blanket drawn smoothly up to shoulder level and one side of the heavy linen curtain pulled partway across the bunk opening, framing a narrow twilight band of the cabin
+[IMAGE|11.3] From 11
+KEEP: built-in wooden berth alcove, white pillow, navy cotton blanket, unlit brass sconce, drawn linen curtain folds, curved cedar planks, same oil painting brushwork and dim candlelight, no text
+CAMERA: pan right 8%
+ADD: narrow twilight slice of the mahogany desk edge and distant dark stern glass visible beyond the parted curtain
+WHERE: far right outer edge beyond the linen curtain fold, never covering the berth pillow, blanket, leeboard, or brass sconce
 [285|NARRATOR_NATIVE_en|0.80] Drawing the heavy linen curtain partly closed dims the cabin light softly down to warm dusk. Only a narrow glimpse of the chart table and panes remains.
 [PAUSE|2.0]
 [285|NARRATOR_TARGET_es|0.75] Corres un poco la cortina gruesa de tela. La luz de la cabina baja hasta una penumbra amable. Solo ves parte de la mesa. El rincón queda oscuro y quieto.
@@ -1464,7 +1740,11 @@
 [PAUSE|2.0]
 [295|NARRATOR_TARGET_es_repeat|0.70] Cada ola larga apoya la pared curva contra tu hombro. El cedro sostiene tu lado con calma. Luego la ola pasa despacio detrás del barco. Vuelves al centro tranquilo.
 [PAUSE|4.0]
-[IMAGE|12.1] From 12, lower pillow-level view inside the linen drape where the dimmed brass lantern casts only a small circle of honey gold onto the chart rim while outer oak lockers sink into deep shade
+[IMAGE|12.1] From 12
+KEEP: linen berth curtain framing foreground, swaying dimmed brass lantern, mahogany chart table with rolled charts, paned stern windows with faint stars, same oil painting brushwork and dim candlelight, no text
+CAMERA: tilt down 6%
+ADD: soft stitched top hem of the folded navy cotton blanket in the lower foreground
+WHERE: bottom foreground rim inside the wooden berth, never covering the swaying brass lantern, mahogany chart table, or stern windows
 [296|NARRATOR_NATIVE_en|0.80] Thick oak hull timbers shield your pillow smoothly from wind and waves without a rattle. Beneath your resting spine, the wood of the ship is steady.
 [PAUSE|2.0]
 [296|NARRATOR_TARGET_es|0.75] Tablas gruesas de roble protegen tu almohada detrás. No entra ningún viento frío por la pared. Todo el casco parece antiguo y seguro. La madera del barco es firme.
@@ -1507,7 +1787,11 @@
 [PAUSE|2.0]
 [302|NARRATOR_TARGET_es_repeat|0.70] Sombras suaves suben por las vigas de roble. Rodean con calma la cortina de tu cama. No hay ninguna luz molesta ahora. La sombra cubre el rincón.
 [PAUSE|4.0]
-[IMAGE|12.2] From 12.1, heavier brown oak shadows creeping inward from curved hull ribs and doorway arch, leaving faint starlight across distant stern glass and a thin warm ribbon along the carved chair edge
+[IMAGE|12.2] From 12
+KEEP: linen berth curtain folds, swaying brass lantern, mahogany chart table, carved oak chair silhouette, dark paned stern windows, same oil painting brushwork and low candlelight, no text
+CAMERA: zoom out 6%
+ADD: none
+WHERE: none
 [303|NARRATOR_NATIVE_en|0.80] Your jaw loosens, your temples smooth flat, and open fingers rest slack along the warm blanket edge. Inside the timber berth, every muscle settles into quiet stillness.
 [PAUSE|2.0]
 [303|NARRATOR_TARGET_es|0.75] Tu boca se suelta con calma ahora. Tu frente descansa lisa y sin ninguna tensión. Tus dedos quedan abiertos y quietos sobre la manta. Todo el cuerpo descansa seguro.
@@ -1544,7 +1828,11 @@
 [PAUSE|2.0]
 [308|NARRATOR_TARGET_es_repeat|0.70] La cortina de tela suaviza esa luz sobre la almohada. Suaviza también la manta. Nada brillante llega ya a tus ojos. Solo una línea débil de oro marca la silla.
 [PAUSE|4.0]
-[IMAGE|12.3] From 12.2, deep night rest in the sheltered berth with the distant beeswax candle lowered to a quiet ember, near-complete midnight dusk across the chart table, and soft curtain folds blurred in stillness
+[IMAGE|12.3] From 12
+KEEP: linen berth curtain edges, hanging brass lantern with ember-low flame, shadowed mahogany chart table, darkened stern windows, same oil painting brushwork and midnight dusk, no text
+CAMERA: none
+ADD: none
+WHERE: none
 [309|NARRATOR_NATIVE_en|0.80] Letting your eyelids drop shut, you feel the distant candle warmth fade behind them. The window glass grows dark around the quiet alcove. The candlelight is low over the corner.
 [PAUSE|2.0]
 [309|NARRATOR_TARGET_es|0.75] Cierras los ojos y sientes bajar el calor de la luz lejana. Los cristales de atrás quedan oscuros junto al rincón. La luz de la vela es baja. La sombra cubre el rincón.
@@ -1646,31 +1934,55 @@
 [IMAGE|01] First-person night view through an open oak cabin door with an iron latch into a warm candlelit wooden ship cabin, no people
 [325|NARRATOR_TARGET_es|0.75] Estás sobre la cubierta trasera de un barco español bajo las estrellas claras del Caribe. Delante espera la puerta abierta de roble de la cabina, con luz tibia de vela sobre la madera oscura.
 [PAUSE|2.5]
-[IMAGE|01.1] From 01, subtle leftward shift on the dark quarterdeck planks revealing the hooded binnacle glow and a distant lone helmsman silhouette seen from behind beside the open candlelit oak cabin doorway
+[IMAGE|01.1] From 01
+KEEP: open oak cabin doorway, forged-iron latch, raised timber coaming, warm candlelit wooden cabin interior with floorboards and side table, dark quarterdeck planks, same oil painting brushwork and candlelight, no text
+CAMERA: pan left 6%
+ADD: hooded wooden binnacle glow and one distant night helmsman silhouette seen from behind at the whipstaff
+WHERE: far left open quarterdeck edge beyond the doorway timber frame, never covering the open oak door, iron latch, or lit cabin interior
 [326|NARRATOR_TARGET_es|0.75] A pocos pasos de ti, un marinero de guardia sostiene tranquilo la barra de roble junto a una luz pequeña. Ninguna voz rompe la calma de la cubierta bajo el viento suave y parejo de la noche.
 [PAUSE|2.5]
 [327|NARRATOR_TARGET_es|0.75] Construido en roble y cedro de más de cien pies de largo, el barco grande avanza sin esfuerzo sobre olas largas. Las cuerdas tensas descansan arriba mientras el agua salada roza suave el casco firme.
 [PAUSE|2.5]
-[IMAGE|01.2] From 01.1, two slow steps closer to the open oak cabin doorway, bringing the raised timber coaming, heavy forged-iron latch, crisp floorboards, and warm candlelit corner of a side table inside into sharper focus
+[IMAGE|01.2] From 01
+KEEP: open oak cabin doorway, forged-iron latch, raised timber coaming, warm beeswax candlelit cabin floorboards, side table corner, dark deck planks, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 14%
+ADD: none
+WHERE: none
 [328|NARRATOR_TARGET_es|0.75] Al dar dos pasos más hacia la entrada de roble, ves el borde bajo del umbral y la luz dorada adentro sobre el suelo liso y una cama recogida. Un cierre de hierro espera en el marco firme.
 [PAUSE|2.5]
 [329|NARRATOR_TARGET_es|0.75] Haces una pausa junto a unas cuerdas enrolladas y un barril de madera cerca de la entrada. El aire tibio del mar seca la madera del borde mientras las olas suaves murmuran detrás del casco.
 [PAUSE|2.5]
-[IMAGE|01.3] From 01.2, close threshold view beside coiled hemp halyards and a strapped oak water cask with the cool iron latch within arm's reach and warm cedarwood interior opening indoors
+[IMAGE|01.3] From 01
+KEEP: open oak cabin doorway, forged-iron latch, raised timber coaming, warm candlelit wooden cabin interior, floorboards, side table corner, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 22%
+ADD: one neat coil of hemp halyard rope and a low strapped oak water cask
+WHERE: lower right outer deck planks right beside the doorway jamb, never blocking the threshold coaming, iron latch, or lit interior view
 [330|NARRATOR_TARGET_es|0.75] Apoyas una mano en el hierro fresco de la puerta y pasas el umbral de roble hacia las tablas lisas de adentro. Al entrar, el aire protegido es más calmo y huele a cedro seco y cera tibia.
 [PAUSE|2.5]
 [IMAGE|02] First-person night view of a hanging brass lantern glowing over curved timber hull ribs, bookshelves, sea chart, and hourglass, no people
 [331|NARRATOR_TARGET_es|0.75] Cierras despacio la puerta gruesa de roble sin hacer ruido hasta que encaja el hierro. Al levantar la vista ves vigas curvas de madera junto a estantes con libros y una lámpara de metal colgada arriba.
 [PAUSE|2.5]
-[IMAGE|02.1] From 02, closed heavy vertical oak door behind with tidy cedar lockers holding rolled charts and coiled twine along the bulkhead under soft amber lantern glow
+[IMAGE|02.1] From 02
+KEEP: hanging brass lantern, curved timber hull ribs, built-in bookshelves, side desk with sea chart and hourglass, cedar paneling, same oil painting brushwork and candlelight, no text
+CAMERA: pan left 8%
+ADD: neat rolled paper charts and one small coil of thin twine resting on a lower locker ledge
+WHERE: far left lower cedar locker shelf below the bookshelves, never covering the hanging lantern, sea chart, hourglass, or hull ribs
 [332|NARRATOR_TARGET_es|0.75] Tus dedos tocan un instante las tablas firmes de la puerta cerrada que detiene el viento de cubierta. Lejos debajo del suelo pasa el agua profunda junto al timón mientras el calor suave queda adentro.
 [PAUSE|2.5]
 [333|NARRATOR_TARGET_es|0.75] Sobre las vigas del techo suenan dos toques apagados de la campana del barco cuando la guardia gira el reloj de arena arriba sin voces. Abajo, los rollos de mapas esperan ordenados junto a la pared.
 [PAUSE|2.5]
-[IMAGE|02.2] From 02.1, closer view along the curved starboard cedar hull ribs fastened with wooden treenails and a folded wool coat swaying half an inch on a brass peg
+[IMAGE|02.2] From 02
+KEEP: hanging brass lantern, curved starboard timber hull ribs with wooden treenails, bookshelves, side desk, sea chart, hourglass, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 10%
+ADD: one folded dark wool coat hanging gently on a small brass wall peg
+WHERE: right outer vertical rib edge beside the bookshelves, never covering the desk, sea chart, hourglass, or hanging lantern
 [334|NARRATOR_TARGET_es|0.75] Rozas con calma las curvas lisas de cedro unidas con piezas de madera y sin hierro a la vista. Un abrigo de lana oscila apenas en su gancho mientras flotan aromas de cera, cedro y papel seco.
 [PAUSE|2.5]
-[IMAGE|02.3] From 02.2, upward tilt toward the four-sided brass lantern hanging from the center deck beam on a short iron chain, a steady beeswax teardrop flame casting soft honeyed shadows across ceiling planks
+[IMAGE|02.3] From 02
+KEEP: four-sided hanging brass lantern on its iron chain, steady beeswax flame, curved ceiling deck beam and hull ribs, bookshelves below, same oil painting brushwork and candlelight, no text
+CAMERA: tilt up 10%
+ADD: none
+WHERE: none
 [335|NARRATOR_TARGET_es|0.75] En la viga del centro cuelga una lámpara de metal de cuatro lados en una cadena corta. Dentro del cristal grueso arde una vela alta de cera con una llama firme y dorada hacia el suelo.
 [PAUSE|2.5]
 [336|NARRATOR_TARGET_es|0.75] Sombras blandas pasan por el techo curvo cada vez que la lámpara se mece apenas con las olas. No hay brillos duros en el cuarto y tu respiración sigue con calma el ritmo suave del suelo.
@@ -1680,63 +1992,111 @@
 [PAUSE|2.5]
 [338|NARRATOR_TARGET_es|0.75] Apoyas ambas palmas en el borde liso de la mesa y sientes pequeños clavos de metal en la madera oscura. Aunque el barco sube y baja suave con el mar, la mesa es grande y firme sin temblar.
 [PAUSE|2.5]
-[IMAGE|03.1] From 03, closer angled view of the beveled mahogany table rim studded with tiny flush brass nail heads and one cream vellum corner pinned flat beneath a turned brass weight
+[IMAGE|03.1] From 03
+KEEP: wide mahogany chart table, unrolled Caribbean sea chart, four brass corner weights, wooden parallel ruler, quill, dark paned stern windows behind, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 12%
+ADD: tiny flush brass nail heads spaced cleanly along the beveled mahogany edge
+WHERE: front beveled mahogany table rim nearest the viewer, never covering the unrolled chart, brass weights, ruler, quill, or stern windows
 [339|NARRATOR_TARGET_es|0.75] Sobre las cuatro esquinas del papel claro descansan cuatro pesas redondas de metal para mantener plano el mapa en el aire húmedo del Caribe. Levantas una pesa firme y la dejas otra vez en su lugar.
 [PAUSE|2.5]
-[IMAGE|03.2] From 03.1, leaning gently closer over fine sepia-ink coastlines of Cuba and Hispaniola, miniature fathom numerals, pale blue lagoon washes, and the hinged mahogany parallel ruler
+[IMAGE|03.2] From 03
+KEEP: wide mahogany table, unrolled Caribbean sea chart with sepia coastlines, four brass weights, hinged wooden parallel ruler, quill, stern windows, same oil painting brushwork and candlelight, no text
+CAMERA: tilt down 8%
+ADD: none
+WHERE: none
 [340|NARRATOR_TARGET_es|0.75] Te inclinas despacio y sigues las costas finas en tinta oscura de Cuba, las islas y sus números de profundidad. Pintura azul clara marca aguas bajas junto a una regla doble de madera muy lisa.
 [PAUSE|2.5]
 [341|NARRATOR_TARGET_es|0.75] De pie junto a la mesa en el centro de la cabina, notas que hasta el sonido de las velas altas queda lejos sobre las vigas gruesas. Solo suena el agua tranquila bajo las tablas mientras reina el silencio.
 [PAUSE|2.5]
-[IMAGE|03.3] From 03.2, mahogany parallel ruler lifted slightly beside the lower-right parchment margin pointing toward the ornate painted compass rose and waiting carved oak navigator chair
+[IMAGE|03.3] From 03
+KEEP: wide mahogany table, unrolled sea chart, four brass weights, hinged mahogany parallel ruler, quill, dark paned stern windows, same oil painting brushwork and candlelight, no text
+CAMERA: pan right 8%
+ADD: carved oak back corner of the navigator chair beside the lower-right desk edge
+WHERE: far lower-right floor space beside the table corner, never covering the unrolled chart, compass rose margin, ruler, or stern windows
 [342|NARRATOR_TARGET_es|0.75] Levantas apenas una barra de la regla doble y la dejas bajar con un toque suave sobre la mesa. Luego miras hacia la esquina baja del mapa donde espera una estrella pintada junto a la silla de roble.
 [PAUSE|2.5]
 [IMAGE|04] First-person night view of a painted compass rose on an open chart, brass dividers, candlestick, and a carved oak leather navigator chair, no people
 [343|NARRATOR_TARGET_es|0.75] En la esquina baja del mapa ves una estrella pintada en rojo, azul y oro. De ella salen treinta y dos líneas finas de viento por todo el papel claro para trazar un rumbo recto de puerto a puerto.
 [PAUSE|2.5]
-[IMAGE|04.1] From 04, stepping around the table corner and settling lower into the brass-tacked dark leather seat of the carved oak chair facing the open parchment edge
+[IMAGE|04.1] From 04
+KEEP: open sea chart with painted compass rose, curved brass dividers, tall candlestick, carved oak leather navigator chair with brass tacks, mahogany desk, same oil painting brushwork and candlelight, no text
+CAMERA: zoom out 8%
+ADD: none
+WHERE: none
 [344|NARRATOR_TARGET_es|0.75] Pasas por la esquina de la mesa, corres apenas la silla pesada de roble y te sientas despacio sobre el cuero oscuro con clavos dorados. Tus brazos descansan cómodos porque la silla está cerca de la mesa.
 [PAUSE|2.5]
-[IMAGE|04.2] From 04.1, close seated desk view of the curved brass dividers resting beside a dark wax seal and tall beeswax candlestick along the mahogany chart border
+[IMAGE|04.2] From 04
+KEEP: open sea chart with painted compass rose, curved brass dividers, tall glowing beeswax candlestick, carved oak chair arm, mahogany desk surface, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 14%
+ADD: one small dark red wax seal resting flat beside the parchment margin
+WHERE: narrow strip of bare mahogany right beside the brass dividers, never covering the painted compass rose, candlestick, or carved chair
 [345|NARRATOR_TARGET_es|0.75] Tomas el compás curvo de metal junto a la vela y mides distancias sobre el mapa. En el siglo diecisiete no hay reloj mecánico firme en el mar, por eso la distancia este-oeste se estima por velocidad y rumbo.
 [PAUSE|2.5]
 [346|NARRATOR_TARGET_es|0.75] Vuelves a dejar el compás de metal junto a un sello oscuro de cera en la madera. Arriba en cubierta pasa un solo paso lento del cambio de guardia mientras la luz de vela sigue quieta en la mesa.
 [PAUSE|2.5]
 [347|NARRATOR_TARGET_es|0.75] Apoyas los dedos junto a las islas pintadas y miras los pasos seguros trazados en tinta marrón. Tener una guía clara sobre el mar da paz mientras el mapa antiguo está abierto bajo la luz tibia.
 [PAUSE|2.5]
-[IMAGE|04.3] From 04.2, shifting gaze rightward past the painted coastlines of Cuba and Hispaniola toward gleaming oiled brass hinges, green cloth holders, and cedar boxes along the starboard rim
+[IMAGE|04.3] From 04
+KEEP: open sea chart, painted compass rose, brass dividers, candlestick, carved oak leather chair, mahogany table, same oil painting brushwork and candlelight, no text
+CAMERA: pan right 10%
+ADD: small closed cedarwood instrument case with oiled brass clasp and green cloth holder
+WHERE: far right starboard border of the tabletop past the chart edge, never covering the compass rose, dividers, candlestick, or chair
 [348|NARRATOR_TARGET_es|0.75] Desvías despacio la mirada del mapa abierto hacia el lado derecho de la mesa. Allí esperan cajas de cedro, bisagras limpias y herramientas de metal bajo la luz cálida al alcance de tu mano.
 [PAUSE|2.5]
 [IMAGE|05] First-person night view of a brass gimbaled compass inside an open green-lined cedarwood box beside a warm lantern, no people
 [349|NARRATOR_TARGET_es|0.75] Junto a tu codo descansa una caja de cedro con tela verde junto a una lámpara tibia. Adentro cuelga una brújula en dos anillos perpendiculares de metal que absorben la ola y el centro queda plano.
 [PAUSE|2.5]
-[IMAGE|05.1] From 05, closer downward look into the beveled crystal glass bowl of the brass compass where a silver-tipped needle holds steady beneath the golden fleur-de-lis
+[IMAGE|05.1] From 05
+KEEP: open green-baize-lined cedarwood box, brass gimbaled compass with beveled crystal glass and silver-tipped needle, warm oil lantern, mahogany tabletop, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 14%
+ADD: none
+WHERE: none
 [350|NARRATOR_TARGET_es|0.75] Te acercas al cristal biselado y ves flotar el disco oscuro con sus treinta y dos vientos sin temblar. La aguja fina de plata sigue firme bajo su estrella dorada y la brújula apunta al norte.
 [PAUSE|2.5]
 [351|NARRATOR_TARGET_es|0.75] Los navegantes españoles revisan cada tarde la ligera diferencia entre el norte de la aguja y la estrella polar al cruzar el océano. Corregir ese desvío suave mantiene cada ruta segura y ordenada.
 [PAUSE|2.5]
-[IMAGE|05.2] From 05.1, shifting gaze just behind the green-lined box to a compact mahogany chest with its flat wooden lid slid open, revealing coiled beeswaxed sounding line and a tallow-cupped lead weight
+[IMAGE|05.2] From 05
+KEEP: open green-lined cedarwood compass box, brass gimbaled compass, warm oil lantern, mahogany tabletop, same oil painting brushwork and candlelight, no text
+CAMERA: pan right 9%
+ADD: compact mahogany chest with flat sliding lid slightly ajar showing coiled beeswaxed hemp line and a small lead sounding weight
+WHERE: rear right mahogany table space behind the green-lined compass box, never covering the gimbaled compass, cedar box, or lantern
 [352|NARRATOR_TARGET_es|0.75] Detrás de la brújula descansa una cajita plana de caoba con tapa corrediza. Adentro guarda cuerda encerada y una pesa de plomo para medir aguas bajas cerca de las costas antes del anochecer.
 [PAUSE|2.5]
 [353|NARRATOR_TARGET_es|0.75] Cierras despacio la tapa plana en su ranura sobre la cuerda encerada y pasas la mano por encima. No sientes ninguna astilla porque la caja es de madera suave y deja la mesa en orden.
 [PAUSE|2.5]
-[IMAGE|05.3] From 05.2, mahogany chest lid slid smoothly closed again as gaze lifts calmly toward the dark horizontal planking of the starboard bulkhead with leather straps and aged brass
+[IMAGE|05.3] From 05
+KEEP: open green-lined cedarwood compass box, brass gimbaled compass, warm oil lantern, mahogany desk rim, same oil painting brushwork and candlelight, no text
+CAMERA: tilt up 10%
+ADD: none
+WHERE: none
 [354|NARRATOR_TARGET_es|0.75] Alzas la mirada más allá de la llama cálida hacia la pared derecha del camarote. Sobre las tablas oscuras esperan los instrumentos de tiempo y altura bañados por un resplandor suave de miel.
 [PAUSE|2.5]
 [IMAGE|06] First-person night view of a tall oak and leather hourglass beside a hanging brass astrolabe on a wooden bulkhead, no people
 [355|NARRATOR_TARGET_es|0.75] Junto a un mapa enrollado se alza una ampolleta de treinta minutos entre postes de roble y cuero. Se gira cuarenta y ocho veces al día para evitar la humedad que traba los relojes de una hora.
 [PAUSE|2.5]
-[IMAGE|06.1] From 06, closer view of the narrow glass waist inside turned oak pillars and riveted leather bands with a whisper-thin stream of pale sand falling silently into a soft cone below
+[IMAGE|06.1] From 06
+KEEP: tall oak and leather thirty-minute hourglass, narrow glass waist with pale falling sand, hanging pierced brass astrolabe, dark cedar bulkhead planking, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 12%
+ADD: none
+WHERE: none
 [356|NARRATOR_TARGET_es|0.75] Miras el centro fino del cristal donde un hilo suave de arena clara cae hacia el cono de abajo sin ruido alguno. Sin resortes ni golpes de metal, el reloj de arena es silencioso.
 [PAUSE|2.5]
-[IMAGE|06.2] From 06.1, shifting slightly to the heavy five-pound pierced cast-brass mariner's astrolabe hanging from a worn leather loop beside engraved degree markings and a triangular cedar quadrant
+[IMAGE|06.2] From 06
+KEEP: tall oak and leather hourglass, hanging pierced cast-brass mariner's astrolabe on leather loop, wooden bulkhead planking, same oil painting brushwork and candlelight, no text
+CAMERA: pan right 8%
+ADD: two small leather navigation manuals behind a low wooden shelf lip and a triangular cedar quadrant with brass plumb weight
+WHERE: lower right shelf space beneath the hanging astrolabe, never covering the hourglass or pierced brass astrolabe ring
 [357|NARRATOR_TARGET_es|0.75] Al lado de la ampolleta cuelga una pesada pieza redonda de latón con grandes huecos abiertos. A diferencia de discos cerrados, el viento pasa por las aberturas mientras el peso mantiene el anillo recto.
 [PAUSE|2.5]
 [358|NARRATOR_TARGET_es|0.75] Sostienes con dos dedos el anillo frío con grados grabados que permite medir la altura del sol o la estrella polar con gran calma. Al lado descansan guías de cuero y un cuadrante quieto.
 [PAUSE|2.5]
 [359|NARRATOR_TARGET_es|0.75] La sal del mar da al disco grabado un tono antiguo bajo la vela cercana. Sientes la superficie fresca en tus dedos y lo sueltas con suavidad porque el metal es frío y limpio.
 [PAUSE|2.5]
-[IMAGE|06.3] From 06.2, stepping calmly back from the warm antique brass sheen along the bulkhead toward the nearer corner of the mahogany table and dark wool mat in steady candlelight
+[IMAGE|06.3] From 06
+KEEP: tall oak and leather hourglass, hanging brass astrolabe, dark cedar bulkhead planking, same oil painting brushwork and candlelight, no text
+CAMERA: zoom out 12%
+ADD: dark woven wool mat corner at the nearer edge of the mahogany table
+WHERE: lower left foreground below the bulkhead shelf, never covering the hourglass or hanging astrolabe
 [360|NARRATOR_TARGET_es|0.75] Regresas despacio hacia el borde cercano de la mesa de caoba. Frente a ti esperan el tintero de piedra verde, la pluma clara y el libro grueso de cuero sobre una tela oscura.
 [PAUSE|2.5]
 [IMAGE|07] First-person night view of a green soapstone inkwell, white seabird quill in a wooden tray, and thick leather ship logbook on a dark mat, no people
@@ -1748,7 +2108,11 @@
 [PAUSE|2.5]
 [364|NARRATOR_TARGET_es|0.75] Al otro lado del libro descansa un bote redondo de metal con agujeros lleno de arena fina para secar la tinta al instante sin manchar las hojas cuando el barco oscila sobre el mar.
 [PAUSE|2.5]
-[IMAGE|07.1] From 07, closer look into the open circular well of the carved green soapstone inkwell mirroring a tiny lantern spark beside the pale seabird quill and round brass blotting-sand shaker
+[IMAGE|07.1] From 07
+KEEP: carved green soapstone inkwell with open pewter lid, white seabird quill in mahogany tray, thick leather ship logbook, dark woven wool mat, mahogany desk, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 10%
+ADD: one small round brass blotting-sand shaker and a folded clean linen wiping cloth
+WHERE: upper right corner of the dark wool mat beyond the leather logbook, never covering the soapstone inkwell, white quill, or logbook
 [365|NARRATOR_TARGET_es|0.75] Tomas apenas la pluma por su caña ligera, compruebas que la punta está seca y limpia, y la dejas de nuevo en el surco sin sonido. Bajo la luz dorada, la pluma es blanca y suave.
 [PAUSE|2.5]
 [366|NARRATOR_TARGET_es|0.75] Sobre la tela oscura de lana descansa el libro grueso de cuero del barco con sus dos cierres de metal sueltos. Pasas la mano abierta por la tapa marrón y sientes el cuero suave y tibio.
@@ -1757,7 +2121,11 @@
 [PAUSE|2.5]
 [368|NARRATOR_TARGET_es|0.75] Pasas los dedos por las filas parejas de tinta marrón sin borrones ni prisa. Leer esas notas tranquilas da sensación de orden mientras el libro está abierto aquí sobre la tela oscura.
 [PAUSE|2.5]
-[IMAGE|07.2] From 07.1, thick calfskin ship's logbook unlatched and opened flat across the dark wool mat showing neat sepia date columns, Friday's entry, and a tiny sepia coastal island sketch
+[IMAGE|07.2] From 07
+KEEP: green soapstone inkwell, white seabird quill in wooden tray, brown leather ship logbook covers and stitched spine, dark wool mat, mahogany desk, same oil painting brushwork and candlelight, no text
+CAMERA: tilt down 6%
+ADD: open cream rag-paper pages inside the leather covers showing neat sepia columns and a tiny coastal island sketch
+WHERE: open center between the brown leather logbook covers on the dark wool mat, never covering the soapstone inkwell or white quill tray
 [369|NARRATOR_TARGET_es|0.75] En la parte alta de la hoja izquierda, la letra clara anota el viernes y la dirección tranquila del viento. Todo queda escrito en orden y los días sobre el agua parecen seguros y claros.
 [PAUSE|2.5]
 [370|NARRATOR_TARGET_es|0.75] Justo debajo de la nota del viernes hay un dibujo pequeño en tinta oscura de dos colinas lejanas vistas antes de caer el sol. Nada pide trabajo esta noche en el diario del barco.
@@ -1772,7 +2140,11 @@
 [PAUSE|2.5]
 [375|NARRATOR_TARGET_es|0.75] Antes de levantarte, juntas despacio las tapas gruesas de cuero sobre la hoja limpia y cierras los dos broches de metal. Dejas el lomo recto junto a la regla y solo queda abierto el mapa.
 [PAUSE|2.5]
-[IMAGE|07.3] From 07.2, logbook covers drawn together and brass clasps latched shut beside the closed pewter inkwell cap, stepping back from the tucked oak chair toward the dark paned stern windows
+[IMAGE|07.3] From 07
+KEEP: green soapstone inkwell with closed pewter lid, white seabird quill in wooden tray, closed clasped leather logbook on dark wool mat, mahogany desk, same oil painting brushwork and candlelight, no text
+CAMERA: zoom out 14%
+ADD: tucked carved oak chair edge beside the desk and dim paned stern windows in the distant background
+WHERE: upper background beyond the far mahogany desk edge, never covering the inkwell, quill, logbook, or dark wool mat
 [376|NARRATOR_TARGET_es|0.75] Empujas apenas la silla pesada de roble y te levantas con calma sobre las tablas lisas del suelo. Atrás queda el asiento en orden mientras delante esperan los cristales anchos frente a la noche.
 [PAUSE|2.5]
 [377|NARRATOR_TARGET_es|0.75] Echas una última mirada tranquila hacia el tintero, la pluma y el libro cerrado bajo la luz tibia. Nada pide cuidado en el escritorio y la silla queda junto a la mesa detrás de ti.
@@ -1792,7 +2164,11 @@
 [PAUSE|2.5]
 [383|NARRATOR_TARGET_es|0.75] Acomodas ambos codos sobre el roble suavizado por el sol y la sal y sueltas los hombros por completo. El viento parejo roza tu cara y mueve apenas tus mangas porque el viento es cálido y suave.
 [PAUSE|2.5]
-[IMAGE|08.1] From 08, closer framing at the open central casement with the rounded chamfered oak sill smooth in the foreground and wavy hand-blown side glass reflecting faint amber desk candle glints
+[IMAGE|08.1] From 08
+KEEP: five slanted oak-framed stern windows, open central glass casement with forged-brass hook, wavy crown glass panes, chamfered oak window sill, starry Caribbean night sea, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 10%
+ADD: subtle warm amber candle reflections softly gleaming along the wavy hand-blown side panes
+WHERE: closed side glass panes left and right of the open central window, never blocking the open central starry sea view or oak sill
 [384|NARRATOR_TARGET_es|0.75] Miras a los lados de la hoja abierta donde marcos gruesos de roble sujetan cristales ondulados con reflejos dorados de la mesa. Más allá del borde de madera se extiende solo la noche abierta sobre el agua.
 [PAUSE|2.5]
 [385|NARRATOR_TARGET_es|0.75] Cierras los ojos unos segundos solo para sentir la brisa tibia cruzar por tus sienes mientras atrás la cabina queda quieta y abrigada. Tu respiración se vuelve honda al ritmo parejo de las olas.
@@ -1803,7 +2179,11 @@
 [PAUSE|2.5]
 [388|NARRATOR_TARGET_es|0.75] Detrás de tus pantorrillas corre el banco bajo de madera y el suelo liso sostiene firme tus botas sin esfuerzo. A tu izquierda dentro de la cabina, las velas del escritorio dan compañía suave.
 [PAUSE|2.5]
-[IMAGE|08.2] From 08.1, faint golden lantern glow brushing weathered wood grain along the outer oak sill while bright stars shimmer clearly across the open night air and closed leaded panes
+[IMAGE|08.2] From 08
+KEEP: slanted paned stern windows, open central casement, smooth chamfered oak sill, wavy side glass panes, starry Caribbean sea, same oil painting brushwork and candlelight, no text
+CAMERA: pan left 6%
+ADD: edge of the low oak bench locker beneath the stern sill and faint golden lantern glow along the outer sill grain
+WHERE: lower foreground edge below the chamfered oak sill, never covering the open casement, side glass panes, or starry horizon
 [389|NARRATOR_TARGET_es|0.75] Cuando la lámpara oscila apenas adentro, algo de luz dorada roza la madera exterior y se apaga en la noche. El aire sigue continuo sobre tus mejillas y la brisa fresca toca tu cara.
 [PAUSE|2.5]
 [390|NARRATOR_TARGET_es|0.75] Miras hacia los cristales cerrados a los lados y ves estrellas limpias brillar a través del vidrio ondulado junto al reflejo débil de la vela. Ningún vidrio suena contra el viento suave del mar.
@@ -1814,7 +2194,11 @@
 [PAUSE|2.5]
 [393|NARRATOR_TARGET_es|0.75] Más allá de la madera de popa el aire de medianoche es claro, seco y amable sin niebla ni costas cerca. Millas de mar profundo rodean el barco entero bajo una noche ancha y sin fronteras.
 [PAUSE|2.5]
-[IMAGE|08.3] From 08.2, leaning slightly farther and tilting gaze downward over the rounded oak sill past the carved wooden transom rail toward dark sliding ocean water and pale trailing foam below
+[IMAGE|08.3] From 08
+KEEP: open central stern window casement, wide rounded oak sill, carved outer stern rail, dark starry sea outside, same oil painting brushwork and candlelight, no text
+CAMERA: tilt down 12%
+ADD: first faint ribbon of pale ocean foam gliding below the carved stern transom
+WHERE: lower center water area below the outer oak transom rail, never covering the open window frame, oak sill, or upper stars
 [394|NARRATOR_TARGET_es|0.75] Con los brazos sueltos sobre el borde de roble, tus hombros bajan un poco más y el cuello se relaja en el aire fresco. Poco a poco tu vista baja hacia el agua oscura detrás del timón.
 [PAUSE|2.5]
 [395|NARRATOR_TARGET_es|0.75] Te asomas apenas por la madera lisa para seguir el rastro del casco sobre el agua oscura. Burbujas claras murmuran detrás del timón con un ritmo manso mientras el agua suena suave abajo.
@@ -1830,7 +2214,11 @@
 [PAUSE|2.5]
 [400|NARRATOR_TARGET_es|0.75] Más allá de la espuma blanca, el mar ancho forma olas largas y oscuras con bordes de plata bajo las estrellas. Ninguna vela lejana ni isla rompe la línea lisa del fondo.
 [PAUSE|2.5]
-[IMAGE|09.1] From 09, closer downward look just behind the heavy oak rudder post where dark swirling eddies glow softly with drifting blue-green sea luminescence and low silent crests
+[IMAGE|09.1] From 09
+KEEP: carved wooden stern gallery rail, dark obsidian ocean water, twin pale foam wake ribbons, blue-green sea luminescence flecks, same oil painting brushwork and night light, no text
+CAMERA: zoom in 12%
+ADD: subtle warm golden reflections from the cabin lantern touching the nearest dark wave crests
+WHERE: narrow strip of dark water directly below the carved stern rail, never covering the widening pale foam ribbons or glowing blue-green sparks
 [401|NARRATOR_TARGET_es|0.75] Te inclinas un poco más sobre el borde liso de roble y miras una ola baja pasar en silencio bajo la popa. Su sonido blando se une al murmullo del casco mientras las olas pasan despacio abajo.
 [PAUSE|2.5]
 [402|NARRATOR_TARGET_es|0.75] Donde la luz débil de la cabina sale por la ventana abierta, pequeños reflejos dorados bailan un instante sobre el agua oscura. Más lejos, la luz de las estrellas toca las ondas suaves.
@@ -1841,7 +2229,11 @@
 [PAUSE|2.5]
 [405|NARRATOR_TARGET_es|0.75] Bajo el agua oscura sientes la quilla firme de roble abrir paso sin esfuerzo ni resistencia. Las olas largas pasan suaves debajo de las tablas, suben apenas la popa y la dejan bajar en silencio.
 [PAUSE|2.5]
-[IMAGE|09.2] From 09.1, wider view slightly farther astern watching the two pale ribbons of ocean foam widen, soften, and dissolve into dark obsidian swells under silver starlight
+[IMAGE|09.2] From 09
+KEEP: carved wooden stern gallery edge, dark ocean swells, widening twin pale foam wake trails, subtle blue-green sea luminescence, same oil painting brushwork and night light, no text
+CAMERA: zoom out 10%
+ADD: none
+WHERE: none
 [406|NARRATOR_TARGET_es|0.75] Con los ojos medio cerrados junto al borde, escuchas solo el murmullo continuo del agua por las tablas bajas. El mar pasa liso contra la madera firme con una voz antigua y amable que da seguridad.
 [PAUSE|2.5]
 [407|NARRATOR_TARGET_es|0.75] Vuelves a mirar hacia el timón y ves otro rastro suave de luz azul y verde pasar bajo el agua. Brilla un momento en la oscuridad y sigue atrás, mientras el mar oscuro es muy tranquilo.
@@ -1854,7 +2246,11 @@
 [PAUSE|2.5]
 [411|NARRATOR_TARGET_es|0.75] Tus párpados se sienten más pesados mientras miras el brillo de plata sobre las olas oscuras. No necesitas enfocar ningún punto y la vista se suaviza sobre el movimiento lento del mar.
 [PAUSE|2.5]
-[IMAGE|09.3] From 09.2, raising gaze gradually outward across broad, unhurried midnight swells toward the thin silver line where flat indigo water meets the cloudless southern horizon
+[IMAGE|09.3] From 09
+KEEP: carved stern gallery balustrade, dark trailing wake below, broad indigo ocean swells under starlight, same oil painting brushwork and night light, no text
+CAMERA: tilt up 14%
+ADD: thin silver ocean horizon line meeting a cloudless dark starry southern sky
+WHERE: upper third of the sky and sea boundary far beyond the wake, never covering the lower carved stern rail or trailing foam
 [412|NARRATOR_TARGET_es|0.75] Subes despacio la mirada desde la espuma abajo y sigues la superficie oscura por millas de mar abierto. Cerca brilla la luz en el agua y lejos el océano parece plano bajo el cielo del sur.
 [PAUSE|2.5]
 [413|NARRATOR_TARGET_es|0.75] Subes la mirada poco a poco desde el agua hacia la línea fina de plata donde el mar encuentra la noche. Todo el cielo queda limpio de este a oeste porque no hay islas cerca hoy.
@@ -1870,7 +2266,11 @@
 [PAUSE|2.5]
 [418|NARRATOR_TARGET_es|0.75] Eliges una estrella clara y firme sobre el borde derecho y la ves subir apenas cuando el barco baja suave. Luego vuelve tranquila detrás de una cuerda tensa de cáñamo, dejando un breve reflejo sobre una ola lejana.
 [PAUSE|2.5]
-[IMAGE|10.1] From 10, tilting higher above the dark mizzen shrouds and taut hemp rigging onto steady bright southern star clusters and the soft glowing band of the Milky Way overhead
+[IMAGE|10.1] From 10
+KEEP: stern window frame, dark ship mizzen rigging and shrouds, calm dark ocean horizon, Milky Way starry night sky, same oil painting brushwork and night light, no text
+CAMERA: tilt up 10%
+ADD: none
+WHERE: none
 [419|NARRATOR_TARGET_es|0.75] Alrededor de esa luz brillante, grupos de estrellas blancas y de oro pálido cubren la franja oscura del cielo. Brillan parejo sin parpadear duro, cada estrella brilla en silencio y el cielo está en calma.
 [PAUSE|2.5]
 [420|NARRATOR_TARGET_es|0.75] Al oír el agua abajo mientras miras esas luces quietas arriba, el tiempo va más despacio en tu pecho. Nada pide acción esta noche sobre la mar tranquila.
@@ -1879,7 +2279,11 @@
 [PAUSE|2.5]
 [422|NARRATOR_TARGET_es|0.75] Caminas con calma de vuelta hacia la mesa grande y sientes otra vez el calor suave de la cabina en tus hombros. Todo espera tranquilo bajo la lámpara y la mesa está en silencio.
 [PAUSE|2.5]
-[IMAGE|10.2] From 10.1, central stern glass casement latched shut again, turning calmly back toward the shadowed mahogany desk with closed leather logbook, shut inkwell, and open compass face
+[IMAGE|10.2] From 10
+KEEP: stern window frame, dark ship rigging outside, calm ocean horizon, Milky Way starry sky, same oil painting brushwork and candlelight, no text
+CAMERA: pan left 10%
+ADD: small forged-brass window latch engaged shut and faint warm amber lantern glint on the inner oak window stile
+WHERE: inner left oak window frame and sill edge, never covering the stern window panes, dark rigging, or starry sky
 [423|NARRATOR_TARGET_es|0.75] De pie junto al libro abierto, levantas la tapa pesada de cuero sobre la hoja limpia y las hojas descansan con un suspiro blando. Aprietas los dos cierres de metal en su lugar hasta cerrar el libro por hoy.
 [PAUSE|2.5]
 [424|NARRATOR_TARGET_es|0.75] Colocas el libro cerrado en orden sobre la tela oscura junto al borde de la regla de madera. Al lado, la tapa pequeña del tintero de piedra baja con un clic leve.
@@ -1890,7 +2294,11 @@
 [PAUSE|2.5]
 [427|NARRATOR_TARGET_es|0.75] Dentro del cristal de la lámpara, la vela alta baja casi a la mitad de su guardia nocturna. Un pequeño espejo de cera líquida dorada rodea la mecha curva, mientras gotas frías descansan al lado sobre la columna blanca.
 [PAUSE|2.5]
-[IMAGE|10.3] From 10.2, looking up toward the trimmed beeswax candle inside the hanging brass lantern now burning half as bright, casting rich chestnut shadows across the table and starboard bulkhead
+[IMAGE|10.3] From 10
+KEEP: paned stern window frame, dark rigging outside, calm ocean horizon, Milky Way starry sky, shadowed cabin timber edge, same oil painting brushwork and dim candlelight, no text
+CAMERA: zoom out 12%
+ADD: soft dimmed honey-gold lantern glow grazing the upper interior oak beam
+WHERE: upper left interior oak frame margin, never covering the paned stern glass, dark rigging, ocean horizon, or Milky Way sky
 [428|NARRATOR_TARGET_es|0.75] Alzas la mano a la rueda pequeña bajo el marco y recortas con calma la punta oscura de la mecha. La llama baja hasta ser una gota tranquila de miel dorada. La vela es pequeña ahora y su luz es muy suave.
 [PAUSE|2.5]
 [429|NARRATOR_TARGET_es|0.75] Bajo esta luz más baja, la madera de la mesa toma un tono marrón más profundo. El mapa claro pierde todo brillo fuerte y toma el color cálido de la almendra. Sombras suaves entran desde los armarios.
@@ -1912,7 +2320,11 @@
 [PAUSE|2.5]
 [436|NARRATOR_TARGET_es|0.75] Desatas despacio tus botas de cuero junto al escalón bajo y las colocas en orden debajo de la cama. Las tablas frescas reciben tus pies y al colgar tu abrigo quedan ligeros tus hombros.
 [PAUSE|2.5]
-[IMAGE|11.1] From 11, closer bedside view with the woven linen curtain slid wider on wooden rings, revealing the smooth oak leeboard along the horsehair mattress, crisp white sheet, and curved cedar hull planks
+[IMAGE|11.1] From 11
+KEEP: built-in wooden berth alcove, woven linen curtain on wooden rings, crisp white pillow, folded navy blanket, unlit brass sconce, curved cedar planking, same oil painting brushwork and dim candlelight, no text
+CAMERA: zoom in 10%
+ADD: smooth low oak leeboard rail along the mattress rim and two neatly placed leather boots beneath the bunk
+WHERE: outer lower bed edge and dark pine floor directly below the berth rail, never covering the white pillow, folded blanket, curtain, or sconce
 [437|NARRATOR_TARGET_es|0.75] Te sientas con suavidad en el borde del colchón firme que cede apenas bajo tu peso. Un listón bajo sujeta las sábanas mientras la cama es estrecha y cómoda y la madera huele bien.
 [PAUSE|2.5]
 [438|NARRATOR_TARGET_es|0.75] Subes las piernas con calma sobre la sábana fresca, estiras los pies hacia el borde y sueltas las pantorrillas. Tu espalda se apoya pareja sobre el colchón y la cabeza descansa en la almohada.
@@ -1925,7 +2337,11 @@
 [PAUSE|2.5]
 [442|NARRATOR_TARGET_es|0.75] Con las rodillas sueltas sientes los pies hundirse apenas en el colchón firme de crin sin huecos ni durezas. El cedro seco junto al codo cierra un refugio amable y quieto a tu lado.
 [PAUSE|2.5]
-[IMAGE|11.2] From 11.1, lower reclined view along the crisp white linen sheet toward the neatly folded navy cotton blanket at the foot rail, while the unlit brass sconce catches one faint amber spark
+[IMAGE|11.2] From 11
+KEEP: built-in wooden berth alcove, white pillow, crisp linen sheet, folded navy cotton blanket at foot rail, unlit brass sconce, linen curtain, same oil painting brushwork and dim candlelight, no text
+CAMERA: tilt down 8%
+ADD: none
+WHERE: none
 [443|NARRATOR_TARGET_es|0.75] Desde abajo sientes el casco de roble deslizarse sobre millas de agua abierta bajo vientos constantes. Sin prisa ni ruidos duros, el barco avanza muy despacio mientras descansas en la litera.
 [PAUSE|2.5]
 [444|NARRATOR_TARGET_es|0.75] Alcanzas con los dedos el borde doblado de la manta oscura de algodón junto a tus rodillas. Su tejido grueso pero ligero espera con suavidad para abrigarte sin peso en la noche.
@@ -1934,7 +2350,11 @@
 [PAUSE|2.5]
 [446|NARRATOR_TARGET_es|0.75] Apoyas las palmas sobre la tela tibia en tu pecho y sigues el vaivén lento de tu respiración. Sin tareas pendientes hasta el alba, tu cuerpo descansa en la cama por completo.
 [PAUSE|2.5]
-[IMAGE|11.3] From 11.2, breathable navy cotton blanket drawn smoothly up to shoulder level and one side of the heavy linen curtain pulled partway across the bunk opening, framing a narrow twilight band of the cabin
+[IMAGE|11.3] From 11
+KEEP: built-in wooden berth alcove, white pillow, navy cotton blanket, unlit brass sconce, drawn linen curtain folds, curved cedar planks, same oil painting brushwork and dim candlelight, no text
+CAMERA: pan right 8%
+ADD: narrow twilight slice of the mahogany desk edge and distant dark stern glass visible beyond the parted curtain
+WHERE: far right outer edge beyond the linen curtain fold, never covering the berth pillow, blanket, leeboard, or brass sconce
 [447|NARRATOR_TARGET_es|0.75] Corres un poco la cortina pesada de lino y filtras la luz de la cabina hacia una penumbra dulce. Apenas asoma la mesa a través de la abertura mientras tu rincón queda abrigado y sereno.
 [PAUSE|2.5]
 [448|NARRATOR_TARGET_es|0.75] Hundes la cabeza en la almohada blanda y dejas caer los codos junto a la madera tibia de cedro. Fuera de la cortina todo el cuarto entra en silencio mientras tus ojos se cierran a medias.
@@ -1958,7 +2378,11 @@
 [PAUSE|2.5]
 [457|NARRATOR_TARGET_es|0.75] Cuando una ola larga pasa debajo de las tablas bajas, la pared curva de cedro sostiene suave tu costado y luego vuelve al centro nivelado, meciendo tus pensamientos hasta el silencio.
 [PAUSE|2.5]
-[IMAGE|12.1] From 12, lower pillow-level view inside the linen drape where the dimmed brass lantern casts only a small circle of honey gold onto the chart rim while outer oak lockers sink into deep shade
+[IMAGE|12.1] From 12
+KEEP: linen berth curtain framing foreground, swaying dimmed brass lantern, mahogany chart table with rolled charts, paned stern windows with faint stars, same oil painting brushwork and dim candlelight, no text
+CAMERA: tilt down 6%
+ADD: soft stitched top hem of the folded navy cotton blanket in the lower foreground
+WHERE: bottom foreground rim inside the wooden berth, never covering the swaying brass lantern, mahogany chart table, or stern windows
 [458|NARRATOR_TARGET_es|0.75] Gruesos tablones de roble separan tu almohada del mar abierto sin grietas ni vibraciones. Todo el armazón guarda calor seco y calma porque la madera del barco es firme.
 [PAUSE|2.5]
 [459|NARRATOR_TARGET_es|0.75] Al apoyar una oreja de lado en la almohada escuchas claro el roce continuo del mar que pasa liso por las tablas gruesas exteriores sin golpes, solo un murmullo antiguo y paciente.
@@ -1973,7 +2397,11 @@
 [PAUSE|2.5]
 [464|NARRATOR_TARGET_es|0.75] Sombras tibias avanzan despacio por las vigas oscuras y suavizan cada línea alrededor de tu almohada y tu manta. Todo brillo duro se apaga y la sombra cubre el rincón con calma.
 [PAUSE|2.5]
-[IMAGE|12.2] From 12.1, heavier brown oak shadows creeping inward from curved hull ribs and doorway arch, leaving faint starlight across distant stern glass and a thin warm ribbon along the carved chair edge
+[IMAGE|12.2] From 12
+KEEP: linen berth curtain folds, swaying brass lantern, mahogany chart table, carved oak chair silhouette, dark paned stern windows, same oil painting brushwork and low candlelight, no text
+CAMERA: zoom out 6%
+ADD: none
+WHERE: none
 [465|NARRATOR_TARGET_es|0.75] Sueltas del todo la mandíbula y dejas liso el entrecejo mientras tus dedos quedan abiertos e inmóviles sobre la manta tibia. Cada parte de tu cuerpo queda libre para descansar sin esfuerzo.
 [PAUSE|2.5]
 [466|NARRATOR_TARGET_es|0.75] Aire suave de medianoche entra arriba por las rendijas sin alcanzar tus hombros ni mover el abrigo bajo la manta. El cedro y el algodón mantienen tu rincón tibio mientras sigue la guardia.
@@ -1986,7 +2414,11 @@
 [PAUSE|2.5]
 [470|NARRATOR_TARGET_es|0.75] La cortina junto a la cama filtra esa luz dorada en una penumbra suave sobre tu almohada y tu manta. Nada brillante toca ya tus párpados. Solo una línea débil de oro marca el arco de la puerta y la silla quieta.
 [PAUSE|2.5]
-[IMAGE|12.3] From 12.2, deep night rest in the sheltered berth with the distant beeswax candle lowered to a quiet ember, near-complete midnight dusk across the chart table, and soft curtain folds blurred in stillness
+[IMAGE|12.3] From 12
+KEEP: linen berth curtain edges, hanging brass lantern with ember-low flame, shadowed mahogany chart table, darkened stern windows, same oil painting brushwork and midnight dusk, no text
+CAMERA: none
+ADD: none
+WHERE: none
 [471|NARRATOR_TARGET_es|0.75] Cierras por completo los párpados y sientes bajar detrás el calor lejano de la vela. Hasta los reflejos pálidos de las ventanas se apagan en sombra tranquila. La luz de la vela es baja y la sombra cubre el rincón.
 [PAUSE|2.5]
 [472|NARRATOR_TARGET_es|0.75] Una última brisa suave pasa por las rendijas altas, roza tu frente y trae el olor limpio del mar abierto. Pasa sobre la cortina de lino sin mover el calor recogido bajo la manta, dejando el aire calmo adentro.
