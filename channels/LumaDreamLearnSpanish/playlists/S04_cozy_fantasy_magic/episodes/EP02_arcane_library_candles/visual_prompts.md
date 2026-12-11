@@ -61,13 +61,13 @@ SUBIMAGE 04.3: From 04
 KEEP: curved oak bookcases, clear blown-glass candle brackets, crimson wool carpet, upper rolling oak ladder, same oil painting brushwork and candlelight, no text
 CAMERA: zoom in 10%
 ADD: recessed antique oak table holding brass scales, smooth sapphire pebbles, and sealed blue and emerald glass inkwells
-WHERE: lower left arched shelf recess beside the aisle bend, never covering the central wool carpet or blown-glass sconces
+WHERE: lower left corner beside the nearest carved oak shelf pillar and crimson wool carpet border, never covering the central wool carpet or blown-glass sconces
 PROMPT: First-person night view inside a quiet arched library side chamber beneath a midnight-blue dome painted with pale gold constellations, curved oak desk, amber box, and sealed glass inkwells in warm candlelight, no people, 16:9, no text
 SUBIMAGE 05.1: From 05
-KEEP: midnight-blue domed ceiling painted with pale gold constellations, curved oak desk, amber box, sealed glass inkwells, warm candlelight, same oil painting brushwork and candlelight, no text
+KEEP: midnight-blue domed ceiling painted with pale gold constellations, curved oak desk, amber box, ivory paper knife, closed dove-gray leather volume, sealed blue glass inkwells, warm candlelight, same oil painting brushwork and candlelight, no text
 CAMERA: zoom in 12%
-ADD: ivory paper knife resting cleanly beside a closed dove-gray leather volume on the oak desk
-WHERE: center foreground rim of the curved oak desk, never covering the amber-inlaid box, sealed inkwells, or painted star dome
+ADD: none
+WHERE: none
 SUBIMAGE 05.2: From 05
 KEEP: midnight-blue painted constellation dome, curved oak desk, amber box, sealed inkwells, carved oak archway trim, same oil painting brushwork and candlelight, no text
 CAMERA: pan left 8%
@@ -80,9 +80,9 @@ ADD: deep plum velvet cushioned window seat beside a low ash-topped glowing braz
 WHERE: far right stone window bay past the oak desk border, never covering the painted constellation ceiling or closed gray book
 PROMPT: First-person night view of a carved stone arch with resting owls framing an eastern stairwell landing, warm brass sconces, and a tall oak lectern holding an open illustrated herbal, no people, 16:9, no text
 SUBIMAGE 06.1: From 06
-KEEP: carved stone arch with resting owls, eastern stairwell landing, warm brass wall sconces, tall oak lectern with open illustrated herbal, same oil painting brushwork and candlelight, no text
+KEEP: carved stone arch with resting owls, eastern stairwell landing, warm brass wall sconces, tall oak lectern with open illustrated herbal showing leaves and yellow blossoms, same oil painting brushwork and candlelight, no text
 CAMERA: zoom in 14%
-ADD: pressed silver leaves and painted golden chamomile blossoms across clean cream parchment page margins
+ADD: pressed silver leaves and fine dark brown botanical ink lines across clean cream parchment page margins
 WHERE: open parchment surface resting flat on top of the oak lectern, never covering the carved stone owl arch or background sconces
 SUBIMAGE 06.2: From 06
 KEEP: carved stone owl arch, tall oak lectern with open herbal, warm brass sconces, limestone stair risers, same oil painting brushwork and candlelight, no text
@@ -98,8 +98,8 @@ PROMPT: First-person night view along a high wooden balcony with pale cream parc
 SUBIMAGE 07.1: From 07
 KEEP: high wooden cedar balcony, hovering silk-tied parchment scrolls, carved oak shelves, warm candlelight, same oil painting brushwork and candlelight, no text
 CAMERA: zoom in 12%
-ADD: slender handmade cream scroll tied with a pale gold silk ribbon floating calmly near the balcony railing
-WHERE: foreground open air right above the carved oak rail corner, never covering the upper shelves or distant hovering scrolls
+ADD: single slender cream scroll tied with a pale gold silk ribbon floating closer in the foreground air
+WHERE: open air right above the carved oak rail corner, never covering the upper shelves or distant hovering scrolls
 SUBIMAGE 07.2: From 07
 KEEP: high cedar gallery balcony, hovering cream parchment scrolls with silk ribbons, carved oak bookcases, warm candlelight, same oil painting brushwork and candlelight, no text
 CAMERA: tilt down 8%
@@ -117,15 +117,15 @@ CAMERA: zoom in 8%
 ADD: Aurelius the grey cat curled neatly asleep beside a low padded footstool on the hearth rug
 WHERE: warm wool hearth rug corner directly beside the green armchair base, never covering the hearth fire, teapot, or arched window
 SUBIMAGE 08.2: From 08
-KEEP: low stone hearth fire, deep green velvet armchair with cream wool blanket, oak desk with stoneware teapot, tall starlit window, same oil painting brushwork and candlelight, no text
+KEEP: low stone hearth fire, deep green velvet armchair with cream wool blanket, oak desk with stoneware teapot, steaming ceramic teacup, open leather book, tall starlit window, same oil painting brushwork and candlelight, no text
 CAMERA: pan right 8%
-ADD: matching ceramic teacup on a silver tray and small lidded cream honey pot with slender warm chamomile steam
+ADD: small silver tray beneath the steaming teacup and lidded cream honey pot beside the stoneware teapot
 WHERE: right corner surface of the oak reading desk beside the armchair arm, never covering the stone hearth fire or starlit window
 SUBIMAGE 08.3: From 08
-KEEP: stone hearth embers, deep green velvet armchair with cream wool blanket, stoneware teapot, tall arched starlit window, same oil painting brushwork and candlelight, no text
-CAMERA: tilt down 8%
-ADD: heavy open leather chronicle resting cleanly beside a brass candlestick on the desk corner with dark brown verse lines
-WHERE: lower right oak desk margin beside the velvet chair arm, never covering the hearth grate, stoneware teapot, or arched window
+KEEP: stone hearth embers, deep green velvet armchair with cream wool blanket, stoneware teapot, heavy open leather chronicle with dark ink verse lines on the oak desk, tall arched starlit window, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 12%
+ADD: none
+WHERE: none
 PROMPT: First-person night view beside a plush green velvet armchair showing dimming cream candles inside crystal chimneys on an oak desk, closed stoneware teapot, tiny brass hourglass, and starry mountains through leaded glass, no people, 16:9, no text
 SUBIMAGE 09.1: From 09
 KEEP: plush green velvet armchair edge, oak desk with dimming candles inside crystal chimneys, closed stoneware teapot, tiny brass hourglass, leaded window, same oil painting brushwork and candlelight, no text
@@ -149,10 +149,10 @@ CAMERA: pan left 8%
 ADD: Aurelius sleeping peacefully on the wool rug beside white hearth ash blanketing deep rose coals
 WHERE: lower left hearthstone rug border below the bookshelves, never covering the lone crystal candle or closed leather chronicle
 SUBIMAGE 10.2: From 10
-KEEP: lone candle inside crystal chimney, closed leather book, soft glowing hearth ash, dark oak shelves, same oil painting brushwork and low candlelight, no text
+KEEP: lone candle inside crystal chimney, closed leather book, two darkened empty candle holders on the right desk, soft glowing hearth ash, dark oak shelves, same oil painting brushwork and low candlelight, no text
 CAMERA: zoom in 10%
-ADD: second darkened candle socket resting cleanly beside the remaining single flame on the oak desk
-WHERE: right desk surface beside the lone crystal chimney, never covering the single flame, closed book, or dark hearth ash
+ADD: tiny slender ribbon of sweet vanilla smoke fading quietly above the extinguished brass candle dish
+WHERE: air directly above the darkened brass holders on the right desk surface, never covering the single flame, closed book, or dark hearth ash
 SUBIMAGE 10.3: From 10
 KEEP: lone candle inside crystal glass, closed leather book, glowing hearth ash, shadowed oak shelves, same oil painting brushwork and low candlelight, no text
 CAMERA: tilt down 8%

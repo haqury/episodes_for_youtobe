@@ -154,17 +154,17 @@ WHERE: foreground right corner beside the carved oak shelf trim, never covering 
 KEEP: curved oak bookcases, clear blown-glass candle brackets, crimson wool carpet, upper rolling oak ladder, same oil painting brushwork and candlelight, no text
 CAMERA: zoom in 10%
 ADD: recessed antique oak table holding brass scales, smooth sapphire pebbles, and sealed blue and emerald glass inkwells
-WHERE: lower left arched shelf recess beside the aisle bend, never covering the central wool carpet or blown-glass sconces
+WHERE: lower left corner beside the nearest carved oak shelf pillar and crimson wool carpet border, never covering the central wool carpet or blown-glass sconces
 [024|NARRATOR_NATIVE_en|0.85] In an arched recess between bookcases sits an antique wooden table holding brass scales, smooth sapphire pebbles, and small crystal inkwells. Every glass stopper sits firmly sealed so dark blue and emerald inks rest motionless inside thick crystal. Warm candlelight turns the curved glass sides into tiny glowing jewels. You admire their quiet stillness without lifting a bottle.
 [PAUSE|1.5]
 [IMAGE|05] First-person night view inside a quiet arched library side chamber beneath a midnight-blue dome painted with pale gold constellations, curved oak desk, amber box, and sealed glass inkwells in warm candlelight, no people
 [025|NARRATOR_NATIVE_en|0.85] Passing through a low carved oak archway, you step into a quieter side chamber devoted to star lore and night gardens. Painted gently across the domed ceiling above you, pale gold constellations gleam softly against deep midnight-blue plaster. Warm candle glow touches only the edges of the painted stars, leaving the dome peaceful and dim. You linger under that painted sky.
 [PAUSE|1.5]
 [IMAGE|05.1] From 05
-KEEP: midnight-blue domed ceiling painted with pale gold constellations, curved oak desk, amber box, sealed glass inkwells, warm candlelight, same oil painting brushwork and candlelight, no text
+KEEP: midnight-blue domed ceiling painted with pale gold constellations, curved oak desk, amber box, ivory paper knife, closed dove-gray leather volume, sealed blue glass inkwells, warm candlelight, same oil painting brushwork and candlelight, no text
 CAMERA: zoom in 12%
-ADD: ivory paper knife resting cleanly beside a closed dove-gray leather volume on the oak desk
-WHERE: center foreground rim of the curved oak desk, never covering the amber-inlaid box, sealed inkwells, or painted star dome
+ADD: none
+WHERE: none
 [026|NARRATOR_NATIVE_en|0.85] Along the curved desk beneath the painted stars rests a small wooden box inlaid with smooth amber and silver wire. Beside it lies an ivory paper knife and a closed volume bound in soft dove-gray leather. Every writing tool stays cleanly in its own quiet spot, untouched since dusk. Everything inside this chamber reflects patient craft and gentle care.
 [PAUSE|1.5]
 [026|NARRATOR_TARGET_es|0.78] Un libro gris está cerrado.
@@ -197,9 +197,9 @@ WHERE: far right stone window bay past the oak desk border, never covering the p
 [031|NARRATOR_NATIVE_en|0.85] Rising smoothly from the quiet window seat, you walk toward the eastern curve beneath a stone arch carved with resting owls. Standing neatly inside that sheltered alcove rests a tall oak lectern holding an open illustrated herbal. Brass sconces bathe the wide staircase landing behind it in mild amber twilight. Gentle papery whispers drift faintly downward from the gallery above.
 [PAUSE|1.5]
 [IMAGE|06.1] From 06
-KEEP: carved stone arch with resting owls, eastern stairwell landing, warm brass wall sconces, tall oak lectern with open illustrated herbal, same oil painting brushwork and candlelight, no text
+KEEP: carved stone arch with resting owls, eastern stairwell landing, warm brass wall sconces, tall oak lectern with open illustrated herbal showing leaves and yellow blossoms, same oil painting brushwork and candlelight, no text
 CAMERA: zoom in 14%
-ADD: pressed silver leaves and painted golden chamomile blossoms across clean cream parchment page margins
+ADD: pressed silver leaves and fine dark brown botanical ink lines across clean cream parchment page margins
 WHERE: open parchment surface resting flat on top of the oak lectern, never covering the carved stone owl arch or background sconces
 [032|NARRATOR_NATIVE_en|0.85] Pausing softly before the open herbal, you read two unhurried botanical lines beside pressed silver leaves and painted golden chamomile blossoms. Clear dark ink curls gracefully across wide cream parchment margins without crowding a single line. Tracing the peaceful drawing brings a soft breath of ease to your chest. You turn gently into the narrow stairwell beside the arch.
 [PAUSE|1.5]
@@ -243,8 +243,8 @@ WHERE: upper stairwell gallery opening above the landing arch, never covering th
 [IMAGE|07.1] From 07
 KEEP: high wooden cedar balcony, hovering silk-tied parchment scrolls, carved oak shelves, warm candlelight, same oil painting brushwork and candlelight, no text
 CAMERA: zoom in 12%
-ADD: slender handmade cream scroll tied with a pale gold silk ribbon floating calmly near the balcony railing
-WHERE: foreground open air right above the carved oak rail corner, never covering the upper shelves or distant hovering scrolls
+ADD: single slender cream scroll tied with a pale gold silk ribbon floating closer in the foreground air
+WHERE: open air right above the carved oak rail corner, never covering the upper shelves or distant hovering scrolls
 [039|NARRATOR_NATIVE_en|0.85] After two calm breaths, a slender scroll tied in pale gold silk drifts quietly down to settle lightly across your fingers. Its handmade parchment feels warm, supple, and smooth as fine linen cloth. Not a corner scrapes or bends against your skin. Lifting it lightly requires almost no effort at all as golden light catches the rolled cream edge.
 [PAUSE|1.5]
 [040|NARRATOR_NATIVE_en|0.85] Carrying the quiet scroll three paces to a smooth oak lectern beneath a tall brass candle stand, you set it gently down. Soft amber glow warms the cream fibers and brings out delicate gold-leaf borders along the rolled margin. Slipping the silk ribbon loose with unhurried fingers takes scarcely any motion. The parchment uncurls halfway smoothly on its own.
@@ -330,9 +330,9 @@ WHERE: warm wool hearth rug corner directly beside the green armchair base, neve
 [059|NARRATOR_NATIVE_en|0.82] Beside your right elbow, a tall brass candle stand holds three slim cream tapers burning cleanly inside clear crystal chimneys. Their steady golden light falls softly across an open leather-bound chronicle lying flat on the reading desk corner. Dark ink lines curve peacefully across wide ivory pages bordered in delicate sapphire blue. Every shadow in the cozy alcove stays velvety warm.
 [PAUSE|1.5]
 [IMAGE|08.2] From 08
-KEEP: low stone hearth fire, deep green velvet armchair with cream wool blanket, oak desk with stoneware teapot, tall starlit window, same oil painting brushwork and candlelight, no text
+KEEP: low stone hearth fire, deep green velvet armchair with cream wool blanket, oak desk with stoneware teapot, steaming ceramic teacup, open leather book, tall starlit window, same oil painting brushwork and candlelight, no text
 CAMERA: pan right 8%
-ADD: matching ceramic teacup on a silver tray and small lidded cream honey pot with slender warm chamomile steam
+ADD: small silver tray beneath the steaming teacup and lidded cream honey pot beside the stoneware teapot
 WHERE: right corner surface of the oak reading desk beside the armchair arm, never covering the stone hearth fire or starlit window
 [060|NARRATOR_NATIVE_en|0.82] Lifting the glazed stoneware teapot lightly in one hand, you pour warm golden herbal tea cleanly into the waiting cup. A slender ribbon of fragrant vapor drifts smoothly upward and vanishes into calm amber candlelight. Setting the teapot gently back onto its cork mat makes scarcely a whisper of sound. You hold the warm cup inside both palms before sipping.
 [PAUSE|1.5]
@@ -353,10 +353,10 @@ WHERE: right corner surface of the oak reading desk beside the armchair arm, nev
 [064|NARRATOR_NATIVE_en|0.82] Setting the warm teacup neatly down beside the crystal inkwell, you reach easily for the heavy open chronicle resting on the desk edge. Pulling it comfortably onto your lap over the cream wool blanket feels solid, steady, and grounded. Smooth calfskin binding settles cleanly across your knees while thick deckled pages wait flat under brass light. Your thumb rests along the clean margin.
 [PAUSE|1.5]
 [IMAGE|08.3] From 08
-KEEP: stone hearth embers, deep green velvet armchair with cream wool blanket, stoneware teapot, tall arched starlit window, same oil painting brushwork and candlelight, no text
-CAMERA: tilt down 8%
-ADD: heavy open leather chronicle resting cleanly beside a brass candlestick on the desk corner with dark brown verse lines
-WHERE: lower right oak desk margin beside the velvet chair arm, never covering the hearth grate, stoneware teapot, or arched window
+KEEP: stone hearth embers, deep green velvet armchair with cream wool blanket, stoneware teapot, heavy open leather chronicle with dark ink verse lines on the oak desk, tall arched starlit window, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 12%
+ADD: none
+WHERE: none
 [065|NARRATOR_NATIVE_en|0.82] Glancing calmly down at the left-hand page, you find clean lines of simple Spanish verse written beside a tiny woodcut illustration of a glowing candle inside a stone arch. Each rounded word looks sharp, clear, and unhurried in warm golden light. There is no test to pass and no lesson to memorize tonight. You simply enjoy the quiet music of calm words.
 [PAUSE|1.5]
 [066|NARRATOR_NATIVE_en|0.82] Turning one soft page smoothly from right to left sends a gentle hush of dry paper floating across the alcove air. Beneath the next illustration of an owl perched upon a tower roof, two calm sentences glow clearly in dark brown ink. You trace them silently with your eyes while breathing evenly through your nose. Peace deepens cleanly with each smooth page turn.
@@ -492,10 +492,10 @@ WHERE: lower left hearthstone rug border below the bookshelves, never covering t
 [096|NARRATOR_NATIVE_en_translate|0.82] You forget the tiredness of this day. Only a very deep peace remains.
 [PAUSE|1.5]
 [IMAGE|10.2] From 10
-KEEP: lone candle inside crystal chimney, closed leather book, soft glowing hearth ash, dark oak shelves, same oil painting brushwork and low candlelight, no text
+KEEP: lone candle inside crystal chimney, closed leather book, two darkened empty candle holders on the right desk, soft glowing hearth ash, dark oak shelves, same oil painting brushwork and low candlelight, no text
 CAMERA: zoom in 10%
-ADD: second darkened candle socket resting cleanly beside the remaining single flame on the oak desk
-WHERE: right desk surface beside the lone crystal chimney, never covering the single flame, closed book, or dark hearth ash
+ADD: tiny slender ribbon of sweet vanilla smoke fading quietly above the extinguished brass candle dish
+WHERE: air directly above the darkened brass holders on the right desk surface, never covering the single flame, closed book, or dark hearth ash
 [097|NARRATOR_NATIVE_en|0.82] Across the oak desk, the second taper sinks calmly down into warm melted wax and goes quietly dark. A tiny ribbon of sweet vanilla smoke fades quickly above its brass dish. Only one slender candle stays burning steadily inside crystal glass, casting soft honey twilight across velvet and wood. Gentle shadows gather smoothly around bookshelves like dark curtains closing for rest.
 [PAUSE|1.5]
 [098|NARRATOR_NATIVE_en|0.82] Resting your cheek a touch heavier into the padded cushion, you feel how effortlessly your breath moves now on its own. Each quiet exhale carries away the last trace of daytime weight, leaving limbs warm, light, and deeply settled. The ancient library holds your rest patiently beneath tall rafters and quiet stars. Nothing waits behind that velvet curtain tonight.
@@ -962,7 +962,7 @@ WHERE: foreground right corner beside the carved oak shelf trim, never covering 
 KEEP: curved oak bookcases, clear blown-glass candle brackets, crimson wool carpet, upper rolling oak ladder, same oil painting brushwork and candlelight, no text
 CAMERA: zoom in 10%
 ADD: recessed antique oak table holding brass scales, smooth sapphire pebbles, and sealed blue and emerald glass inkwells
-WHERE: lower left arched shelf recess beside the aisle bend, never covering the central wool carpet or blown-glass sconces
+WHERE: lower left corner beside the nearest carved oak shelf pillar and crimson wool carpet border, never covering the central wool carpet or blown-glass sconces
 [186|NARRATOR_NATIVE_en|0.80] In an arched recess rests an antique table with brass scales, sapphire pebbles, and sealed crystal inkwells. Warm candlelight turns the clear bottles of dark blue ink into glowing jewels.
 [PAUSE|2.0]
 [186|NARRATOR_TARGET_es|0.75] En un hueco bajo un arco descansa una mesa antigua. Sostiene balanzas de latón, piedras azules y tinteros cerrados. Las tintas oscuras reposan quietas dentro del vidrio grueso. La luz tibia hace brillar los frascos como joyas.
@@ -977,10 +977,10 @@ WHERE: lower left arched shelf recess beside the aisle bend, never covering the 
 [187|NARRATOR_TARGET_es_repeat|0.70] Pasas bajo un arco tallado de roble hacia una sala callada. Está dedicada a estrellas lejanas y jardines de noche. El techo azul oscuro muestra constelaciones en oro pálido. Debajo descansan los estantes en silencio tranquilo.
 [PAUSE|4.0]
 [IMAGE|05.1] From 05
-KEEP: midnight-blue domed ceiling painted with pale gold constellations, curved oak desk, amber box, sealed glass inkwells, warm candlelight, same oil painting brushwork and candlelight, no text
+KEEP: midnight-blue domed ceiling painted with pale gold constellations, curved oak desk, amber box, ivory paper knife, closed dove-gray leather volume, sealed blue glass inkwells, warm candlelight, same oil painting brushwork and candlelight, no text
 CAMERA: zoom in 12%
-ADD: ivory paper knife resting cleanly beside a closed dove-gray leather volume on the oak desk
-WHERE: center foreground rim of the curved oak desk, never covering the amber-inlaid box, sealed inkwells, or painted star dome
+ADD: none
+WHERE: none
 [188|NARRATOR_NATIVE_en|0.80] Beneath the painted stars rests an amber-inlaid wooden box beside an ivory paper knife and a closed gray leather book. Every quiet tool stays neatly in place without disturbance.
 [PAUSE|2.0]
 [188|NARRATOR_TARGET_es|0.75] Bajo las estrellas pintadas reposa una caja de madera con ámbar. Al lado hay un cuchillo de marfil para papel. También descansa un libro cerrado de cuero gris. Cada objeto sigue quieto en su sitio desde el anochecer.
@@ -1029,9 +1029,9 @@ WHERE: far right stone window bay past the oak desk border, never covering the p
 [193|NARRATOR_TARGET_es_repeat|0.70] Te levantas suave del asiento junto a la ventana. Llegas bajo un arco de piedra con búhos tallados. Allí reposa un atril de roble con un libro abierto. Luces tibias de latón iluminan la escalera del lado este.
 [PAUSE|4.0]
 [IMAGE|06.1] From 06
-KEEP: carved stone arch with resting owls, eastern stairwell landing, warm brass wall sconces, tall oak lectern with open illustrated herbal, same oil painting brushwork and candlelight, no text
+KEEP: carved stone arch with resting owls, eastern stairwell landing, warm brass wall sconces, tall oak lectern with open illustrated herbal showing leaves and yellow blossoms, same oil painting brushwork and candlelight, no text
 CAMERA: zoom in 14%
-ADD: pressed silver leaves and painted golden chamomile blossoms across clean cream parchment page margins
+ADD: pressed silver leaves and fine dark brown botanical ink lines across clean cream parchment page margins
 WHERE: open parchment surface resting flat on top of the oak lectern, never covering the carved stone owl arch or background sconces
 [194|NARRATOR_NATIVE_en|0.80] Looking at the open herbal, you read calm ink lines beside pressed silver leaves and golden chamomile blossoms. Crisp drawings glow gently across wide cream margins in candlelight.
 [PAUSE|2.0]
@@ -1089,8 +1089,8 @@ WHERE: upper stairwell gallery opening above the landing arch, never covering th
 [IMAGE|07.1] From 07
 KEEP: high wooden cedar balcony, hovering silk-tied parchment scrolls, carved oak shelves, warm candlelight, same oil painting brushwork and candlelight, no text
 CAMERA: zoom in 12%
-ADD: slender handmade cream scroll tied with a pale gold silk ribbon floating calmly near the balcony railing
-WHERE: foreground open air right above the carved oak rail corner, never covering the upper shelves or distant hovering scrolls
+ADD: single slender cream scroll tied with a pale gold silk ribbon floating closer in the foreground air
+WHERE: open air right above the carved oak rail corner, never covering the upper shelves or distant hovering scrolls
 [201|NARRATOR_NATIVE_en|0.80] After two calm breaths, a slender scroll tied in pale gold silk lowers into your open fingers. Warm handmade parchment rests across your palm soft as fine linen cloth.
 [PAUSE|2.0]
 [201|NARRATOR_TARGET_es|0.75] Esperas dos respiraciones calmas en la luz dorada. Un pergamino delgado con cinta de oro baja a tu mano. El papel tibio descansa ligero sobre tus dedos. Se siente blando y liso como lino fino.
@@ -1236,9 +1236,9 @@ WHERE: warm wool hearth rug corner directly beside the green armchair base, neve
 [221|NARRATOR_TARGET_es_repeat|0.70] Junto al codo derecho arden tres velas delgadas sobre latón. Cada llama brilla tranquila dentro de un tubo de cristal. La luz dorada alumbra líneas de tinta oscura. El libro abierto muestra bordes suaves de azul zafiro.
 [PAUSE|4.0]
 [IMAGE|08.2] From 08
-KEEP: low stone hearth fire, deep green velvet armchair with cream wool blanket, oak desk with stoneware teapot, tall starlit window, same oil painting brushwork and candlelight, no text
+KEEP: low stone hearth fire, deep green velvet armchair with cream wool blanket, oak desk with stoneware teapot, steaming ceramic teacup, open leather book, tall starlit window, same oil painting brushwork and candlelight, no text
 CAMERA: pan right 8%
-ADD: matching ceramic teacup on a silver tray and small lidded cream honey pot with slender warm chamomile steam
+ADD: small silver tray beneath the steaming teacup and lidded cream honey pot beside the stoneware teapot
 WHERE: right corner surface of the oak reading desk beside the armchair arm, never covering the stone hearth fire or starlit window
 [222|NARRATOR_NATIVE_en|0.80] Lifting the warm stoneware teapot, you pour golden chamomile tea into the ceramic cup. Setting the pot back onto its cork mat makes scarcely a sound while mild steam rises.
 [PAUSE|2.0]
@@ -1271,10 +1271,10 @@ WHERE: right corner surface of the oak reading desk beside the armchair arm, nev
 [226|NARRATOR_TARGET_es_repeat|0.70] Dejas la taza con cuidado junto al tintero de cristal. Acercas el libro abierto de cuero sobre tus piernas. La piel suave descansa firme sobre la manta de lana. Las hojas de color crema quedan lisas y quietas.
 [PAUSE|4.0]
 [IMAGE|08.3] From 08
-KEEP: stone hearth embers, deep green velvet armchair with cream wool blanket, stoneware teapot, tall arched starlit window, same oil painting brushwork and candlelight, no text
-CAMERA: tilt down 8%
-ADD: heavy open leather chronicle resting cleanly beside a brass candlestick on the desk corner with dark brown verse lines
-WHERE: lower right oak desk margin beside the velvet chair arm, never covering the hearth grate, stoneware teapot, or arched window
+KEEP: stone hearth embers, deep green velvet armchair with cream wool blanket, stoneware teapot, heavy open leather chronicle with dark ink verse lines on the oak desk, tall arched starlit window, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 12%
+ADD: none
+WHERE: none
 [227|NARRATOR_NATIVE_en|0.80] Looking down at the left page, you read simple Spanish verses beside a woodcut of a glowing candle. Each rounded word shines clearly in amber light without asking effort.
 [PAUSE|2.0]
 [227|NARRATOR_TARGET_es|0.75] Miras la página izquierda con versos sencillos en español. Al lado aparece un grabado pequeño de una vela encendida. Cada palabra redonda brilla clara bajo la luz dorada. Lees tranquilo sin esfuerzo ni prisa alguna.
@@ -1485,15 +1485,15 @@ WHERE: lower left hearthstone rug border below the bookshelves, never covering t
 [PAUSE|4.0]
 [258|NARRATOR_NATIVE_en|0.80] Letting every evening memory loosen softly, you hold only mild warmth of parchment, amber glow, and calm Spanish words. Your chest rises lightly once, pauses, and sinks into deep rest.
 [PAUSE|2.0]
-[258|NARRATOR_TARGET_es|0.75] Sueltas despacio cada recuerdo de la tarde tranquila. Conservas solo calor suave de pergamino y luz dorada. También quedan contigo palabras calmas en español. Tu pecho sube leve, hace una pausa y baja al descanso.
+[258|NARRATOR_TARGET_es|0.75] Sueltas despacio cada recuerdo de la noche tranquila. Conservas solo calor suave de pergamino y luz dorada. También quedan contigo palabras calmas en español. Tu pecho sube leve, hace una pausa y baja al descanso.
 [PAUSE|2.0]
-[258|NARRATOR_TARGET_es_repeat|0.70] Sueltas despacio cada recuerdo de la tarde tranquila. Conservas solo calor suave de pergamino y luz dorada. También quedan contigo palabras calmas en español. Tu pecho sube leve, hace una pausa y baja al descanso.
+[258|NARRATOR_TARGET_es_repeat|0.70] Sueltas despacio cada recuerdo de la noche tranquila. Conservas solo calor suave de pergamino y luz dorada. También quedan contigo palabras calmas en español. Tu pecho sube leve, hace una pausa y baja al descanso.
 [PAUSE|4.0]
 [IMAGE|10.2] From 10
-KEEP: lone candle inside crystal chimney, closed leather book, soft glowing hearth ash, dark oak shelves, same oil painting brushwork and low candlelight, no text
+KEEP: lone candle inside crystal chimney, closed leather book, two darkened empty candle holders on the right desk, soft glowing hearth ash, dark oak shelves, same oil painting brushwork and low candlelight, no text
 CAMERA: zoom in 10%
-ADD: second darkened candle socket resting cleanly beside the remaining single flame on the oak desk
-WHERE: right desk surface beside the lone crystal chimney, never covering the single flame, closed book, or dark hearth ash
+ADD: tiny slender ribbon of sweet vanilla smoke fading quietly above the extinguished brass candle dish
+WHERE: air directly above the darkened brass holders on the right desk surface, never covering the single flame, closed book, or dark hearth ash
 [259|NARRATOR_NATIVE_en|0.80] The second desk taper melts quietly into its brass dish and goes dark with a faint vanilla breath. One lone tiny flame keeps gentle twilight softly across velvet and oak.
 [PAUSE|2.0]
 [259|NARRATOR_TARGET_es|0.75] La segunda vela del escritorio baja suave en su plato. Se apaga tranquila con un aroma leve de vainilla. Queda una sola llama pequeña en el cuarto. Mantiene una penumbra dulce sobre terciopelo y roble.
@@ -1712,9 +1712,9 @@ WHERE: stone hearth grate floor beside the dark rug corner, never covering the p
 [PAUSE|4.0]
 [291|NARRATOR_NATIVE_en|0.80] Through arched glass panes, clear constellations glide silently over sleeping pine forests and misty valleys. Thick stone masonry keeps cool night air far away from your cozy wool cocoon.
 [PAUSE|2.0]
-[291|NARRATOR_TARGET_es|0.75] Tras el vidrio alto pasan constelaciones en silencio hondo. Iluminan bosques dormidos de pinos y valles con niebla. Muros gruesos de piedra guardan fuera el frío de la noche. Tu manta tibia mantiene el abrigo cómodo.
+[291|NARRATOR_TARGET_es|0.75] Tras el vidrio alto pasan constelaciones en silencio hondo. Iluminan bosques dormidos de pinos y valles con niebla. Muros gruesos de piedra guardan lejos el frío de la noche. Tu manta tibia mantiene el abrigo cómodo.
 [PAUSE|2.0]
-[291|NARRATOR_TARGET_es_repeat|0.70] Tras el vidrio alto pasan constelaciones en silencio hondo. Iluminan bosques dormidos de pinos y valles con niebla. Muros gruesos de piedra guardan fuera el frío de la noche. Tu manta tibia mantiene el abrigo cómodo.
+[291|NARRATOR_TARGET_es_repeat|0.70] Tras el vidrio alto pasan constelaciones en silencio hondo. Iluminan bosques dormidos de pinos y valles con niebla. Muros gruesos de piedra guardan lejos el frío de la noche. Tu manta tibia mantiene el abrigo cómodo.
 [PAUSE|4.0]
 [292|NARRATOR_NATIVE_en|0.80] Soft starlight blends quietly into warm darkness behind closed lids. Only brushed wool under your chin and plush velvet behind your neck remain gently felt with each slow breath.
 [PAUSE|2.0]
@@ -1736,9 +1736,9 @@ WHERE: stone hearth grate floor beside the dark rug corner, never covering the p
 [PAUSE|4.0]
 [295|NARRATOR_NATIVE_en|0.80] Quiet memories of spiral stairs, brass sconces, and Aurelius fade gently like dusk watercolors while simple Spanish echoes rest warmly beneath thought. Time pauses calmly behind closed eyes.
 [PAUSE|2.0]
-[295|NARRATOR_TARGET_es|0.75] Recuerdos quietos de escaleras, luces y Aurelio se apagan suave. Quedan tan tenues como acuarelas al caer la tarde. Ecos sencillos en español reposan bajo el pensamiento. El tiempo se detiene calmo tras tus ojos cerrados.
+[295|NARRATOR_TARGET_es|0.75] Recuerdos quietos de escaleras, luces y Aurelio se apagan suave. Quedan tan tenues como acuarelas al caer la noche. Ecos sencillos en español reposan bajo el pensamiento. El tiempo se detiene calmo tras tus ojos cerrados.
 [PAUSE|2.0]
-[295|NARRATOR_TARGET_es_repeat|0.70] Recuerdos quietos de escaleras, luces y Aurelio se apagan suave. Quedan tan tenues como acuarelas al caer la tarde. Ecos sencillos en español reposan bajo el pensamiento. El tiempo se detiene calmo tras tus ojos cerrados.
+[295|NARRATOR_TARGET_es_repeat|0.70] Recuerdos quietos de escaleras, luces y Aurelio se apagan suave. Quedan tan tenues como acuarelas al caer la noche. Ecos sencillos en español reposan bajo el pensamiento. El tiempo se detiene calmo tras tus ojos cerrados.
 [PAUSE|4.0]
 [296|NARRATOR_NATIVE_en|0.80] Your spine sinks effortlessly into deep feather cushions while thick wool shields chest, waist, and ankles cleanly. Below, empty crimson carpets rest silent beneath faint starlight.
 [PAUSE|2.0]
@@ -2004,7 +2004,7 @@ ADD: slender brass candlestick resting calmly on a low reading table corner besi
 WHERE: foreground left beside the nearest oak shelf pillar, never covering the gold-stamped book spines or central aisle
 [339|NARRATOR_TARGET_es|0.75] Giras ligero hacia el estante más cercano a la izquierda y ves filas de lomos verde esmeralda, rojo oscuro y azul marino con letras doradas. Tablas lisas de cedro separan tomos finos de poesía vieja, mapas estelares e historias de jardín. Dejas tus dedos cerca del cuero tibio sin mover ni turbar la fila. Cada libro descansa recto en un orden silencioso.
 [PAUSE|2.5]
-[340|NARRATOR_TARGET_es|0.75] Sobre el tercer estante oscila apenas un farol pequeño de latón en el aire tibio y arroja puntos dorados como estrellas sobre el roble. Paras junto a una mesa de lectura y dejas tu vela pequeña entre decenas de velas firmes sobre cada pilar. Cada fuego diminuto permanece recto y manso como una estrella paciente.
+[340|NARRATOR_TARGET_es|0.75] Sobre el tercer estante oscila apenas un farol pequeño de latón en el aire tibio. Arroja puntos dorados como estrellas sobre el roble. Paras junto a una mesa de lectura y dejas tu vela pequeña entre decenas de velas firmes sobre cada pilar. Cada fuego diminuto permanece recto y manso como una estrella paciente.
 [PAUSE|2.5]
 [IMAGE|03.3] From 03
 KEEP: grand circular oak bookcases, upper circular wooden balconies, warm beeswax candle glow, crimson wool carpet below, same oil painting brushwork and candlelight, no text
@@ -2018,14 +2018,14 @@ WHERE: upper central open air below dark ceiling ribs, never covering the circul
 [IMAGE|04] First-person night view down a curved oak library aisle lined with tall bookshelves, brass candle brackets inside clear glass, crimson wool carpet, and a hooked oak rolling ladder on an upper brass rail, no people
 [343|NARRATOR_TARGET_es|0.75] Caminas suave por la alfombra profunda de lana y entras en un pasillo curvo rodeado de altos estantes de roble. Cada viga vertical sostiene un brazo curvo de latón con una vela alta color crema dentro de vidrio transparente. La luz ámbar corre lisa sobre hojas talladas en la madera de los bordes. Te mueves con pasos fáciles y silenciosos por el calor manso.
 [PAUSE|2.5]
-[344|NARRATOR_TARGET_es|0.75] En los estantes a la altura de tus ojos descansan gruesos atlas de cuero atados con cinta verde oscura para guardar planos sus mapas. A su lado reposan cartas dobladas en pergamino y cuadernos delgados cosidos limpio con hilo de lino. Un rastro suave de tinta seca y virutas de cedro dura entre las filas. Nada queda polvoriento ni olvidado en el pasillo.
+[344|NARRATOR_TARGET_es|0.75] En los estantes a la altura de tus ojos descansan gruesos atlas de cuero atados con cinta verde oscura para guardar lisos sus mapas. A su lado reposan cartas dobladas en pergamino y cuadernos delgados cosidos limpio con hilo de lino. Un rastro suave de tinta seca y virutas de cedro dura entre las filas. Nada queda polvoriento ni olvidado en el pasillo.
 [PAUSE|2.5]
 [IMAGE|04.1] From 04
 KEEP: curved oak library aisle, tall bookshelves, brass candle brackets inside clear blown glass, crimson wool carpet, hooked oak rolling ladder on brass rail, same oil painting brushwork and candlelight, no text
 CAMERA: tilt up 8%
 ADD: distant hooded apprentice archivist seen softly from behind tucking a silk-tied scroll into a high cedar cubby
 WHERE: far upper wooden balcony railing beside the brass rail, never covering the rolling ladder rungs, lower shelves, or aisle carpet
-[345|NARRATOR_TARGET_es|0.75] Arriba entre dos arcos cuelga una escalera pulida de roble sujeta en silencio a un riel brillante de latón. Muy arriba por ese balcón de madera un joven aprendiz con capucha visto de espaldas guarda un rollo atado en seda antes de irse callado. Cuarenta velas bajas arrojan reflejos color miel sobre los peldaños estrechos.
+[345|NARRATOR_TARGET_es|0.75] Arriba entre dos arcos cuelga una escalera pulida de roble sujeta en silencio a un riel brillante de latón. Muy arriba por ese balcón de madera aparece un aprendiz con capucha visto de espaldas. Guarda un rollo atado en seda en un estante antes de irse callado. Cuarenta velas bajas arrojan reflejos color miel sobre los peldaños estrechos.
 [PAUSE|2.5]
 [IMAGE|04.2] From 04
 KEEP: curved oak library aisle, tall bookcases, clear blown-glass candle brackets, crimson wool carpet, upper rolling ladder, same oil painting brushwork and candlelight, no text
@@ -2034,26 +2034,26 @@ ADD: slender marble pedestal holding an open porcelain bowl filled with dried la
 WHERE: foreground right corner beside the carved oak shelf trim, never covering the central crimson carpet or brass candle brackets
 [346|NARRATOR_TARGET_es|0.75] Paras junto a una columna delgada de mármol y ves un cuenco abierto de porcelana lleno de flores secas de lavanda y cedro molido. Ese aroma floral calmo se mezcla suave con cera tibia y papel viejo cerca de tu rostro. Tomar una respiración lenta deja subir tranquilo tu pecho y bajar con suavidad. Tu latido sigue el ritmo lento de la biblioteca.
 [PAUSE|2.5]
-[347|NARRATOR_TARGET_es|0.75] Pasos mudos tras tus talones revelan a Aurelio caminando perezoso por la alfombra para echarse junto a un banco tallado. Miras arriba por el pozo central de la torre y ves pisos de balcones de roble perderse en penumbra dorada. Pergaminos pálidos flotan calmos junto a las barandas altas como golondrinas dormidas de seda seca.
+[347|NARRATOR_TARGET_es|0.75] Pasos mudos tras tus talones revelan a Aurelio caminando perezoso por la alfombra. El gato se echa tranquilo junto a un banco tallado. Miras arriba por el pozo central de la torre y ves pisos de balcones de roble perderse en penumbra dorada. Pergaminos pálidos flotan calmos junto a las barandas altas como golondrinas dormidas de seda seca.
 [PAUSE|2.5]
 [IMAGE|04.3] From 04
 KEEP: curved oak bookcases, clear blown-glass candle brackets, crimson wool carpet, upper rolling oak ladder, same oil painting brushwork and candlelight, no text
 CAMERA: zoom in 10%
 ADD: recessed antique oak table holding brass scales, smooth sapphire pebbles, and sealed blue and emerald glass inkwells
-WHERE: lower left arched shelf recess beside the aisle bend, never covering the central wool carpet or blown-glass sconces
+WHERE: lower left corner beside the nearest carved oak shelf pillar and crimson wool carpet border, never covering the central wool carpet or blown-glass sconces
 [348|NARRATOR_TARGET_es|0.75] En un hueco arqueado entre estantes descansa una mesa antigua con balanzas de latón, piedras lisas de zafiro y tinteros pequeños de vidrio. Cada tapón cierra firme y las tintas azul oscuro y esmeralda reposan quietas en cristal grueso. La luz tibia vuelve joyas brillantes los lados claros de vidrio. Admiras su quietud sin tocar un solo frasco.
 [PAUSE|2.5]
 [IMAGE|05] First-person night view inside a quiet arched library side chamber beneath a midnight-blue dome painted with pale gold constellations, curved oak desk, amber box, and sealed glass inkwells in warm candlelight, no people
 [349|NARRATOR_TARGET_es|0.75] Cruzas un arco bajo tallado en roble y entras en una sala más callada dedicada a estrellas y jardines nocturnos. Pintadas sobre la cúpula del techo brillan constelaciones en oro pálido contra yeso azul de medianoche. El resplandor tibio apenas toca los bordes de las estrellas y deja la bóveda tranquila. Permaneces bajo ese cielo pintado.
 [PAUSE|2.5]
 [IMAGE|05.1] From 05
-KEEP: midnight-blue domed ceiling painted with pale gold constellations, curved oak desk, amber box, sealed glass inkwells, warm candlelight, same oil painting brushwork and candlelight, no text
+KEEP: midnight-blue domed ceiling painted with pale gold constellations, curved oak desk, amber box, ivory paper knife, closed dove-gray leather volume, sealed blue glass inkwells, warm candlelight, same oil painting brushwork and candlelight, no text
 CAMERA: zoom in 12%
-ADD: ivory paper knife resting cleanly beside a closed dove-gray leather volume on the oak desk
-WHERE: center foreground rim of the curved oak desk, never covering the amber-inlaid box, sealed inkwells, or painted star dome
+ADD: none
+WHERE: none
 [350|NARRATOR_TARGET_es|0.75] Sobre la mesa curva bajo las estrellas pintadas reposa una caja pequeña de madera con adornos de ámbar e hilo de plata. A su lado descansa un cuchillo de marfil para papel y un tomo cerrado de cuero gris suave. Cada herramienta queda limpia en su propio sitio desde el anochecer. Todo aquí muestra oficio paciente y cuidado amable.
 [PAUSE|2.5]
-[351|NARRATOR_TARGET_es|0.75] Vuelves despacio al anillo principal con alfombra y sigues la curva quieta de libros junto a diecinueve altas columnas de piedra. Arcos tibios de roble enmarcan cada tramo y suavizan cada sombra larga por el suelo. Tu paso baja solo sin mirar reloj ni pared. Dentro de esta torre protegida la tarde guarda calma sin medida.
+[351|NARRATOR_TARGET_es|0.75] Vuelves despacio al anillo principal con alfombra y sigues la curva quieta de libros junto a diecinueve altas columnas de piedra. Arcos tibios de roble enmarcan cada tramo y suavizan cada sombra larga por el suelo. Tu paso baja solo sin mirar reloj ni pared. Dentro de esta torre protegida la noche guarda calma sin medida.
 [PAUSE|2.5]
 [IMAGE|05.2] From 05
 KEEP: midnight-blue painted constellation dome, curved oak desk, amber box, sealed inkwells, carved oak archway trim, same oil painting brushwork and candlelight, no text
@@ -2075,9 +2075,9 @@ WHERE: far right stone window bay past the oak desk border, never covering the p
 [355|NARRATOR_TARGET_es|0.75] Te levantas suave del asiento de ventana y caminas hacia la curva este bajo un arco tallado con búhos tranquilos. Dentro de ese hueco protegido reposa un atril alto de roble con un libro abierto de plantas. Lámparas de latón bañan en luz ámbar el inicio de la escalera. Leves susurros de papel bajan de arriba.
 [PAUSE|2.5]
 [IMAGE|06.1] From 06
-KEEP: carved stone arch with resting owls, eastern stairwell landing, warm brass wall sconces, tall oak lectern with open illustrated herbal, same oil painting brushwork and candlelight, no text
+KEEP: carved stone arch with resting owls, eastern stairwell landing, warm brass wall sconces, tall oak lectern with open illustrated herbal showing leaves and yellow blossoms, same oil painting brushwork and candlelight, no text
 CAMERA: zoom in 14%
-ADD: pressed silver leaves and painted golden chamomile blossoms across clean cream parchment page margins
+ADD: pressed silver leaves and fine dark brown botanical ink lines across clean cream parchment page margins
 WHERE: open parchment surface resting flat on top of the oak lectern, never covering the carved stone owl arch or background sconces
 [356|NARRATOR_TARGET_es|0.75] Paras suave ante el libro abierto de plantas y lees dos líneas tranquilas junto a hojas plateadas y flores pintadas de manzanilla dorada. La tinta oscura corre limpia por anchos márgenes crema sin apuro. Mirar el dibujo sereno trae alivio dulce a tu pecho. Giras despacio hacia la escalera estrecha junto al arco.
 [PAUSE|2.5]
@@ -2107,8 +2107,8 @@ WHERE: upper stairwell gallery opening above the landing arch, never covering th
 [IMAGE|07.1] From 07
 KEEP: high wooden cedar balcony, hovering silk-tied parchment scrolls, carved oak shelves, warm candlelight, same oil painting brushwork and candlelight, no text
 CAMERA: zoom in 12%
-ADD: slender handmade cream scroll tied with a pale gold silk ribbon floating calmly near the balcony railing
-WHERE: foreground open air right above the carved oak rail corner, never covering the upper shelves or distant hovering scrolls
+ADD: single slender cream scroll tied with a pale gold silk ribbon floating closer in the foreground air
+WHERE: open air right above the carved oak rail corner, never covering the upper shelves or distant hovering scrolls
 [363|NARRATOR_TARGET_es|0.75] Tras dos respiraciones calmas baja despacio un rollo delgado atado con seda oro pálido hasta posarse ligero en tus dedos. Su pergamino hecho a mano se siente tibio, blando y liso como tela fina de lino. Ninguna esquina raspa ni molesta tu piel. Llevarlo ligero no cuesta casi nada bajo la luz dorada.
 [PAUSE|2.5]
 [364|NARRATOR_TARGET_es|0.75] Llevas el pergamino quieto tres pasos hasta un atril liso de roble bajo un soporte alto de latón y lo apoyas suave. La luz ámbar entibia las fibras crema y resalta bordes finos de oro por el borde enrollado. Soltar la cinta de seda con dedos sin prisa no cuesta casi esfuerzo. El pergamino se abre solo hasta la mitad con suavidad.
@@ -2170,9 +2170,9 @@ WHERE: warm wool hearth rug corner directly beside the green armchair base, neve
 [383|NARRATOR_TARGET_es|0.75] Junto a tu codo derecho sostiene un pie alto de latón tres velas delgadas crema que arden limpias dentro de cristal transparente. Su luz dorada y fija cae suave sobre un libro abierto de cuero en la esquina del escritorio. Líneas oscuras de tinta corren calmas por páginas marfil con borde azul zafiro. Cada sombra luce tibia.
 [PAUSE|2.5]
 [IMAGE|08.2] From 08
-KEEP: low stone hearth fire, deep green velvet armchair with cream wool blanket, oak desk with stoneware teapot, tall starlit window, same oil painting brushwork and candlelight, no text
+KEEP: low stone hearth fire, deep green velvet armchair with cream wool blanket, oak desk with stoneware teapot, steaming ceramic teacup, open leather book, tall starlit window, same oil painting brushwork and candlelight, no text
 CAMERA: pan right 8%
-ADD: matching ceramic teacup on a silver tray and small lidded cream honey pot with slender warm chamomile steam
+ADD: small silver tray beneath the steaming teacup and lidded cream honey pot beside the stoneware teapot
 WHERE: right corner surface of the oak reading desk beside the armchair arm, never covering the stone hearth fire or starlit window
 [384|NARRATOR_TARGET_es|0.75] Levantas ligero en una mano la tetera vidriada de barro y sirves té dorado de hierbas limpio en la taza que espera. Una cinta fina de vapor fragante sube despacio y se pierde en la luz ámbar de vela. Apoyas la tetera suave sobre su base de corcho casi sin sonido. Sostienes la taza tibia entre ambas manos.
 [PAUSE|2.5]
@@ -2185,10 +2185,10 @@ WHERE: right corner surface of the oak reading desk beside the armchair arm, nev
 [388|NARRATOR_TARGET_es|0.75] Dejas limpia la taza tibia junto al tintero y alcanzas fácil el libro grueso abierto en el borde del escritorio. Ponerlo cómodo sobre tu regazo encima de la manta de lana se siente firme y tranquilo. El cuero blando se adapta limpio sobre tus rodillas mientras hojas gruesas quedan planas bajo luz de latón. Tu pulgar reposa quieto en el margen.
 [PAUSE|2.5]
 [IMAGE|08.3] From 08
-KEEP: stone hearth embers, deep green velvet armchair with cream wool blanket, stoneware teapot, tall arched starlit window, same oil painting brushwork and candlelight, no text
-CAMERA: tilt down 8%
-ADD: heavy open leather chronicle resting cleanly beside a brass candlestick on the desk corner with dark brown verse lines
-WHERE: lower right oak desk margin beside the velvet chair arm, never covering the hearth grate, stoneware teapot, or arched window
+KEEP: stone hearth embers, deep green velvet armchair with cream wool blanket, stoneware teapot, heavy open leather chronicle with dark ink verse lines on the oak desk, tall arched starlit window, same oil painting brushwork and candlelight, no text
+CAMERA: zoom in 12%
+ADD: none
+WHERE: none
 [389|NARRATOR_TARGET_es|0.75] Miras calmo la página izquierda y encuentras líneas claras de versos sencillos en español junto a un grabado pequeño de una vela encendida bajo un arco. Cada palabra luce redonda, nítida y sin prisa bajo la luz dorada. No hay examen por pasar ni lección por memorizar esta noche. Disfrutas solo la música callada de palabras tranquilas.
 [PAUSE|2.5]
 [390|NARRATOR_TARGET_es|0.75] Pasas una hoja blanda despacio de derecha a izquierda y mandas un susurro dulce de papel seco por el aire del rincón. Bajo el siguiente dibujo de un búho posado en un techo brillan dos frases calmas en tinta marrón. Las sigues en silencio con tus ojos mientras respiras parejo. La paz crece limpia con cada página.
@@ -2238,7 +2238,7 @@ WHERE: upper leaded glass panes behind the oak desk, never covering the shrinkin
 [PAUSE|2.5]
 [407|NARRATOR_TARGET_es|0.75] Muy arriba sobre los estantes curvos de roble frena su giro el último pergamino flotante y baja suave hasta quedar plano sobre libros cerrados. Su roce calmo de papel acaba con un pequeño suspiro antes del silencio total en las vigas. Cada pergamino, tomo y pluma en la sala alta duerme quieto en su lugar. Nada sigue moviéndose en la torre.
 [PAUSE|2.5]
-[408|NARRATOR_TARGET_es|0.75] Dejas cerrar tus párpados por completo y guardas solo un resplandor suave de oro tibio y brasa rosada tras ojos oscuros. Sin necesidad de mirar sientes los muros firmes de piedra rodear tranquilos tu sillón quieto. Afuera giran en silencio altas constelaciones por el cielo claro como una melodía nocturna. Todo permanece en armonía completa.
+[408|NARRATOR_TARGET_es|0.75] Cierras tus párpados por completo y guardas solo un resplandor suave de oro tibio y brasa rosada tras ojos oscuros. Sin necesidad de mirar sientes los muros firmes de piedra rodear tranquilos tu sillón quieto. Afuera giran en silencio altas constelaciones por el cielo claro como una melodía nocturna. Todo permanece en armonía completa.
 [PAUSE|2.5]
 [409|NARRATOR_TARGET_es|0.75] La respiración baja despacio, cada entrada de aire se siente ligera como noche estrellada y cada salida fluye tibia como bruma de vela. Soltar suave la mandíbula relaja tus labios mientras tu lengua reposa del todo quieta. Incluso las puntas de tus dedos bajo la lana dejan de moverse por entero. Flotas tranquilo muy arriba del mundo.
 [PAUSE|2.5]
@@ -2273,13 +2273,13 @@ WHERE: lower left hearthstone rug border below the bookshelves, never covering t
 [PAUSE|2.5]
 [419|NARRATOR_TARGET_es|0.75] Por el ventanal alto de la torre descansa luz pálida de estrellas sobre el telescopio de latón y los tinteros cerrados de vidrio junto al escritorio. Tras las colinas dormidas se extiende ancho el cielo azul oscuro sin viento ni nube. Dentro de tu silla tibia, la lana suave equilibra la noche inmensa. Tus dedos relajados descansan inmóviles.
 [PAUSE|2.5]
-[420|NARRATOR_TARGET_es|0.75] Sueltas suave cada recuerdo de la tarde y guardas solo impresiones blandas de pergamino tibio, luz ámbar quieta y palabras tranquilas en español. Nada necesita orden, memoria ni explicación antes del descanso completo. Tu pecho sube una vez liso, descansa un latido y baja hondo hacia la quietud calma. Hasta el tiempo se borra callado.
+[420|NARRATOR_TARGET_es|0.75] Sueltas suave cada recuerdo de la noche y guardas solo impresiones blandas de pergamino tibio, luz ámbar quieta y palabras tranquilas en español. Nada necesita orden, memoria ni explicación antes del descanso completo. Tu pecho sube una vez liso, descansa un latido y baja hondo hacia la quietud calma. Hasta el tiempo se borra callado.
 [PAUSE|2.5]
 [IMAGE|10.2] From 10
-KEEP: lone candle inside crystal chimney, closed leather book, soft glowing hearth ash, dark oak shelves, same oil painting brushwork and low candlelight, no text
+KEEP: lone candle inside crystal chimney, closed leather book, two darkened empty candle holders on the right desk, soft glowing hearth ash, dark oak shelves, same oil painting brushwork and low candlelight, no text
 CAMERA: zoom in 10%
-ADD: second darkened candle socket resting cleanly beside the remaining single flame on the oak desk
-WHERE: right desk surface beside the lone crystal chimney, never covering the single flame, closed book, or dark hearth ash
+ADD: tiny slender ribbon of sweet vanilla smoke fading quietly above the extinguished brass candle dish
+WHERE: air directly above the darkened brass holders on the right desk surface, never covering the single flame, closed book, or dark hearth ash
 [421|NARRATOR_TARGET_es|0.75] Al otro lado del escritorio baja calma la segunda vela en cera tibia derretida y se queda oscura en silencio. Una cinta diminuta de humo dulce de vainilla desaparece sobre su plato de latón. Solo una vela delgada sigue ardiendo firme dentro del vidrio claro sobre terciopelo y madera. Sombras mansas rodean los estantes.
 [PAUSE|2.5]
 [422|NARRATOR_TARGET_es|0.75] Apoyas la mejilla un poco más pesada en el cojín acolchado y sientes qué fácil fluye ahora tu respiración por sí sola. Cada aire quieto que sale lleva lejos el último resto de peso del día y deja el cuerpo tibio y asentado. La biblioteca antigua sostiene tu descanso paciente bajo vigas altas y estrellas calladas. Nada espera tras la cortina.
@@ -2307,7 +2307,7 @@ WHERE: foreground brass candle base beside the closed leather book cover, never 
 [PAUSE|2.5]
 [431|NARRATOR_TARGET_es|0.75] La respiración baja aún más y cada salida de aire escapa fácil, suave como aire tibio sobre ceniza dormida. Ni un sonido sube desde piedras húmedas del patio más allá de la puerta pesada de roble. Incluso las escaleras curvas y estantes altos quedan callados en sombra. Tus párpados descansan ligeros sobre una quietud serena.
 [PAUSE|2.5]
-[432|NARRATOR_TARGET_es|0.75] La noche amable sostiene la antigua torre de libros, los tomos dormidos, a Aurelio junto a la rejilla y tu sillón acogedor en equilibrio sereno. Envuelto tibio en lana suave bajo estrellas claras no llevas peso ni prisa mientras la medianoche avanza por la sala alta. Esa última chispa arde callada hacia brasas mansas.
+[432|NARRATOR_TARGET_es|0.75] La noche amable sostiene la antigua torre de libros, los tomos dormidos, a Aurelio junto a la rejilla y tu sillón acogedor en equilibrio sereno. Envuelto tibio en lana suave bajo estrellas claras no llevas peso ni prisa. La medianoche avanza callada por la sala alta. Esa última chispa arde lenta hacia brasas mansas.
 [PAUSE|2.5]
 
 ## BLOCK: PLOT_TARGET_3
@@ -2376,7 +2376,7 @@ WHERE: stone hearth grate floor beside the dark rug corner, never covering the p
 [PAUSE|2.5]
 [456|NARRATOR_TARGET_es|0.75] Hondo en tus costillas relajadas baja la respiración hasta abrir pausas más anchas que el cielo de medianoche afuera. Cada dedo oculto bajo la lana crema reposa inmóvil y tibio. Tu mandíbula se suelta limpia mientras los hombros bajan parejos al cojín de pluma. Nada en tu cuerpo resiste ya al sueño.
 [PAUSE|2.5]
-[457|NARRATOR_TARGET_es|0.75] En la quietud mansa hasta recuerdos lejanos de subir espirales, contar lámparas y saludar a Aurelio se borran suaves como acuarelas de tarde. Palabras simples en español reposan amables lejos de la vigilia sin pedir atención. Todo desde la llave al hogar queda tras párpados cerrados. El tiempo deja de contar aquí.
+[457|NARRATOR_TARGET_es|0.75] En la quietud mansa hasta recuerdos lejanos de subir espirales, contar lámparas y saludar a Aurelio se borran suaves como acuarelas de noche. Palabras simples en español reposan amables lejos de la vigilia sin pedir atención. Todo desde la llave al hogar queda tras párpados cerrados. El tiempo deja de contar aquí.
 [PAUSE|2.5]
 [458|NARRATOR_TARGET_es|0.75] Apoyada pareja en el sillón amplio se hunde tu columna sin rigidez en pluma blanda de cabeza a talones. La lana gruesa guarda pecho, cintura y tobillos tibios frente al frío nocturno. Abajo en la nave central reposan alfombras rojas mudas bajo tenue luz estelar. La torre entera guarda paz.
 [PAUSE|2.5]

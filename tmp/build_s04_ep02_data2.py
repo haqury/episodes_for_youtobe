@@ -253,7 +253,7 @@ SCENES_55_108 = [
         "Every word rests in your mind. The night melody sounds very low.",
         "Closing your eyes completely, you hold only soft gold afterglow from hearth embers behind dark lids. Outside the arched glass, constellations wheel silently across clear midnight sky.",
         "Cierras los ojos del todo con calma. Tras los párpados queda solo un brillo dorado suave de brasas. Más allá de la ventana giran constelaciones sin fin. Cruzan el cielo claro de medianoche como melodía nocturna.",
-        "Dejas cerrar tus párpados por completo y guardas solo un resplandor suave de oro tibio y brasa rosada tras ojos oscuros. Sin necesidad de mirar sientes los muros firmes de piedra rodear tranquilos tu sillón quieto. Afuera giran en silencio altas constelaciones por el cielo claro como una melodía nocturna. Todo permanece en armonía completa."
+        "Cierras tus párpados por completo y guardas solo un resplandor suave de oro tibio y brasa rosada tras ojos oscuros. Sin necesidad de mirar sientes los muros firmes de piedra rodear tranquilos tu sillón quieto. Afuera giran en silencio altas constelaciones por el cielo claro como una melodía nocturna. Todo permanece en armonía completa."
     ),
     (
         85,
@@ -354,8 +354,8 @@ SCENES_55_108 = [
         "Olvidas el cansancio de este día. Solo queda una paz muy honda.",
         "You forget the tiredness of this day. Only a very deep peace remains.",
         "Letting every evening memory loosen softly, you hold only mild warmth of parchment, amber glow, and calm Spanish words. Your chest rises lightly once, pauses, and sinks into deep rest.",
-        "Sueltas despacio cada recuerdo de la tarde tranquila. Conservas solo calor suave de pergamino y luz dorada. También quedan contigo palabras calmas en español. Tu pecho sube leve, hace una pausa y baja al descanso.",
-        "Sueltas suave cada recuerdo de la tarde y guardas solo impresiones blandas de pergamino tibio, luz ámbar quieta y palabras tranquilas en español. Nada necesita orden, memoria ni explicación antes del descanso completo. Tu pecho sube una vez liso, descansa un latido y baja hondo hacia la quietud calma. Hasta el tiempo se borra callado."
+        "Sueltas despacio cada recuerdo de la noche tranquila. Conservas solo calor suave de pergamino y luz dorada. También quedan contigo palabras calmas en español. Tu pecho sube leve, hace una pausa y baja al descanso.",
+        "Sueltas suave cada recuerdo de la noche y guardas solo impresiones blandas de pergamino tibio, luz ámbar quieta y palabras tranquilas en español. Nada necesita orden, memoria ni explicación antes del descanso completo. Tu pecho sube una vez liso, descansa un latido y baja hondo hacia la quietud calma. Hasta el tiempo se borra callado."
     ),
     (
         97,
@@ -455,6 +455,6 @@ SCENES_55_108 = [
         "Calm reigns among books and stars. Deep night enters gently.",
         "Calm night holds the ancient tower, sleeping books, Aurelius, and your warm armchair in serene balance. Outside, clear autumn stars shine peacefully as midnight deepens around the crown sanctuary.",
         "La noche calma sostiene la torre antigua y los libros dormidos. También guarda a Aurelio y tu sillón en equilibrio sereno. Estás envuelto en lana suave bajo estrellas tranquilas. La medianoche entra despacio en la sala alta.",
-        "La noche amable sostiene la antigua torre de libros, los tomos dormidos, a Aurelio junto a la rejilla y tu sillón acogedor en equilibrio sereno. Envuelto tibio en lana suave bajo estrellas claras no llevas peso ni prisa mientras la medianoche avanza por la sala alta. Esa última chispa arde callada hacia brasas mansas."
+        "La noche amable sostiene la antigua torre de libros, los tomos dormidos, a Aurelio junto a la rejilla y tu sillón acogedor en equilibrio sereno. Envuelto tibio en lana suave bajo estrellas claras no llevas peso ni prisa. La medianoche avanza callada por la sala alta. Esa última chispa arde lenta hacia brasas mansas."
     ),
 ]

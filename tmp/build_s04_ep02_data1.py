@@ -134,7 +134,7 @@ SCENES_1_54 = [
         None, None,
         "A tiny pierced lantern casts faint golden star dots across dark oak above the third shelf. Resting your candlestick on a reading table, you see steady pillar tapers glow like calm stars.",
         "Sobre el tercer estante cuelga una linterna pequeña de latón. Su metal calado deja puntos dorados como estrellas sobre el roble. Dejas tu candelabro pequeño sobre una mesa de lectura. Decenas de velas firmes brillan como estrellas pacientes.",
-        "Sobre el tercer estante oscila apenas un farol pequeño de latón en el aire tibio y arroja puntos dorados como estrellas sobre el roble. Paras junto a una mesa de lectura y dejas tu vela pequeña entre decenas de velas firmes sobre cada pilar. Cada fuego diminuto permanece recto y manso como una estrella paciente."
+        "Sobre el tercer estante oscila apenas un farol pequeño de latón en el aire tibio. Arroja puntos dorados como estrellas sobre el roble. Paras junto a una mesa de lectura y dejas tu vela pequeña entre decenas de velas firmes sobre cada pilar. Cada fuego diminuto permanece recto y manso como una estrella paciente."
     ),
     (
         17,
@@ -170,7 +170,7 @@ SCENES_1_54 = [
         "The letters and maps rest.",
         "Thick leather atlases wrapped in dark green ribbon sit beside folded letters and linen-stitched notebooks. Faint dry ink and cedar shavings linger pleasantly in the still air.",
         "Atlas gruesos de cuero llevan cintas de color verde oscuro. Al lado descansan cartas dobladas y cuadernos cosidos con hilo fino. Un olor suave de tinta seca flota en el aire. También queda un aroma grato de cedro.",
-        "En los estantes a la altura de tus ojos descansan gruesos atlas de cuero atados con cinta verde oscura para guardar planos sus mapas. A su lado reposan cartas dobladas en pergamino y cuadernos delgados cosidos limpio con hilo de lino. Un rastro suave de tinta seca y virutas de cedro dura entre las filas. Nada queda polvoriento ni olvidado en el pasillo."
+        "En los estantes a la altura de tus ojos descansan gruesos atlas de cuero atados con cinta verde oscura para guardar lisos sus mapas. A su lado reposan cartas dobladas en pergamino y cuadernos delgados cosidos limpio con hilo de lino. Un rastro suave de tinta seca y virutas de cedro dura entre las filas. Nada queda polvoriento ni olvidado en el pasillo."
     ),
     (
         21,
@@ -178,7 +178,7 @@ SCENES_1_54 = [
         None, None,
         "High above a hooked oak rolling ladder, a distant hooded apprentice seen from behind tucks one scroll quietly into a balcony shelf. Below, forty candles warm the polished rungs.",
         "Arriba cuelga una escalera de roble sobre un riel de latón. En el balcón lejano un aprendiz con capucha aparece de espaldas. Guarda tranquilo un rollo en un estante alto. Cuarenta velas tibias reflejan abajo en la madera.",
-        "Arriba entre dos arcos cuelga una escalera pulida de roble sujeta en silencio a un riel brillante de latón. Muy arriba por ese balcón de madera un joven aprendiz con capucha visto de espaldas guarda un rollo atado en seda antes de irse callado. Cuarenta velas bajas arrojan reflejos color miel sobre los peldaños estrechos."
+        "Arriba entre dos arcos cuelga una escalera pulida de roble sujeta en silencio a un riel brillante de latón. Muy arriba por ese balcón de madera aparece un aprendiz con capucha visto de espaldas. Guarda un rollo atado en seda en un estante antes de irse callado. Cuarenta velas bajas arrojan reflejos color miel sobre los peldaños estrechos."
     ),
     (
         22,
@@ -195,7 +195,7 @@ SCENES_1_54 = [
         "You walk between the tall shelves.",
         "Aurelius pads silently beside a wooden stool while you gaze up the open central well. Oak balconies rise into golden dusk where pale scrolls hover quietly like sleeping swallows.",
         "Aurelio camina sin ruido y descansa junto a un banco bajo. Miras hacia arriba por el hueco central de la torre. Balcones de roble suben hacia una penumbra dorada. Pergaminos claros flotan quietos como golondrinas dormidas.",
-        "Pasos mudos tras tus talones revelan a Aurelio caminando perezoso por la alfombra para echarse junto a un banco tallado. Miras arriba por el pozo central de la torre y ves pisos de balcones de roble perderse en penumbra dorada. Pergaminos pálidos flotan calmos junto a las barandas altas como golondrinas dormidas de seda seca."
+        "Pasos mudos tras tus talones revelan a Aurelio caminando perezoso por la alfombra. El gato se echa tranquilo junto a un banco tallado. Miras arriba por el pozo central de la torre y ves pisos de balcones de roble perderse en penumbra dorada. Pergaminos pálidos flotan calmos junto a las barandas altas como golondrinas dormidas de seda seca."
     ),
     (
         24,
@@ -228,7 +228,7 @@ SCENES_1_54 = [
         None, None,
         "Returning smoothly to the carpeted main ring, you walk calmly past nineteen tall stone columns framed by oak arches. Deep evening stretches wide with unhurried stillness all around.",
         "Vuelves suave al anillo central cubierto por la alfombra. Pasas diecinueve columnas altas de piedra bajo arcos de roble. Las sombras suaves descansan por todo el suelo. La noche guarda horas anchas y tranquilas.",
-        "Vuelves despacio al anillo principal con alfombra y sigues la curva quieta de libros junto a diecinueve altas columnas de piedra. Arcos tibios de roble enmarcan cada tramo y suavizan cada sombra larga por el suelo. Tu paso baja solo sin mirar reloj ni pared. Dentro de esta torre protegida la tarde guarda calma sin medida."
+        "Vuelves despacio al anillo principal con alfombra y sigues la curva quieta de libros junto a diecinueve altas columnas de piedra. Arcos tibios de roble enmarcan cada tramo y suavizan cada sombra larga por el suelo. Tu paso baja solo sin mirar reloj ni pared. Dentro de esta torre protegida la noche guarda calma sin medida."
     ),
     (
         28,

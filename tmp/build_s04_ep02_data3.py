@@ -177,7 +177,7 @@ SCENES_109_162 = [
         "Las estrellas brillan en paz. Tu cuerpo descansa sin peso.",
         "The stars shine in peace. Your body rests without weight.",
         "Through arched glass panes, clear constellations glide silently over sleeping pine forests and misty valleys. Thick stone masonry keeps cool night air far away from your cozy wool cocoon.",
-        "Tras el vidrio alto pasan constelaciones en silencio hondo. Iluminan bosques dormidos de pinos y valles con niebla. Muros gruesos de piedra guardan fuera el frío de la noche. Tu manta tibia mantiene el abrigo cómodo.",
+        "Tras el vidrio alto pasan constelaciones en silencio hondo. Iluminan bosques dormidos de pinos y valles con niebla. Muros gruesos de piedra guardan lejos el frío de la noche. Tu manta tibia mantiene el abrigo cómodo.",
         "Por altos vidrios en arco giran sin ruido incontables constelaciones por el cielo azul profundo. Puntos lejanos de plata alumbran bosques dormidos de pinos, curvas mudas de río y valles con niebla abajo. Dentro de tu capullo grueso de lana mantiene el sillón todo frío tras la piedra. Sigues tibio y sin prisa."
     ),
     (
@@ -210,8 +210,8 @@ SCENES_109_162 = [
         "In the peaceful silence, even distant memories of climbing spiral steps, counting brass sconces, and greeting Aurelius fade softly like watercolors washed in dusk. Simple Spanish words linger gently somewhere far below awareness, friendly as warm lantern glow without asking any attention. Everything from threshold key to hearth fire belongs calmly behind closed eyes. Time ceases counting here.",
         None, None,
         "Quiet memories of spiral stairs, brass sconces, and Aurelius fade gently like dusk watercolors while simple Spanish echoes rest warmly beneath thought. Time pauses calmly behind closed eyes.",
-        "Recuerdos quietos de escaleras, luces y Aurelio se apagan suave. Quedan tan tenues como acuarelas al caer la tarde. Ecos sencillos en español reposan bajo el pensamiento. El tiempo se detiene calmo tras tus ojos cerrados.",
-        "En la quietud mansa hasta recuerdos lejanos de subir espirales, contar lámparas y saludar a Aurelio se borran suaves como acuarelas de tarde. Palabras simples en español reposan amables lejos de la vigilia sin pedir atención. Todo desde la llave al hogar queda tras párpados cerrados. El tiempo deja de contar aquí."
+        "Recuerdos quietos de escaleras, luces y Aurelio se apagan suave. Quedan tan tenues como acuarelas al caer la noche. Ecos sencillos en español reposan bajo el pensamiento. El tiempo se detiene calmo tras tus ojos cerrados.",
+        "En la quietud mansa hasta recuerdos lejanos de subir espirales, contar lámparas y saludar a Aurelio se borran suaves como acuarelas de noche. Palabras simples en español reposan amables lejos de la vigilia sin pedir atención. Todo desde la llave al hogar queda tras párpados cerrados. El tiempo deja de contar aquí."
     ),
     (
         134,
